@@ -1,7 +1,7 @@
 import pytest
 from trading_boy.cli import main
 
-COMMANDS = ("setup-sandbox", "check", "run", "status", "cancel-all", "backtest")
+COMMANDS = ("setup-sandbox", "check", "run", "status", "export-dashboard", "cancel-all", "backtest")
 
 
 def isolated(tmp_path, monkeypatch, config_text='log_file = ""\n'):
@@ -68,3 +68,16 @@ def test_unknown_config_key_is_reported(tmp_path, monkeypatch, capsys):
     args = isolated(tmp_path, monkeypatch, "intervals = \"1 hour\"\n")
     assert main([*args, "check"]) == 2
     assert "intervals" in capsys.readouterr().err
+
+
+def test_export_dashboard_without_token_names_the_missing_variable(tmp_path, monkeypatch, capsys):
+    args = isolated(tmp_path, monkeypatch)
+    assert main([*args, "export-dashboard"]) == 2
+    assert "TBANK_SANDBOX_TOKEN" in capsys.readouterr().err
+
+
+def test_export_dashboard_out_path_is_accepted_by_the_parser(tmp_path, monkeypatch, capsys):
+    args = isolated(tmp_path, monkeypatch)
+    out = tmp_path / "fresh" / "data.json"
+    assert main([*args, "export-dashboard", "--out", str(out)]) == 2  # нет токена — до записи не дойдёт
+    assert not out.exists()

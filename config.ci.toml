@@ -1,0 +1,38 @@
+# trading_boy — конфигурация облачного робота.
+#
+# Этот файл использует workflow .github/workflows/trade.yml, который запускает
+# робота в GitHub Actions по расписанию. Локальные запуски используют config.toml.
+#
+# Отличия от локальной работы:
+#   - состояние лежит в ci-state.json в корне и коммитится в репозиторий,
+#     поэтому облачный робот помнит обработанные свечи между запусками;
+#   - id виртуального счёта записывается командой setup-sandbox в ci.env
+#     (запуск workflow с командой setup);
+#   - журнал пишется только в лог запуска Actions.
+
+mode = "sandbox"
+
+# Интервал свечей, на которых работает стратегия.
+candle_interval = "1 hour"
+
+# Инструменты в виде TICKER_CLASSCODE.
+instruments = ["SBER_TQBR"]
+
+# Состояние облачного робота: коммитится workflow в репозиторий.
+state_path = "ci-state.json"
+
+# Пустая строка — журнал только в консоль (лог запуска Actions).
+log_file = ""
+
+[strategy]
+fast_period = 20
+slow_period = 50
+
+[risk]
+order_lots = 1
+max_order_lots = 5
+max_position_rub = 20000
+
+[sandbox]
+pay_in_rub = 100000
+account_name = "trading_boy_cloud"

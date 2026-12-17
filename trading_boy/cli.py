@@ -31,6 +31,7 @@ from .config import (
     resolve_token,
     set_env_value,
 )
+from .dashboard import build_dashboard_data, write_dashboard
 from .engine import Engine
 from .errors import EngineFatal, describe_api_error
 from .formatting import local_time
@@ -64,6 +65,9 @@ def build_parser() -> argparse.ArgumentParser:
 
     setup = commands.add_parser("setup-sandbox", help="создать и пополнить виртуальный счёт в песочнице")
     setup.add_argument("--new", action="store_true", help="создать новый счёт, даже если старый ещё существует")
+    setup.add_argument(
+        "--yes", action="store_true", help="записать id счёта в файл с токенами без вопроса (для скриптов и CI)"
+    )
     setup.set_defaults(handler=cmd_setup_sandbox)
 
     check = commands.add_parser("check", help="проверить токен и показать инструменты; ничего не торгует")
@@ -81,6 +85,15 @@ def build_parser() -> argparse.ArgumentParser:
     status = commands.add_parser("status", help="показать портфель, позиции и активные заявки счёта")
     _add_real_flag(status)
     status.set_defaults(handler=cmd_status)
+
+    export = commands.add_parser(
+        "export-dashboard", help="выгрузить данные для дашборда в JSON; заявок нет"
+    )
+    _add_real_flag(export)
+    export.add_argument(
+        "--out", type=Path, default=Path("docs") / "data.json", help="куда записать JSON (по умолчанию docs/data.json)"
+    )
+    export.set_defaults(handler=cmd_export_dashboard)
 
     cancel = commands.add_parser("cancel-all", help="снять все активные заявки счёта")
     _add_real_flag(cancel)
@@ -148,7 +161,11 @@ def cmd_setup_sandbox(config: AppConfig, secrets: Secrets, args: argparse.Namesp
         balance = sandbox.pay_in(account_id, config.sandbox.pay_in_rub)
     print(f"Создан виртуальный счёт: {account_id}")
     print(f"Баланс: {balance} RUB")
-    _remember_account_id(args.env, account_id)
+    if args.yes:
+        set_env_value(args.env, ACCOUNT_ID_ENV, account_id)
+        print(f"{ACCOUNT_ID_ENV} записан в {args.env}")
+    else:
+        _remember_account_id(args.env, account_id)
     return 0
 
 
@@ -266,6 +283,20 @@ def _print_state(config: AppConfig) -> None:
         signal = item.last_signal.value if item.last_signal else "—"
         action = f", {item.last_action}" if item.last_action else ""
         print(f"  {instrument_id}: последняя свеча {local_time(item.last_candle_time)}, сигнал {signal}{action}")
+
+
+def cmd_export_dashboard(config: AppConfig, secrets: Secrets, args: argparse.Namespace) -> int:
+    mode = resolve_mode(config, args.real)
+    token = resolve_token(secrets, mode)
+    account_id = resolve_account_id(secrets, config)
+    state = BotState.load(config.state_path)
+    now = datetime.now(UTC)
+    with _client(token, mode, config) as services:
+        api = TBankAPI(services)
+        data = build_dashboard_data(api, config, state, account_id=account_id, now=now)
+    write_dashboard(data, args.out)
+    print(f"Дашборд: {args.out} (обновлено {local_time(now)})")
+    return 0
 
 
 def cmd_cancel_all(config: AppConfig, secrets: Secrets, args: argparse.Namespace) -> int:

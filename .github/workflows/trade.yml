@@ -1,0 +1,76 @@
+name: Робот
+
+# Облачный режим: робот делает один проход и обновляет дашборд на GitHub Pages.
+#
+# Настройка описана в README, раздел «Облачный режим»:
+#   1. Секрет TBANK_SANDBOX_TOKEN в настройках репозитория.
+#   2. Запуск с командой setup — создаёт виртуальный счёт и записывает его id в ci.env.
+#   3. Дальше расписание работает само, дашборд обновляется после каждого прохода.
+
+on:
+  schedule:
+    # UTC, будни. 07:05–21:05 — основная и вечерняя сессии Мосбиржи.
+    - cron: "5 7-21 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "Что сделать"
+        type: choice
+        default: tick
+        options:
+          - tick
+          - setup
+          - cancel-all
+
+permissions:
+  contents: write
+
+# Проходы не накладываются: опоздавший по расписанию запуск дождётся очереди.
+concurrency:
+  group: trade
+  cancel-in-progress: false
+
+env:
+  TBANK_SANDBOX_TOKEN: ${{ secrets.TBANK_SANDBOX_TOKEN }}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Установка
+        run: >
+          pip install
+          --extra-index-url https://opensource.tbank.ru/api/v4/projects/238/packages/pypi/simple
+          .
+
+      - name: Команда робота
+        run: |
+          case "${{ inputs.command || 'tick' }}" in
+            setup)      python -m trading_boy setup-sandbox --config config.ci.toml --env ci.env --yes ;;
+            cancel-all) python -m trading_boy cancel-all --config config.ci.toml --env ci.env --yes ;;
+            *)          python -m trading_boy run --once --config config.ci.toml --env ci.env ;;
+          esac
+
+      - name: Данные дашборда
+        if: ${{ env.TBANK_SANDBOX_TOKEN != '' }}
+        run: python -m trading_boy export-dashboard --config config.ci.toml --env ci.env --out docs/data.json
+
+      - name: Коммит состояния и данных
+        if: ${{ env.TBANK_SANDBOX_TOKEN != '' }}
+        run: |
+          git config user.name "trading_boy[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          for f in ci-state.json ci.env docs/data.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if ! git diff --staged --quiet; then
+            git commit -m "Проход робота: $(date -u '+%Y-%m-%d %H:%M') UTC"
+            git push
+          fi

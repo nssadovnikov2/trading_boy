@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>trading_boy — дашборд</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">trading_boy <span id="version" class="muted"></span></div>
+  <div class="badges">
+    <span id="mode-badge" class="badge">…</span>
+    <span id="updated" class="muted"></span>
+    <span id="demo" class="badge demo hidden">демо-данные</span>
+    <a id="actions-link" target="_blank" rel="noopener"
+       href="https://github.com/nssadovnikov2/trading_boy/actions/workflows/trade.yml">Actions&nbsp;↗</a>
+  </div>
+</header>
+
+<div id="stale" class="stale hidden">
+  Данные не обновлялись больше двух часов — возможно, токен истёк или облако не запускалось.
+  <a target="_blank" rel="noopener"
+     href="https://github.com/nssadovnikov2/trading_boy/actions/workflows/trade.yml">Проверить запуски</a>
+</div>
+
+<main>
+  <section id="cards" class="cards"></section>
+
+  <section class="chart-block">
+    <div class="chart-head">
+      <nav id="tabs" class="tabs"></nav>
+      <div id="instrument-note" class="muted"></div>
+    </div>
+    <div id="chart-wrap">
+      <canvas id="chart"></canvas>
+      <div id="tooltip" class="tooltip hidden"></div>
+    </div>
+    <div class="legend muted">
+      <span class="legend-item"><i class="line fast"></i>SMA <span id="legend-fast"></span></span>
+      <span class="legend-item"><i class="line slow"></i>SMA <span id="legend-slow"></span></span>
+      <span class="legend-item"><span class="up">▲</span> покупка</span>
+      <span class="legend-item"><span class="down">▼</span> продажа</span>
+    </div>
+  </section>
+
+  <section class="tables">
+    <div class="table-block">
+      <h2>Позиции</h2>
+      <table id="positions"><thead>
+        <tr><th>Инструмент</th><th>Лоты</th><th>Средняя цена</th></tr>
+      </thead><tbody></tbody></table>
+    </div>
+    <div class="table-block">
+      <h2>Активные заявки</h2>
+      <table id="orders"><thead>
+        <tr><th>Заявка</th><th>Инструмент</th><th>Сторона</th><th>Лоты</th><th>Статус</th></tr>
+      </thead><tbody></tbody></table>
+    </div>
+  </section>
+
+  <section class="table-block wide">
+    <h2>Сделки — <span id="trades-title"></span></h2>
+    <table id="trades"><thead>
+      <tr><th>Время</th><th>Свеча</th><th>Сторона</th><th>Лоты</th><th>Цена</th><th>Статус</th></tr>
+    </thead><tbody></tbody></table>
+  </section>
+</main>
+
+<footer>
+  Робот делает проход раз в час в торговое время и обновляет эту страницу.
+  Токен биржи хранится в секретах GitHub и на страницу не попадает.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
