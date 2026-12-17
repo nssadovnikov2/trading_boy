@@ -60,14 +60,14 @@ jobs:
       - name: Команда робота
         run: |
           case "${{ inputs.command || 'tick' }}" in
-            setup)      python -m trading_boy setup-sandbox --config config.ci.toml --env ci.env --yes ;;
-            cancel-all) python -m trading_boy cancel-all --config config.ci.toml --env ci.env --yes ;;
-            *)          python -m trading_boy run --once --config config.ci.toml --env ci.env ;;
+            setup)      python -m trading_boy --config config.ci.toml --env ci.env setup-sandbox --yes ;;
+            cancel-all) python -m trading_boy --config config.ci.toml --env ci.env cancel-all --yes ;;
+            *)          python -m trading_boy --config config.ci.toml --env ci.env run --once ;;
           esac
 
       - name: Данные дашборда
         if: ${{ env.TBANK_SANDBOX_TOKEN != '' }}
-        run: python -m trading_boy export-dashboard --config config.ci.toml --env ci.env --out docs/data.json
+        run: python -m trading_boy --config config.ci.toml --env ci.env export-dashboard --out docs/data.json
 
       - name: Коммит состояния и данных
         if: ${{ env.TBANK_SANDBOX_TOKEN != '' }}
