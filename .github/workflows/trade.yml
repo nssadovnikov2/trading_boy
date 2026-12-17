@@ -44,6 +44,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Хосты Т-Банка подписаны сертификатами НУЦ Минцифры, которых нет на раннерах
+      # GitHub: без этого шага pip не скачает SDK, а gRPC не соединится с биржей.
+      - name: Сертификаты НУЦ Минцифры
+        run: |
+          sudo cp certs/*.crt /usr/local/share/ca-certificates/
+          sudo update-ca-certificates
+
       - name: Установка
         run: >
           pip install
