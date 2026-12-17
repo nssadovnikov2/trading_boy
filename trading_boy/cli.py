@@ -208,7 +208,7 @@ def cmd_check(config: AppConfig, secrets: Secrets, args: argparse.Namespace) -> 
             print(f"{instrument_id}: {info.name} ({info.exchange}), FIGI {info.figi}")
             print(
                 f"  лот: {info.lot}, шаг цены: {info.min_price_increment}, "
-                f"валюта: {info.currency}, торговля через API: {'да' if info.api_trade_available else 'нет'}"
+                f"валюта: {info.currency.upper()}, торговля через API: {'да' if info.api_trade_available else 'нет'}"
             )
             available = "принимаются" if is_tradable_status(status) else "не принимаются"
             print(f"  статус торгов: {short_status(status)}, рыночные заявки {available}")

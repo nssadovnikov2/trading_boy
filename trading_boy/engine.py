@@ -18,7 +18,6 @@ from .risk import RiskViolation, resolve_order_lots
 from .session import (
     TradingDay,
     is_tradable_status,
-    is_within_session,
     next_session_open,
     short_status,
 )
@@ -126,10 +125,10 @@ class Engine:
         if not info.api_trade_available:
             logger.warning("%s: торговля через API недоступна — пропуск", instrument_id)
             return
-        days = self._trading_days(info.exchange, now)
-        if not is_within_session(days, now):
-            logger.debug("%s: сессия %s закрыта — пропуск", instrument_id, info.exchange)
-            return
+        # Расписание — только для расчёта момента пробуждения. Можно ли торговать,
+        # решает статус инструмента: он охватывает и вечернюю сессию, и особые
+        # режимы, которых нет в окнах основной сессии расписания.
+        self._trading_days(info.exchange, now)
         status = self._api.get_trading_status(info.instrument_id)
         if not is_tradable_status(status):
             logger.info(

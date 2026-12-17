@@ -141,7 +141,8 @@ def _trade(item: dict[str, Any]) -> dict[str, Any]:
 
 
 def _money(value: Any, currency: str) -> dict[str, Any]:
-    return {"value": str(value), "currency": currency}
+    # API возвращает код валюты в нижнем регистре («rub»); для показа — RUB.
+    return {"value": str(value), "currency": currency.upper()}
 
 
 def _price(value: Any) -> str | None:

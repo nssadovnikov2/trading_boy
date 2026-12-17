@@ -195,11 +195,13 @@ def test_closed_market_is_skipped_until_it_opens(tmp_path):
     assert sides(broker) == [Side.BUY]
 
 
-def test_outside_session_is_skipped(tmp_path):
-    broker = FakeBroker(candles=series(FLAT + [200]), session=(13, 18))
+def test_evening_session_is_processed_when_status_is_normal(tmp_path):
+    # Основная сессия по расписанию уже закрыта, но биржа отвечает NORMAL_TRADING —
+    # например, вечерняя сессия. Источник правды о торговле — статус, не расписание.
+    broker = FakeBroker(candles=series(FLAT + [200]), session=(10, 11))
     make_engine(broker, tmp_path).tick()
-    assert broker.calls["get_trading_status"] == 0
-    assert broker.orders == []
+    assert broker.calls["get_trading_status"] == 1
+    assert sides(broker) == [Side.BUY]
 
 
 def test_instrument_unavailable_for_api_trading_is_skipped(tmp_path, caplog):
@@ -346,7 +348,7 @@ def test_run_sleeps_until_next_candle(tmp_path):
 def test_run_wakes_at_session_open_when_market_is_closed(tmp_path):
     # 05:00, биржа закрыта. Ближайшая граница дневной свечи — полночь, но робот должен
     # встать к открытию сессии сегодня в 07:00: иначе он ни разу не попадёт на открытие рынка.
-    broker = FakeBroker(candles=series(FLAT))
+    broker = FakeBroker(candles=series(FLAT), status=CLOSED)
     sleeps = []
 
     def fake_sleep(seconds):
