@@ -1,7 +1,7 @@
 {
   "bot": "trading_boy",
   "version": "0.2.0",
-  "updated_at": "2026-12-17T20:25:53.598375+00:00",
+  "updated_at": "2026-12-17T20:27:37.362582+00:00",
   "mode": "sandbox",
   "mode_title": "ПЕСОЧНИЦА — виртуальные деньги",
   "account_id": "5af90e50-f73f-430d-b53d-0634cebbce72",
@@ -20,13 +20,7 @@
         "currency": "rub"
       }
     ],
-    "positions": [
-      {
-        "instrument_id": "RUB000UTSTOM",
-        "lots": 100000,
-        "average_price": "1"
-      }
-    ],
+    "positions": [],
     "active_orders": [],
     "trades_total": 0
   },
