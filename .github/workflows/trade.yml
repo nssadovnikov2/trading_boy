@@ -21,6 +21,7 @@ on:
           - tick
           - setup
           - cancel-all
+          - check
 
 permissions:
   contents: write
@@ -62,15 +63,16 @@ jobs:
           case "${{ inputs.command || 'tick' }}" in
             setup)      python -m trading_boy --config config.ci.toml --env ci.env setup-sandbox --yes ;;
             cancel-all) python -m trading_boy --config config.ci.toml --env ci.env cancel-all --yes ;;
+            check)      python -m trading_boy --config config.ci.toml --env ci.env check ;;
             *)          python -m trading_boy --config config.ci.toml --env ci.env run --once ;;
           esac
 
       - name: Данные дашборда
-        if: ${{ env.TBANK_SANDBOX_TOKEN != '' }}
+        if: ${{ env.TBANK_SANDBOX_TOKEN != '' && inputs.command != 'check' }}
         run: python -m trading_boy --config config.ci.toml --env ci.env export-dashboard --out docs/data.json
 
       - name: Коммит состояния и данных
-        if: ${{ env.TBANK_SANDBOX_TOKEN != '' }}
+        if: ${{ env.TBANK_SANDBOX_TOKEN != '' && inputs.command != 'check' }}
         run: |
           git config user.name "trading_boy[bot]"
           git config user.email "actions@users.noreply.github.com"

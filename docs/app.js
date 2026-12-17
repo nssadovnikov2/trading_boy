@@ -16,7 +16,6 @@ const state = { data: null, demo: false, tab: null, layout: null };
 
 const $ = (id) => document.getElementById(id);
 const fmt = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 2 });
-const DAY_INTERVAL = "1 day";
 
 /* ---------------------------------------------------------------- утилиты */
 
@@ -48,11 +47,12 @@ function localTime(iso) {
   });
 }
 
-function chartLabel(iso, isDay) {
+function chartLabel(iso, withDate) {
   const moment = new Date(iso);
-  return isDay
-    ? moment.toLocaleDateString("ru-RU", { day: "2-digit", month: "2-digit" })
-    : moment.toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit" });
+  const time = moment.toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit" });
+  if (!withDate) return time;
+  const day = moment.toLocaleDateString("ru-RU", { day: "2-digit", month: "2-digit" });
+  return `${day} ${time}`;
 }
 
 function shortStatus(status) {
@@ -194,7 +194,9 @@ function drawChart(instrument) {
   const plotW = width - padLeft - padRight;
   const plotH = height - padTop - padBottom;
   const n = candles.length;
-  const isDay = instrument.interval === DAY_INTERVAL;
+  // Если график захватывает больше суток, подписи времени получают дату.
+  const withDate =
+    new Date(candles[n - 1].t) - new Date(candles[0].t) > 24 * 60 * 60 * 1000;
 
   const highs = candles.map((c) => Number.parseFloat(c.h));
   const lows = candles.map((c) => Number.parseFloat(c.l));
@@ -233,7 +235,7 @@ function drawChart(instrument) {
   ctx.textBaseline = "top";
   for (let index = 0; index < n; index += step) {
     ctx.fillStyle = "#8b949e";
-    ctx.fillText(chartLabel(candles[index].t, isDay), x(index), padTop + plotH + 6);
+    ctx.fillText(chartLabel(candles[index].t, withDate), x(index), padTop + plotH + 6);
   }
 
   // Свечи.
