@@ -209,10 +209,13 @@ class TBankAPI:
         return days
 
     def get_positions(self, account_id: str) -> dict[str, Position]:
-        """Открытые позиции счёта: FIGI -> позиция. Пустые позиции не возвращаются."""
+        """Открытые позиции счёта: FIGI -> позиция. Валютные остатки (сами рубли и
+        валюта на счёте) не считаются позицией: они и так видны как деньги портфеля."""
         response = self._services.operations.get_portfolio(account_id=account_id)
         positions: dict[str, Position] = {}
         for item in response.positions:
+            if "currency" in str(item.instrument_type).lower():
+                continue
             lots = _lots(item.quantity_lots)
             if lots == 0:
                 continue

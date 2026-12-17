@@ -326,6 +326,13 @@ def test_positions_are_keyed_by_figi_and_empty_ones_are_skipped(services):
             figi=FIGI, quantity_lots=Quotation(units=3, nano=0), average_position_price=money(250.5)
         ),
         PortfolioPosition(figi="BBG000000000", quantity_lots=Quotation(units=0, nano=0)),
+        # Рублёвый остаток счёта — это деньги, а не позиция.
+        PortfolioPosition(
+            figi="RUB000UTSTOM",
+            quantity_lots=Quotation(units=100_000, nano=0),
+            average_position_price=money(1),
+            instrument_type="INSTRUMENT_TYPE_CURRENCY",
+        ),
     ]
     positions = TBankAPI(services).get_positions("acc")
     assert positions == {FIGI: Position(instrument_id=FIGI, lots=3, average_price=Decimal("250.5"))}
