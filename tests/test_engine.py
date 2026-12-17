@@ -10,10 +10,10 @@ from grpc import StatusCode
 from helpers import make_candles, make_instrument
 from t_tech.invest.exceptions import RequestError, UnauthenticatedError
 
-from trading_boy.config import AppConfig, Mode, StrategyConfig
+from trading_boy.config import AppConfig, Mode, NewsConfig, StrategyConfig
 from trading_boy.engine import Engine, build_order_id, next_candle_boundary
 from trading_boy.errors import EngineFatal
-from trading_boy.models import OrderResult, Position, Side, Signal
+from trading_boy.models import NewsItem, OrderResult, Position, Side, Signal
 from trading_boy.risk import RiskLimits
 from trading_boy.session import TradingDay
 from trading_boy.state import BotState
@@ -53,6 +53,9 @@ class FakeBroker:
         self.orders = []  # (figi, side, lots, order_id)
         self.requested_counts = []
         self.calls = Counter()
+        self.news = []
+        self.news_error = None
+        self.news_windows = []
         days = []
         for offset in (-1, 0, 1):
             day = NOW.date() + timedelta(days=offset)
@@ -102,6 +105,13 @@ class FakeBroker:
             status="EXECUTION_REPORT_STATUS_FILL",
         )
 
+    def get_news(self, lookback, instrument_ids=()):
+        self.calls["get_news"] += 1
+        self.news_windows.append(lookback)
+        if self.news_error is not None:
+            raise self.news_error
+        return [item for item in self.news if not instrument_ids or item.overlaps(instrument_ids)]
+
 
 CONFIG_FIELDS = frozenset(field.name for field in fields(AppConfig))
 
@@ -128,6 +138,19 @@ def make_engine(broker, tmp_path, state=None, **overrides):
 
 def sides(broker):
     return [side for _, side, _, _ in broker.orders]
+
+
+def news_item(title, *, priority=False, instruments=("SBER_TQBR",)):
+    """Новость для гейта: время не важно — за окно отвечает брокер, не движок."""
+    return NewsItem(
+        id=1,
+        source="Лента",
+        title=title,
+        summary="",
+        priority=priority,
+        time=NOW,
+        instruments=instruments,
+    )
 
 
 def test_cross_up_places_one_market_buy(tmp_path):
@@ -309,6 +332,65 @@ def test_opposite_signals_in_missed_candles_cancel_out(tmp_path, caplog):
         make_engine(broker, tmp_path, state).tick()
     assert broker.orders == []
     assert "взаимно погашены" in caplog.text
+
+
+def test_negative_news_blocks_buy(tmp_path):
+    broker = FakeBroker(candles=series(FLAT + [200]))
+    broker.news = [news_item("Чистый убыток и новые санкции")]
+    state = BotState()
+    make_engine(broker, tmp_path, state).tick()
+    assert broker.orders == []
+    assert "покупка отложена" in state.instruments["SBER_TQBR"].last_action
+    # Свеча отмечена обработанной: этот сигнал не повторится, ждём следующего пересечения.
+    assert state.is_processed("SBER_TQBR", LAST_CLOSED)
+
+
+def test_neutral_news_does_not_block_buy(tmp_path):
+    broker = FakeBroker(candles=series(FLAT + [200]))
+    broker.news = [news_item("Сбербанк провел заседание совета директоров")]
+    make_engine(broker, tmp_path).tick()
+    assert sides(broker) == [Side.BUY]
+
+
+def test_sell_is_never_blocked_by_news(tmp_path):
+    broker = FakeBroker(candles=series(FLAT + [50]), lots=4)
+    broker.news = [news_item("Чистый убыток и новые санкции")]
+    make_engine(broker, tmp_path).tick()
+    assert sides(broker) == [Side.SELL]
+
+
+@pytest.mark.parametrize(("priority", "expected_orders"), [(False, 1), (True, 0)])
+def test_priority_news_counts_double(tmp_path, priority, expected_orders):
+    # «Трудности» — умеренный негатив (−0.7): порог −0.8 сам не пробивает,
+    # а важная по версии брокера новость (×2) — пробивает.
+    broker = FakeBroker(candles=series(FLAT + [200]))
+    broker.news = [news_item("Трудности", priority=priority)]
+    make_engine(broker, tmp_path).tick()
+    assert len(broker.orders) == expected_orders
+
+
+def test_news_gate_uses_the_configured_window(tmp_path):
+    broker = FakeBroker(candles=series(FLAT + [200]))
+    make_engine(broker, tmp_path, news=NewsConfig(window_hours=5)).tick()
+    assert broker.news_windows == [timedelta(hours=5)]
+    assert sides(broker) == [Side.BUY]
+
+
+def test_news_gate_can_be_disabled(tmp_path):
+    broker = FakeBroker(candles=series(FLAT + [200]))
+    broker.news = [news_item("Чистый убыток и новые санкции")]
+    make_engine(broker, tmp_path, news=NewsConfig(enabled=False)).tick()
+    assert sides(broker) == [Side.BUY]
+    assert broker.calls["get_news"] == 0
+
+
+def test_news_api_error_does_not_stop_trading(tmp_path, caplog):
+    broker = FakeBroker(candles=series(FLAT + [200]))
+    broker.news_error = RequestError(StatusCode.UNAVAILABLE, "новости недоступны", None)
+    with caplog.at_level(logging.WARNING, logger=ENGINE_LOGGER):
+        make_engine(broker, tmp_path).tick()
+    assert sides(broker) == [Side.BUY]
+    assert "новости недоступны" in caplog.text
 
 
 def test_next_candle_boundary():

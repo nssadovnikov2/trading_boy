@@ -53,7 +53,7 @@ MODE_TITLES = {
 # Ключи верхнего уровня в config.toml. Отличаются от имён полей AppConfig тем,
 # что секция [risk] хранится в поле limits.
 TOP_LEVEL_KEYS = frozenset(
-    ("account_id", "candle_interval", "instruments", "log_file", "mode", "risk", "sandbox", "sdk_error_hub", "state_path", "strategy")
+    ("account_id", "candle_interval", "instruments", "log_file", "mode", "news", "risk", "sandbox", "state_path", "strategy")
 )
 
 
@@ -64,6 +64,19 @@ class StrategyConfig:
 
     def build(self) -> SmaCrossStrategy:
         return SmaCrossStrategy(self.fast_period, self.slow_period)
+
+
+@dataclass(frozen=True)
+class NewsConfig:
+    """Новостной фильтр: негативный фон блокирует покупки."""
+
+    enabled: bool = True
+    window_hours: int = 24
+    min_score: Decimal = Decimal("0.8")
+
+    @property
+    def window(self) -> timedelta:
+        return timedelta(hours=self.window_hours)
 
 
 @dataclass(frozen=True)
@@ -81,9 +94,9 @@ class AppConfig:
     limits: RiskLimits = RiskLimits()
     strategy: StrategyConfig = StrategyConfig()
     sandbox: SandboxConfig = SandboxConfig()
+    news: NewsConfig = NewsConfig()
     state_path: Path = Path("state") / "state.json"
     log_file: Path | None = Path("logs") / "trading_boy.log"
-    sdk_error_hub: bool = False
 
     @property
     def interval(self) -> timedelta:
@@ -133,9 +146,9 @@ def _from_toml(raw: dict[str, Any], path: Path) -> AppConfig:
         limits=_load_risk(_section(raw, "risk", where, RiskLimits), where),
         strategy=_load_strategy(_section(raw, "strategy", where, StrategyConfig), where),
         sandbox=_load_sandbox(_section(raw, "sandbox", where, SandboxConfig), where),
+        news=_load_news(_section(raw, "news", where, NewsConfig), where),
         state_path=Path(_as_str(raw.get("state_path", "state/state.json"), f"{where}: state_path")),
         log_file=Path(log_file) if log_file else None,
-        sdk_error_hub=_as_bool(raw.get("sdk_error_hub", False), f"{where}: sdk_error_hub"),
     )
 
 
@@ -244,6 +257,20 @@ def _load_sandbox(section: Mapping[str, Any], where: str) -> SandboxConfig:
     if not name:
         raise ConfigError(f"{where}: account_name не может быть пустым")
     return SandboxConfig(pay_in_rub=pay_in, account_name=name)
+
+
+def _load_news(section: Mapping[str, Any], where: str) -> NewsConfig:
+    where = f"{where}: [news]"
+    config = NewsConfig(
+        enabled=_as_bool(section.get("enabled", _default(NewsConfig, "enabled")), f"{where}: enabled"),
+        window_hours=_as_int(section.get("window_hours", _default(NewsConfig, "window_hours")), f"{where}: window_hours"),
+        min_score=_as_decimal(section.get("min_score", _default(NewsConfig, "min_score")), f"{where}: min_score"),
+    )
+    if config.window_hours < 1:
+        raise ConfigError(f"{where}: window_hours должен быть >= 1, получено {config.window_hours}")
+    if config.min_score <= 0:
+        raise ConfigError(f"{where}: min_score должен быть > 0, получено {config.min_score}")
+    return config
 
 
 def parse_env_file(path: Path) -> dict[str, str]:

@@ -10,6 +10,7 @@ from trading_boy.config import (
     AppConfig,
     ConfigError,
     Mode,
+    NewsConfig,
     Secrets,
     find_account_id,
     load_config,
@@ -50,7 +51,6 @@ candle_interval = "15 min"
 instruments = ["sber_tqbr", "LKOH_TQBR"]
 state_path = "state/x.json"
 log_file = ""
-sdk_error_hub = true
 
 [strategy]
 fast_period = 10
@@ -64,6 +64,11 @@ max_position_rub = 15000.50
 [sandbox]
 pay_in_rub = 5000
 account_name = "test"
+
+[news]
+enabled = false
+window_hours = 12
+min_score = 1.5
 """,
     )
     config = load_config(path)
@@ -73,13 +78,13 @@ account_name = "test"
     assert config.instruments == ("SBER_TQBR", "LKOH_TQBR")
     assert config.state_path == Path("state/x.json")
     assert config.log_file is None
-    assert config.sdk_error_hub is True
     assert (config.strategy.fast_period, config.strategy.slow_period) == (10, 30)
     assert config.limits == RiskLimits(
         order_lots=2, max_order_lots=4, max_position_rub=Decimal("15000.50")
     )
     assert config.sandbox.account_name == "test"
     assert config.sandbox.pay_in_rub == Decimal(5000)
+    assert config.news == NewsConfig(enabled=False, window_hours=12, min_score=Decimal("1.5"))
 
 
 @pytest.mark.parametrize(
@@ -101,7 +106,9 @@ account_name = "test"
         ("[risk]\nmax_position_rub = nan", "max_position_rub"),
         ("[sandbox]\npay_in_rub = 0", "pay_in_rub"),
         ('[sandbox]\naccount_name = ""', "account_name"),
-        ('sdk_error_hub = "no"', "sdk_error_hub"),
+        ('[news]\nenabled = "yes"', "enabled"),
+        ("[news]\nwindow_hours = 0", "window_hours"),
+        ("[news]\nmin_score = 0", "min_score"),
         ("not valid toml =", "разобрать"),
     ],
 )

@@ -154,4 +154,12 @@ td.num, th.num { text-align: right; }
 .side.buy, .side.BUY { color: var(--green); }
 .side.sell, .side.SELL { color: var(--red); }
 
+.tone { font-weight: 600; font-size: 12px; }
+.tone.POSITIVE { color: var(--green); }
+.tone.NEGATIVE { color: var(--red); }
+.tone.NEUTRAL { color: var(--muted); }
+
+.small { font-size: 12px; margin: 0 0 8px; }
+.news-title { cursor: help; }
+
 footer { max-width: 1080px; margin: 8px auto 0; color: var(--muted); font-size: 12px; }

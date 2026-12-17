@@ -1,4 +1,5 @@
 import json
+from datetime import timedelta
 from decimal import Decimal
 
 from test_engine import FLAT, LAST_CLOSED, NOW, FakeBroker, series
@@ -142,6 +143,34 @@ def test_write_dashboard_is_atomic_and_readable(tmp_path):
     write_dashboard(data, path)
     assert json.loads(path.read_text(encoding="utf-8")) == data
     assert not path.with_name("data.json.tmp").exists()
+
+
+def test_news_block_filters_archive_by_instruments_and_window():
+    broker = DashboardBroker()
+    broker.candles["SBER_TQBR"] = series(FLAT)
+    archive = [
+        {"id": 1, "time": (NOW - timedelta(hours=1)).isoformat(), "source": "Лента",
+         "title": "Свежая по Сбербанку", "summary": "", "instruments": ["SBER_TQBR"],
+         "priority": False, "sentiment": {"value": -1.8, "class": "NEGATIVE", "matched": [["санкции", -1.2]]}},
+        {"id": 2, "time": (NOW - timedelta(hours=48)).isoformat(), "source": "Лента",
+         "title": "Старая за окном", "summary": "", "instruments": ["SBER_TQBR"],
+         "priority": False, "sentiment": {"value": 0.0, "class": "NEUTRAL", "matched": []}},
+        {"id": 3, "time": (NOW - timedelta(hours=2)).isoformat(), "source": "Лента",
+         "title": "По Лукойлу", "summary": "", "instruments": ["LKOH_TQBR"],
+         "priority": False, "sentiment": {"value": 0.0, "class": "NEUTRAL", "matched": []}},
+    ]
+    data = build_dashboard_data(broker, CONFIG, BotState(), account_id="acc-1", now=NOW, news=archive)
+    assert data["news"]["window_hours"] == 24
+    assert [item["id"] for item in data["news"]["items"]] == [1]
+    assert data["news"]["items"][0]["sentiment"]["class"] == "NEGATIVE"
+
+
+def test_news_block_is_empty_without_archive():
+    broker = DashboardBroker()
+    broker.candles["SBER_TQBR"] = series(FLAT)
+    data = build_dashboard_data(broker, CONFIG, BotState(), account_id="a", now=NOW)
+    assert data["news"]["items"] == []
+    assert data["news"]["window_hours"] == 24
 
 
 def test_empty_state_and_no_positions():

@@ -8,6 +8,8 @@ import uuid
 from collections.abc import Callable
 from datetime import UTC, date, datetime, timedelta
 
+from t_tech.invest.exceptions import InvestError
+
 from . import __version__
 from .broker.api import BrokerAPI
 from .config import MODE_TITLES, AppConfig, Mode
@@ -15,6 +17,7 @@ from .errors import EngineFatal, describe_api_error, is_fatal
 from .formatting import local_time
 from .models import Candle, InstrumentInfo, Side, Signal
 from .risk import RiskViolation, resolve_order_lots
+from .sentiment import score_news
 from .session import (
     TradingDay,
     is_tradable_status,
@@ -206,6 +209,13 @@ class Engine:
             return
 
         side = Side.BUY if target_long else Side.SELL
+        if side is Side.BUY:
+            reason = self._news_gate(instrument_id)
+            if reason is not None:
+                action = f"покупка отложена: {reason}"
+                self._state.mark_processed(instrument_id, last.time, last_signal, action)
+                logger.warning("%s: %s — %s", instrument_id, action, signal_note)
+                return
         requested = self._config.limits.order_lots if side is Side.BUY else held
         lots = resolve_order_lots(side, requested, info, held, last.close, self._config.limits)
         order_id = build_order_id(instrument_id, last.time, side)
@@ -246,6 +256,33 @@ class Engine:
             )
 
     # ------------------------------------------------------------------ данные с биржи
+
+    def _news_gate(self, instrument_id: str) -> str | None:
+        """Почему покупку надо отложить из-за новостей, или ``None``, если они не против.
+
+        Негативный фон за окно блокирует только покупку: продажа работает всегда,
+        и недоступность ленты новостей торговлю не останавливает. Важные по мнению
+        брокера новости (``priority``) весят вдвое больше.
+        """
+        news_config = self._config.news
+        if not news_config.enabled:
+            return None
+        try:
+            news = self._api.get_news(news_config.window, (instrument_id,))
+        except InvestError as exc:
+            logger.warning(
+                "%s: новости недоступны (%s) — фильтр пропущен",
+                instrument_id,
+                describe_api_error(exc),
+            )
+            return None
+        total = sum(
+            score_news(item.title, item.summary).value * (2.0 if item.priority else 1.0)
+            for item in news
+        )
+        if total <= -float(news_config.min_score):
+            return f"негативные новости за {news_config.window_hours} ч (счёт {total:.1f})"
+        return None
 
     def _instrument(self, instrument_id: str) -> InstrumentInfo:
         info = self._instruments.get(instrument_id)

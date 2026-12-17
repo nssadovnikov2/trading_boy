@@ -30,6 +30,69 @@
     "active_orders": [],
     "trades_total": 1
   },
+  "news": {
+    "window_hours": 24,
+    "items": [
+      {
+        "id": 1,
+        "time": "2026-12-17T13:05:00+00:00",
+        "source": "Т-Инвестиции",
+        "title": "Новые санкции против крупнейших банков",
+        "summary": "",
+        "instruments": [
+          "SBER_TQBR"
+        ],
+        "priority": true,
+        "sentiment": {
+          "value": -1.6,
+          "class": "NEGATIVE",
+          "matched": [
+            [
+              "новые санкции",
+              -1.6
+            ]
+          ]
+        }
+      },
+      {
+        "id": 2,
+        "time": "2026-12-17T10:05:00+00:00",
+        "source": "Т-Инвестиции",
+        "title": "Сбербанк отчитался о рекордной прибыли",
+        "summary": "",
+        "instruments": [
+          "SBER_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 1.6,
+          "class": "POSITIVE",
+          "matched": [
+            [
+              "рекордной прибыли",
+              1.6
+            ]
+          ]
+        }
+      },
+      {
+        "id": 3,
+        "time": "2026-12-17T03:05:00+00:00",
+        "source": "Т-Инвестиции",
+        "title": "Сбербанк провел заседание совета директоров",
+        "summary": "",
+        "instruments": [
+          "SBER_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      }
+    ]
+  },
   "instruments": [
     {
       "id": "SBER_TQBR",
@@ -1249,7 +1312,7 @@
       ],
       "trades": [
         {
-          "time": "2026-12-17T20:13:28+00:00",
+          "time": "2026-12-17T20:59:15+00:00",
           "candle_time": "2026-11-14T22:00:00+00:00",
           "side": "BUY",
           "lots": 3,

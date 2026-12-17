@@ -76,7 +76,7 @@ jobs:
         run: |
           git config user.name "trading_boy[bot]"
           git config user.email "actions@users.noreply.github.com"
-          for f in ci-state.json ci.env docs/data.json; do
+          for f in ci-state.json ci.env docs/data.json news-archive.json; do
             [ -f "$f" ] && git add "$f"
           done
           if ! git diff --staged --quiet; then

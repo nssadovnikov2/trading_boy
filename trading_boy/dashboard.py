@@ -18,6 +18,7 @@ from .broker.api import BrokerAPI
 from .config import MODE_TITLES, AppConfig
 from .indicators import sma
 from .models import Candle
+from .news_archive import recent_news
 from .state import BotState
 
 # Сколько последних свечей показывать на графике.
@@ -33,8 +34,13 @@ def build_dashboard_data(
     *,
     account_id: str,
     now: datetime,
+    news: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
-    """Собирает всё содержимое ``data.json``. Читает биржу и состояние, не пишет ничего."""
+    """Собирает всё содержимое ``data.json``. Читает биржу и состояние, не пишет ничего.
+
+    ``news`` — архив новостей (записи из :mod:`trading_boy.news_archive`); на панель
+    попадают только новости по инструментам робота за настроенное окно.
+    """
     strategy = config.strategy.build()
     snapshot = api.get_portfolio(account_id)
     trades_total = 0
@@ -104,6 +110,12 @@ def build_dashboard_data(
                 for order in snapshot.active_orders
             ],
             "trades_total": trades_total,
+        },
+        "news": {
+            "window_hours": config.news.window_hours,
+            "items": recent_news(
+                news or [], config.instruments, config.news.window_hours, now
+            ),
         },
         "instruments": instruments,
     }

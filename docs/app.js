@@ -92,6 +92,8 @@ function renderHeader() {
   badge.className = `badge ${data.mode === "real" ? "real" : "sandbox"}`;
   $("demo").classList.toggle("hidden", !state.demo);
   $("actions-link").href = ACTIONS_URL;
+  const news = data.news ? data.news.items : [];
+  $("news-count").textContent = news.length ? `новостей: ${news.length} за ${data.news.window_hours} ч` : "";
   updateAgo();
   renderStale();
 }
@@ -411,6 +413,37 @@ function renderTrades(instrument) {
   fillTable("trades", trades, "Сделок пока нет");
 }
 
+function renderNews() {
+  const block = state.data.news || { window_hours: 24, items: [] };
+  $("news-window").textContent = `${block.window_hours} ч`;
+  $("news-note").textContent = block.items.length ? `${block.items.length}` : "нет по инструментам";
+  const rows = block.items.map((item) => {
+    const tone = item.sentiment ? item.sentiment.class : "NEUTRAL";
+    const matched = item.sentiment && item.sentiment.matched.length
+      ? " — " + item.sentiment.matched.map(([phrase]) => phrase).join(", ")
+      : "";
+    const hint = item.sentiment
+      ? `оценка ${item.sentiment.value >= 0 ? "+" : ""}${item.sentiment.value.toFixed(1)}${matched}`
+      : "не оценено";
+    const row = el("tr");
+    const title = el("td", "news-title", item.title || "(без заголовка)");
+    title.title = hint;
+    row.append(
+      el("td", null, localTime(item.time)),
+      el("td", `tone ${tone}`, tone === "NEUTRAL" ? "—" : tone),
+      title,
+      el("td", null, item.source || "—")
+    );
+    if (item.priority) {
+      const mark = el("span", "muted", " ★");
+      mark.title = "важная новость по версии брокера";
+      title.append(mark);
+    }
+    return row;
+  });
+  fillTable("news", rows, "Новостей по инструментам за окно нет");
+}
+
 /* ---------------------------------------------------------------- каркас */
 
 function render() {
@@ -420,6 +453,7 @@ function render() {
   renderInstrument();
   renderPositions();
   renderOrders();
+  renderNews();
 }
 
 $("chart").addEventListener("mousemove", onHover);

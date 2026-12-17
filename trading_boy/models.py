@@ -111,6 +111,23 @@ class BrokerAccount:
 
 
 @dataclass(frozen=True)
+class NewsItem:
+    """Новость из ленты Т-Инвестиций. ``instruments`` — ``TICKER_CLASSCODE``."""
+
+    id: int
+    source: str
+    title: str
+    summary: str
+    priority: bool
+    time: datetime
+    instruments: tuple[str, ...] = ()
+
+    def overlaps(self, instrument_ids) -> bool:
+        """Относится ли новость хотя бы к одному из ``instrument_ids``."""
+        return any(instrument_id in self.instruments for instrument_id in instrument_ids)
+
+
+@dataclass(frozen=True)
 class PortfolioSnapshot:
     """Снимок счёта для команды ``status``."""
 

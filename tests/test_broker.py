@@ -3,37 +3,52 @@ from decimal import Decimal
 from types import SimpleNamespace
 
 import pytest
-from t_tech.invest.schemas import (
+from t_tech.invest.grpc import (
     Account,
     AccountStatus,
     AccountType,
     CandleInterval,
+    CancelOrderRequest,
+    GetAccountsRequest,
     GetAccountsResponse,
+    GetCandlesRequest,
     GetCandlesResponse,
+    GetOrdersRequest,
     GetOrdersResponse,
+    GetTradingStatusRequest,
     Instrument,
     InstrumentIdType,
+    InstrumentRequest,
     MoneyValue,
+    NewsInstrument,
+    NewsInstrumentInfo,
+    NewsItem as SdkNewsItem,
+    NewsResponse,
+    OpenSandboxAccountRequest,
     OpenSandboxAccountResponse,
     OrderDirection,
     OrderExecutionReportStatus,
     OrderState,
     OrderType,
     PortfolioPosition,
+    PortfolioRequest,
     PortfolioResponse,
+    PostOrderRequest,
     PostOrderResponse,
     Quotation,
+    SandboxPayInRequest,
     SandboxPayInResponse,
     SecurityTradingStatus,
     TradingDay as SdkTradingDay,
     TradingSchedule,
+    TradingSchedulesRequest,
     TradingSchedulesResponse,
 )
 from t_tech.invest.utils import MAX_INTERVALS
 from trading_boy.broker.api import API_INTERVALS, MAX_COUNT, TBankAPI, to_decimal
 from trading_boy.broker.sandbox import SandboxAPI
 from trading_boy.config import CANDLE_INTERVALS
-from trading_boy.models import InstrumentInfo, OrderResult, Position, Side
+from trading_boy.models import InstrumentInfo, NewsItem, OrderResult, Position, Side
 from trading_boy.session import TradingDay
 
 NOW = datetime(2026, 3, 4, 12, tzinfo=UTC)  # среда
@@ -43,6 +58,39 @@ FIGI = "BBG004730ZJ9"
 NORMAL = SecurityTradingStatus.SECURITY_TRADING_STATUS_NORMAL_TRADING
 FILL = OrderExecutionReportStatus.EXECUTION_REPORT_STATUS_FILL
 NEW = OrderExecutionReportStatus.EXECUTION_REPORT_STATUS_NEW
+
+
+def _fields(request):
+    """Поля request-объекта, которые проверяют тесты (sentinel-пустышки пропускаем)."""
+    skip = object()
+    return {
+        name: value
+        for name in ("instrument_id", "class_code", "id", "id_type", "from_", "to", "interval", "limit",
+                     "exchange", "account_id", "quantity", "direction", "order_type", "order_id",
+                     "amount", "name", "cursor")
+        if (value := getattr(request, name, skip)) is not skip
+    }
+
+
+def sdk_news(id, title, *, ticker="SBER", class_code="TQBR", priority=False, hours_ago=1):
+    """Новость как её отдаёт SDK, со сдвигом от реального «сейчас»."""
+    instruments = []
+    if ticker is not None:
+        instruments.append(
+            NewsInstrument(
+                instrument=NewsInstrumentInfo(instrument_uid="uid-1", ticker=ticker, class_code=class_code)
+            )
+        )
+    return SdkNewsItem(
+        id=id,
+        source="Лента",
+        title=title,
+        content="полный текст новости",
+        summary="краткое содержание",
+        priority=priority,
+        ts=datetime.now(UTC) - timedelta(hours=hours_ago),
+        instrument_id=instruments,
+    )
 
 
 def _split(value):
@@ -115,19 +163,22 @@ class FakeServices:
         self.schedules = []
         self.accounts = []
         self.cancelled = []
+        self.news_pages = []
         self.market_data = SimpleNamespace(
             get_candles=self.get_candles, get_trading_status=self.get_trading_status
         )
         self.instruments = SimpleNamespace(
-            get_instrument_by=self.get_instrument_by, trading_schedules=self.trading_schedules
+            get_instrument_by=self.get_instrument_by,
+            trading_schedules=self.trading_schedules,
+            news=self.news,
         )
         self.operations = SimpleNamespace(get_portfolio=self.get_portfolio)
         self.orders = SimpleNamespace(
             post_order=self.post_order, get_orders=self.get_orders, cancel_order=self.cancel_order
         )
-        self.users = SimpleNamespace(get_accounts=lambda: GetAccountsResponse(accounts=self.accounts))
+        self.users = SimpleNamespace(get_accounts=self.get_accounts)
         self.sandbox = SimpleNamespace(
-            get_sandbox_accounts=lambda: GetAccountsResponse(accounts=self.accounts),
+            get_sandbox_accounts=self.get_sandbox_accounts,
             open_sandbox_account=self.open_sandbox_account,
             sandbox_pay_in=self.sandbox_pay_in,
         )
@@ -135,48 +186,62 @@ class FakeServices:
     def _call(self, name, kwargs):
         self.calls.setdefault(name, []).append(kwargs)
 
-    def get_candles(self, **kwargs):
-        self._call("get_candles", kwargs)
-        candles = [c for c in self.candles if kwargs["from_"] <= c.time <= kwargs["to"]]
-        return GetCandlesResponse(candles=candles[: kwargs["limit"]])
+    def get_candles(self, request):
+        self._call("get_candles", _fields(request))
+        candles = [c for c in self.candles if request.from_ <= c.time <= request.to]
+        return GetCandlesResponse(candles=candles[: request.limit])
 
-    def get_trading_status(self, **kwargs):
-        self._call("get_trading_status", kwargs)
+    def get_trading_status(self, request):
+        self._call("get_trading_status", _fields(request))
         return SimpleNamespace(trading_status=self.status)
 
-    def get_instrument_by(self, **kwargs):
-        self._call("get_instrument_by", kwargs)
+    def get_instrument_by(self, request):
+        self._call("get_instrument_by", _fields(request))
         return SimpleNamespace(instrument=self.instrument)
 
-    def trading_schedules(self, **kwargs):
-        self._call("trading_schedules", kwargs)
+    def trading_schedules(self, request):
+        self._call("trading_schedules", _fields(request))
         return TradingSchedulesResponse(exchanges=self.schedules)
 
-    def get_portfolio(self, **kwargs):
-        self._call("get_portfolio", kwargs)
+    def get_portfolio(self, request):
+        self._call("get_portfolio", _fields(request))
         return PortfolioResponse(
             positions=self.positions, total_amount_portfolio=self.total, total_amount_currencies=money(100)
         )
 
-    def post_order(self, **kwargs):
-        self._call("post_order", kwargs)
+    def post_order(self, request):
+        self._call("post_order", _fields(request))
         return self.post_response
 
-    def get_orders(self, **kwargs):
-        self._call("get_orders", kwargs)
+    def get_orders(self, request):
+        self._call("get_orders", _fields(request))
         return GetOrdersResponse(orders=self.order_states)
 
-    def cancel_order(self, **kwargs):
-        self._call("cancel_order", kwargs)
-        self.cancelled.append(kwargs["order_id"])
+    def cancel_order(self, request):
+        self._call("cancel_order", _fields(request))
+        self.cancelled.append(request.order_id)
         return SimpleNamespace()
 
-    def open_sandbox_account(self, name):
-        self._call("open_sandbox_account", {"name": name})
+    def news(self, request):
+        self._call("news", _fields(request))
+        if self.news_pages:
+            return self.news_pages.pop(0)
+        return NewsResponse(items=[], has_next=False)
+
+    def get_accounts(self, request=None):
+        self._call("get_accounts", {})
+        return GetAccountsResponse(accounts=self.accounts)
+
+    def get_sandbox_accounts(self, request=None):
+        self._call("get_sandbox_accounts", {})
+        return GetAccountsResponse(accounts=self.accounts)
+
+    def open_sandbox_account(self, request):
+        self._call("open_sandbox_account", _fields(request))
         return OpenSandboxAccountResponse(account_id="sb-new")
 
-    def sandbox_pay_in(self, **kwargs):
-        self._call("sandbox_pay_in", kwargs)
+    def sandbox_pay_in(self, request):
+        self._call("sandbox_pay_in", _fields(request))
         return SandboxPayInResponse(balance=money(100_000))
 
 
@@ -441,3 +506,78 @@ def test_sandbox_list_open_and_pay_in(services):
     assert sandbox.pay_in("sb-new", Decimal("100000.5")) == Decimal(100_000)
     amount = services.calls["sandbox_pay_in"][0]["amount"]
     assert (amount.units, amount.nano, amount.currency) == (100_000, 500_000_000, "RUB")
+
+
+# --------------------------------------------------------------------------- новости
+
+
+def test_get_news_maps_items_and_filters_by_instrument(services):
+    services.news_pages = [
+        NewsResponse(
+            items=[
+                sdk_news(1, "Сбербанк", ticker="SBER", hours_ago=1),
+                sdk_news(2, "Лукойл", ticker="LKOH", class_code="TQBR", hours_ago=1),
+                sdk_news(3, "Без инструмента", ticker=None, hours_ago=1),
+            ],
+            has_next=False,
+        )
+    ]
+    news = TBankAPI(services).get_news(timedelta(days=1), ("SBER_TQBR",))
+    assert len(news) == 1
+    (only,) = news
+    assert (only.id, only.title, only.source) == (1, "Сбербанк", "Лента")
+    assert only.instruments == ("SBER_TQBR",)
+    assert only.priority is False
+    assert only.time.tzinfo is not None and only.time <= datetime.now(UTC)
+    # Полный текст новости наружу не отдаётся — только то, что нужно для оценки.
+    assert not hasattr(only, "content")
+
+
+def test_get_news_without_filter_returns_everything(services):
+    services.news_pages = [
+        NewsResponse(
+            items=[
+                sdk_news(1, "Первая", hours_ago=1),
+                sdk_news(2, "Вторая", ticker="LKOH", hours_ago=2),
+                sdk_news(3, "Третья", ticker=None, hours_ago=3),
+            ],
+            has_next=False,
+        )
+    ]
+    assert [item.id for item in TBankAPI(services).get_news(timedelta(days=1))] == [1, 2, 3]
+
+
+def test_get_news_paginates_with_cursor(services):
+    services.news_pages = [
+        NewsResponse(items=[sdk_news(1, "Первая", hours_ago=1)], has_next=True, next_cursor=42),
+        NewsResponse(items=[sdk_news(2, "Вторая", hours_ago=2)], has_next=False),
+    ]
+    news = TBankAPI(services).get_news(timedelta(days=1), ("SBER_TQBR",))
+    assert [item.id for item in news] == [1, 2]
+    assert [call["cursor"] for call in services.calls["news"]] == [None, 42]
+    assert all(call["limit"] == 1000 for call in services.calls["news"])
+
+
+def test_get_news_stops_when_a_page_is_entirely_old(services):
+    # Лента идёт от свежих к старым: страница целиком за окном — дальше читать незачем.
+    services.news_pages = [
+        NewsResponse(items=[sdk_news(1, "Свежая", hours_ago=1)], has_next=True, next_cursor=7),
+        NewsResponse(items=[sdk_news(2, "Старая", hours_ago=1000)], has_next=True, next_cursor=8),
+        NewsResponse(items=[sdk_news(3, "Ещё старее", hours_ago=2000)], has_next=False),
+    ]
+    news = TBankAPI(services).get_news(timedelta(days=1), ("SBER_TQBR",))
+    assert [item.id for item in news] == [1]
+    assert len(services.calls["news"]) == 2  # третью страницу не читали
+
+
+def test_get_news_never_reads_more_than_the_page_ceiling(services):
+    services.news_pages = [
+        NewsResponse(items=[sdk_news(index, "Свежая", hours_ago=0)], has_next=True, next_cursor=index)
+        for index in range(30)
+    ]
+    TBankAPI(services).get_news(timedelta(days=1), ("SBER_TQBR",))
+    assert len(services.calls["news"]) == 10  # MAX_NEWS_PAGES
+
+
+def test_empty_feed_gives_no_news(services):
+    assert TBankAPI(services).get_news(timedelta(days=1), ("SBER_TQBR",)) == []

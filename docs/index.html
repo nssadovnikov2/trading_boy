@@ -12,6 +12,7 @@
   <div class="badges">
     <span id="mode-badge" class="badge">…</span>
     <span id="updated" class="muted"></span>
+    <span id="news-count" class="muted"></span>
     <span id="demo" class="badge demo hidden">демо-данные</span>
     <a id="actions-link" target="_blank" rel="noopener"
        href="https://github.com/nssadovnikov2/trading_boy/actions/workflows/trade.yml">Actions&nbsp;↗</a>
@@ -63,6 +64,17 @@
     <h2>Сделки — <span id="trades-title"></span></h2>
     <table id="trades"><thead>
       <tr><th>Время</th><th>Свеча</th><th>Сторона</th><th>Лоты</th><th>Цена</th><th>Статус</th></tr>
+    </thead><tbody></tbody></table>
+  </section>
+
+  <section class="table-block wide">
+    <h2>Новости за <span id="news-window"></span> — <span id="news-note"></span></h2>
+    <p class="muted small">
+      Робот оценивает новости по словарю тональности: негативный фон блокирует покупку,
+      продажа работает всегда. Оценка — в подсказке у заголовка.
+    </p>
+    <table id="news"><thead>
+      <tr><th>Время</th><th>Тон</th><th>Заголовок</th><th>Источник</th></tr>
     </thead><tbody></tbody></table>
   </section>
 </main>

@@ -9,7 +9,7 @@ from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
 
-from t_tech.invest import Client
+from t_tech.invest.grpc import Client
 from t_tech.invest.exceptions import InvestError
 
 from . import __version__
@@ -36,6 +36,7 @@ from .engine import Engine
 from .errors import EngineFatal, describe_api_error
 from .formatting import local_time
 from .logging_setup import setup_logging
+from .news_archive import ARCHIVE_PATH, archive_news
 from .session import is_tradable_status, short_status
 from .state import BotState
 
@@ -293,9 +294,13 @@ def cmd_export_dashboard(config: AppConfig, secrets: Secrets, args: argparse.Nam
     now = datetime.now(UTC)
     with _client(token, mode, config) as services:
         api = TBankAPI(services)
-        data = build_dashboard_data(api, config, state, account_id=account_id, now=now)
+        # Архив новостей пополняется тем же проходом: он же — датасет для панели.
+        archive = archive_news(api, ARCHIVE_PATH)
+        data = build_dashboard_data(
+            api, config, state, account_id=account_id, now=now, news=archive
+        )
     write_dashboard(data, args.out)
-    print(f"Дашборд: {args.out} (обновлено {local_time(now)})")
+    print(f"Дашборд: {args.out}, новостей в архиве: {len(archive)} (обновлено {local_time(now)})")
     return 0
 
 
@@ -345,4 +350,4 @@ def cmd_backtest(config: AppConfig, secrets: Secrets, args: argparse.Namespace) 
 
 
 def _client(token: str, mode: Mode, config: AppConfig) -> Client:
-    return make_client(token, mode, enable_error_hub=config.sdk_error_hub)
+    return make_client(token, mode)

@@ -36,3 +36,8 @@ max_position_rub = 20000
 [sandbox]
 pay_in_rub = 100000
 account_name = "trading_boy_cloud"
+
+[news]
+enabled = true
+window_hours = 24
+min_score = 0.8
