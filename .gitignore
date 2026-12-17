@@ -1,0 +1,23 @@
+# Секреты: токены и id счёта
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Локальные данные робота: состояние и логи
+state/
+logs/
+
+# Личный конфиг; образец с описанием всех настроек — config.example.toml
+/config.toml
+
+.DS_Store
