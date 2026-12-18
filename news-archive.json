@@ -2,6 +2,373 @@
   "version": 1,
   "items": [
     {
+      "id": 110459571,
+      "time": "2026-12-18T00:03:14.149930+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Россия даст незамедлительный ответ в случае провокации с Приднестровьем - замглавы МИД РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459570,
+      "time": "2026-12-18T00:03:14.149187+00:00",
+      "source": "tass",
+      "title": "Минтранс предлагает обновить правила перевозки велосипедов и СИМ в метро",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459568,
+      "time": "2026-12-18T00:00:15.172077+00:00",
+      "source": "tass",
+      "title": "РОССИЯ ДАСТ НЕЗАМЕДЛИТЕЛЬНЫЙ ОТВЕТ В СЛУЧАЕ ПРОВОКАЦИИ С ПРИДНЕСТРОВЬЕМ, ЗАЯВИЛ ТАСС ЗАМГЛАВЫ МИД РФ ГАЛУЗИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459569,
+      "time": "2026-12-18T00:00:15.171538+00:00",
+      "source": "tass",
+      "title": "Объем объявленных госзакупок в России снизился на 7,5% за год",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -0.9,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "снизился",
+            -0.9
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110459567,
+      "time": "2026-12-18T00:00:03.204886+00:00",
+      "source": "ria",
+      "title": "Российским яхтсменам пригрозили недопуском к ЧМ в Португалии из-за флага РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459566,
+      "time": "2026-12-17T23:58:03.069556+00:00",
+      "source": "ria",
+      "title": "РОССИЙСКИМ ЯХТСМЕНАМ ПРИГРОЗИЛИ НЕДОПУСКОМ К ГОНКАМ НА ЧМ В ПОРТУГАЛИИ ПРИ ОТКАЗЕ УБРАТЬ НАЦИОНАЛЬНУЮ СИМВОЛИКУ, ЗАЯВИЛ РИА НОВОСТИ ТРЕНЕР СБОРНОЙ РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459565,
+      "time": "2026-12-17T23:56:15.920744+00:00",
+      "source": "interfax",
+      "title": "Суд в США приговорил россиянина к восьми годам тюремного заключения за кибератаки",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459564,
+      "time": "2026-12-17T23:42:18.177557+00:00",
+      "source": "interfax",
+      "title": "Аракчи заявил, что для завершения конфликта с Ираном США необходимо отменить санкции и снять блокаду",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.2,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "санкции",
+            -1.2
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110459563,
+      "time": "2026-12-17T23:38:14.168626+00:00",
+      "source": "tass",
+      "title": "Киев использует теракты против бежавших на Запад граждан Украины - Пушилин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459562,
+      "time": "2026-12-17T23:35:14.236787+00:00",
+      "source": "tass",
+      "title": "КИЕВ ИСПОЛЬЗУЕТ ТЕРАКТЫ ПРОТИВ БЕЖАВШИХ НА ЗАПАД ГРАЖДАН УКРАИНЫ - ПУШИЛИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459561,
+      "time": "2026-12-17T23:32:14.240818+00:00",
+      "source": "tass",
+      "title": "В Хакасии после аварии вернули холодную воду жителям 18 домов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459560,
+      "time": "2026-12-17T22:48:03.047528+00:00",
+      "source": "ria",
+      "title": "Верховный суд отказался пересматривать приговор Блиновской",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459559,
+      "time": "2026-12-17T22:47:05.021298+00:00",
+      "source": "ria",
+      "title": "ВЕРХОВНЫЙ СУД РОССИИ ОТКАЗАЛСЯ ПЕРЕСМАТРИВАТЬ ПРИГОВОР БЛОГЕРУ ЕЛЕНЕ БЛИНОВСКОЙ - МАТЕРИАЛЫ В РАСПОРЯЖЕНИИ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459558,
+      "time": "2026-12-17T22:30:16.048559+00:00",
+      "source": "tass",
+      "title": "Специалисты нашли в Coolify уязвимость с оценкой 9,9",
+      "summary": "",
+      "instruments": [
+        "YDEX_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459557,
+      "time": "2026-12-17T22:23:02.079215+00:00",
+      "source": "ria",
+      "title": "Двухпартийная делегация конгресса США планирует посетить Москву",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459556,
+      "time": "2026-12-17T22:21:03.180323+00:00",
+      "source": "ria",
+      "title": "КОНГРЕССВУМЕН ЛУНА ЗАЯВИЛА РИА НОВОСТИ, ЧТО В КОНГРЕССЕ США ПРОРАБАТЫВАЕТСЯ ВОПРОС ОРГАНИЗАЦИИ ВИЗИТА ДВУХПАРТИЙНОЙ ДЕЛЕГАЦИИ В МОСКВУ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459555,
+      "time": "2026-12-17T22:05:09.699482+00:00",
+      "source": "interfax",
+      "title": "Трамп считает, что пока рано определяться со следующим кандидатом в президенты от республиканцев",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459552,
+      "time": "2026-12-17T21:49:22.185637+00:00",
+      "source": "tass",
+      "title": "Сербский API Bank намерен оспорить включение в 22-й пакет антироссийских санкций ЕС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.2,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "санкций",
+            -1.2
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110459551,
+      "time": "2026-12-17T21:41:22.353298+00:00",
+      "source": "interfax",
+      "title": "Премьер Израиля Айзенкот обсудил безопасность на Ближнем Востоке с главой CENTCOM",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459549,
+      "time": "2026-12-17T21:28:39.178068+00:00",
+      "source": "tass",
+      "title": "Павла Христева и членов его банды признали виновными по делу об убийствах людей",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459548,
+      "time": "2026-12-17T21:23:11.195537+00:00",
+      "source": "tass",
+      "title": "ПАВЛА ХРИСТЕВА И ЧЛЕНОВ ЕГО БАНДЫ ПРИЗНАЛИ ВИНОВНЫМИ В ПОХИЩЕНИЯХ И УБИЙСТВАХ ЛЮДЕЙ И НЕ ЗАСЛУЖИВАЮЩИМИ СНИСХОЖДЕНИЯ - ВЕРДИКТ ПРИСЯЖНЫХ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459546,
+      "time": "2026-12-17T21:07:12.044539+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Молдавия форсированно переоснащает армию и заключает контракты с Киевом - Галузин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459545,
+      "time": "2026-12-17T21:05:22.907364+00:00",
+      "source": "tass",
+      "title": "МОЛДАВИЯ ФОРСИРОВАННО ПЕРЕОСНАЩАЕТ АРМИЮ И ЗАКЛЮЧАЕТ ДОКУМЕНТЫ С КИЕВОМ, ЗАЯВИЛ ТАСС ЗАМГЛАВЫ МИД РФ ГАЛУЗИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459543,
+      "time": "2026-12-17T21:02:53.843159+00:00",
+      "source": "interfax",
+      "title": "Министр обороны Израиля и глава CENTCOM обсудили ситуацию вокруг Ирана",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110459542,
+      "time": "2026-12-17T21:02:05.984187+00:00",
+      "source": "ria",
+      "title": "Роспотребнадзор: 2 тонны сырья без маркировки изъято на производстве БАД в Москве",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110459541,
       "time": "2026-12-17T21:00:21.195138+00:00",
       "source": "tass",
