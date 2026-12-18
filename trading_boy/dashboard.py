@@ -16,6 +16,7 @@ from typing import Any
 from . import __version__
 from .broker.api import BrokerAPI
 from .config import MODE_TITLES, AppConfig
+from .control import ControlState
 from .indicators import sma
 from .models import Candle
 from .news_archive import recent_news
@@ -35,11 +36,13 @@ def build_dashboard_data(
     account_id: str,
     now: datetime,
     news: list[dict[str, Any]] | None = None,
+    control: ControlState | None = None,
 ) -> dict[str, Any]:
     """Собирает всё содержимое ``data.json``. Читает биржу и состояние, не пишет ничего.
 
     ``news`` — архив новостей (записи из :mod:`trading_boy.news_archive`); на панель
     попадают только новости по инструментам робота за настроенное окно.
+    ``control`` — состояние пульта: страница показывает, разрешён ли вход в сделки.
     """
     strategy = config.strategy.build()
     snapshot = api.get_portfolio(account_id)
@@ -85,6 +88,10 @@ def build_dashboard_data(
         "mode_title": MODE_TITLES[config.mode],
         "account_id": account_id,
         "strategy": {"fast_period": strategy.fast_period, "slow_period": strategy.slow_period},
+        "control": {
+            "trading_enabled": control.trading_enabled if control else True,
+            "instruments": list(control.instruments) if control and control.instruments is not None else None,
+        },
         "portfolio": {
             "total": _money(snapshot.total.value, snapshot.total.currency)
             if snapshot.total is not None

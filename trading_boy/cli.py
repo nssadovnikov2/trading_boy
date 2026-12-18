@@ -5,9 +5,11 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
+from dataclasses import replace
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
+from uuid import uuid4
 
 from t_tech.invest.grpc import Client
 from t_tech.invest.exceptions import InvestError
@@ -31,12 +33,15 @@ from .config import (
     resolve_token,
     set_env_value,
 )
+from .control import CONTROL_PATH, ControlState, load_control
 from .dashboard import build_dashboard_data, write_dashboard
 from .engine import Engine
 from .errors import EngineFatal, describe_api_error
 from .formatting import local_time
 from .logging_setup import setup_logging
+from .models import Side
 from .news_archive import ARCHIVE_PATH, archive_news
+from .serve import run_server
 from .session import is_tradable_status, short_status
 from .state import BotState
 
@@ -100,6 +105,17 @@ def build_parser() -> argparse.ArgumentParser:
     _add_real_flag(cancel)
     cancel.add_argument("--yes", "-y", action="store_true", help="не спрашивать подтверждение")
     cancel.set_defaults(handler=cmd_cancel_all)
+
+    close = commands.add_parser("close-position", help="немедленно закрыть позицию по FIGI рыночной продажей")
+    _add_real_flag(close)
+    close.add_argument("figi", help="FIGI инструмента, позицию которого закрыть")
+    close.set_defaults(handler=cmd_close_position)
+
+    serve = commands.add_parser("serve", help="дашборд с пультом управления (локальный сервер)")
+    serve.add_argument("--port", type=int, default=8765, help="порт (по умолчанию 8765)")
+    serve.add_argument("--host", default="127.0.0.1", help="адрес (по умолчанию 127.0.0.1 — только этот компьютер)")
+    serve.add_argument("--docs", type=Path, default=Path("docs"), help="папка дашборда (по умолчанию docs)")
+    serve.set_defaults(handler=cmd_serve)
 
     backtest = commands.add_parser("backtest", help="прогон стратегии на исторических свечах; заявок нет")
     backtest.add_argument("--days", type=int, default=365, help="сколько дней истории взять (по умолчанию 365)")
@@ -225,19 +241,82 @@ def cmd_check(config: AppConfig, secrets: Secrets, args: argparse.Namespace) -> 
     return 0
 
 
+def apply_control(config: AppConfig, control: ControlState) -> AppConfig:
+    """Настройки с учётом пульта: список инструментов из ``control.json`` замещает
+    конфигурационный (пульт пишет полный список, которым разрешено торговать)."""
+    if control.instrument_list is not None:
+        return replace(config, instruments=control.instrument_list)
+    return config
+
+
 def cmd_run(config: AppConfig, secrets: Secrets, args: argparse.Namespace) -> int:
     mode = resolve_mode(config, args.real)
     token = resolve_token(secrets, mode)
     account_id = resolve_account_id(secrets, config)
+    control = load_control(CONTROL_PATH)
+    config = apply_control(config, control)
     state = BotState.load(config.state_path)
     with _client(token, mode, config) as services:
         engine = Engine(
-            TBankAPI(services), config, state, account_id=account_id, mode=mode, dry_run=args.dry_run
+            TBankAPI(services),
+            config,
+            state,
+            account_id=account_id,
+            mode=mode,
+            dry_run=args.dry_run,
+            trading_enabled=control.trading_enabled,
         )
         if args.once:
             engine.tick()
         else:
             engine.run()
+    return 0
+
+
+def close_position_operation(api: TBankAPI, account_id: str, figi: str) -> str:
+    """Закрывает позицию по FIGI: снимает его активные заявки и продаёт остаток
+    рыночной заявкой. Возвращает текст результата для пользователя."""
+    position = api.get_positions(account_id).get(figi)
+    if position is None:
+        return f"Позиции {figi} нет — закрывать нечего."
+    cancelled = sum(
+        1 for order in api.get_orders(account_id) if order.instrument_id == figi and api_cancel(api, account_id, order.order_id)
+    )
+    order = api.post_order(account_id, figi, Side.SELL, position.lots, f"close-{uuid4()}")
+    status = order.status.removeprefix("EXECUTION_REPORT_STATUS_")
+    return (
+        f"Позиция {figi} закрыта: продано {order.executed_lots} из {order.requested_lots} лот. "
+        f"по цене {order.executed_price or '—'} ({status}); заявок снято: {cancelled}"
+    )
+
+
+def cmd_close_position(config: AppConfig, secrets: Secrets, args: argparse.Namespace) -> int:
+    mode = resolve_mode(config, args.real)
+    token = resolve_token(secrets, mode)
+    account_id = resolve_account_id(secrets, config)
+    with _client(token, mode, config) as services:
+        print(close_position_operation(TBankAPI(services), account_id, args.figi))
+    return 0
+
+
+def api_cancel(api: TBankAPI, account_id: str, order_id: str) -> bool:
+    """Снимает заявку, если сервис это умеет; команда закрытия не должна падать
+    из-за одной неудачной отмены."""
+    try:
+        api.cancel_order(account_id, order_id)
+        return True
+    except InvestError as exc:
+        print(f"Заявка {order_id[:8]} не снята: {describe_api_error(exc)}")
+        return False
+
+
+def cmd_serve(config: AppConfig, secrets: Secrets, args: argparse.Namespace) -> int:
+    run_server(
+        docs_dir=args.docs,
+        control_path=CONTROL_PATH,
+        host=args.host,
+        port=args.port,
+    )
     return 0
 
 
@@ -290,6 +369,8 @@ def cmd_export_dashboard(config: AppConfig, secrets: Secrets, args: argparse.Nam
     mode = resolve_mode(config, args.real)
     token = resolve_token(secrets, mode)
     account_id = resolve_account_id(secrets, config)
+    control = load_control(CONTROL_PATH)
+    config = apply_control(config, control)
     state = BotState.load(config.state_path)
     now = datetime.now(UTC)
     with _client(token, mode, config) as services:
@@ -297,7 +378,7 @@ def cmd_export_dashboard(config: AppConfig, secrets: Secrets, args: argparse.Nam
         # Архив новостей пополняется тем же проходом: он же — датасет для панели.
         archive = archive_news(api, ARCHIVE_PATH)
         data = build_dashboard_data(
-            api, config, state, account_id=account_id, now=now, news=archive
+            api, config, state, account_id=account_id, now=now, news=archive, control=control
         )
     write_dashboard(data, args.out)
     print(f"Дашборд: {args.out}, новостей в архиве: {len(archive)} (обновлено {local_time(now)})")

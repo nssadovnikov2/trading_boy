@@ -79,7 +79,7 @@ async function loadData() {
   }
   state.data = await response.json();
   state.demo = demo;
-  render();
+  await render();
 }
 
 /* ---------------------------------------------------------------- шапка */
@@ -365,6 +365,140 @@ function fillTable(id, rows, emptyText) {
   body.append(...rows);
 }
 
+/* ---------------------------------------------------------------- пульт */
+
+const PULT = {
+  live: false,          // отвечает ли /api/control
+  control: null,        // {trading_enabled, instruments}
+};
+
+function pultNote(text, isError = false) {
+  const note = $("pult-note");
+  note.classList.remove("hidden");
+  note.classList.toggle("error", isError);
+  note.innerHTML = "";
+  if (!isError) {
+    const link = el("a", null, "Ход выполнения — во вкладке Actions");
+    link.href = ACTIONS_URL;
+    link.target = "_blank";
+    link.rel = "noopener";
+    note.append(document.createTextNode(text + " "), link);
+  } else {
+    note.textContent = text;
+  }
+}
+
+async function pultFetch(url, payload) {
+  const response = await fetch(url, {
+    method: payload ? "POST" : "GET",
+    headers: payload ? { "Content-Type": "application/json" } : undefined,
+    body: payload ? JSON.stringify(payload) : undefined,
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok || !data.ok) {
+    throw new Error(data.message || `Сервер пульта ответил ошибкой (${response.status})`);
+  }
+  return data;
+}
+
+async function pultCommand(payload, confirmText) {
+  if (confirmText && !window.confirm(confirmText)) return;
+  try {
+    const data = await pultFetch("/api/command", payload);
+    pultNote(data.message);
+  } catch (error) {
+    pultNote(error.message, true);
+  }
+}
+
+function renderPultControl() {
+  const control = PULT.control;
+  const toggle = $("trade-toggle");
+  toggle.checked = control.trading_enabled;
+  $("trade-state").textContent = control.trading_enabled ? "разрешён" : "остановлен";
+
+  const chips = $("instrument-chips");
+  chips.replaceChildren();
+  const list = control.instruments || state.data.instruments.map((item) => item.id);
+  for (const id of list) {
+    const chip = el("span", "chip");
+    const label = el("span", null, id);
+    const remove = el("button", null, "×");
+    remove.title = `Убрать ${id} из списка для торговли`;
+    remove.addEventListener("click", async () => {
+      const remaining = list.filter((other) => other !== id);
+      try {
+        const data = await pultFetch("/api/control", { instruments: remaining.length ? remaining : [] });
+        PULT.control = data.control;
+        renderPultControl();
+        pultNote(data.message);
+      } catch (error) {
+        pultNote(error.message, true);
+      }
+    });
+    chip.append(label, remove);
+    chips.append(chip);
+  }
+}
+
+async function initPult() {
+  // Позиции: кнопка «Закрыть» появляется только когда пульт жив.
+  try {
+    const data = await pultFetch("/api/control");
+    PULT.live = true;
+    PULT.control = data.control;
+  } catch {
+    PULT.live = false;
+  }
+  $("pult").classList.toggle("hidden", !PULT.live);
+  $("pult-off").classList.toggle("hidden", PULT.live);
+  if (!PULT.live) return;
+
+  renderPultControl();
+
+  $("trade-toggle").addEventListener("change", async (event) => {
+    const enabled = event.target.checked;
+    try {
+      const data = await pultFetch("/api/control", { trading_enabled: enabled });
+      PULT.control = data.control;
+      renderPultControl();
+      pultNote(data.message);
+    } catch (error) {
+      pultNote(error.message, true);
+      renderPultControl(); // вернуть реальное состояние
+    }
+  });
+
+  $("cancel-all").addEventListener("click", () =>
+    pultCommand({ command: "cancel-all" }, "Снять все активные заявки счёта?")
+  );
+
+  const addInstrument = $("add-instrument");
+  const addInstrumentBtn = $("add-instrument-btn");
+  const add = async () => {
+    const value = addInstrument.value.trim().toUpperCase();
+    if (!value) return;
+    const current = PULT.control.instruments || state.data.instruments.map((item) => item.id);
+    if (current.includes(value)) {
+      pultNote(`${value} уже в списке`, true);
+      return;
+    }
+    try {
+      const data = await pultFetch("/api/control", { instruments: [...current, value] });
+      PULT.control = data.control;
+      renderPultControl();
+      pultNote(data.message);
+      addInstrument.value = "";
+    } catch (error) {
+      pultNote(error.message, true);
+    }
+  };
+  addInstrumentBtn.addEventListener("click", add);
+  addInstrument.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") add();
+  });
+}
+
 function renderPositions() {
   const data = state.data;
   const positions = data.portfolio.positions.map((position) => {
@@ -374,6 +508,23 @@ function renderPositions() {
       el("td", "num", String(position.lots)),
       el("td", "num", position.average_price ? number(position.average_price) : "—")
     );
+    const actions = el("td");
+    if (PULT.live) {
+      const close = el("button", "btn small-btn danger", "Закрыть");
+      close.title = `Продать всю позицию ${position.instrument_id} по рынку`;
+      close.addEventListener("click", (event) => {
+        const figi = event.target.closest("tr").dataset.figi;
+        pultCommand(
+          { command: "close-position", figi },
+          `Закрыть позицию ${position.instrument_id}: продать ${position.lots} лот. по рынку?`
+        );
+      });
+      actions.append(close);
+    } else {
+      actions.append(el("span", "muted", ""));
+    }
+    row.dataset.figi = position.instrument_id;
+    row.append(actions);
     return row;
   });
   fillTable("positions", positions, "Нет позиций");
@@ -446,11 +597,12 @@ function renderNews() {
 
 /* ---------------------------------------------------------------- каркас */
 
-function render() {
+async function render() {
   renderHeader();
   renderCards();
   renderTabs();
   renderInstrument();
+  await initPult(); // от него зависит, показывать ли кнопки в позициях
   renderPositions();
   renderOrders();
   renderNews();

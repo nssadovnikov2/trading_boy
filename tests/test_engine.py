@@ -114,6 +114,7 @@ class FakeBroker:
 
 
 CONFIG_FIELDS = frozenset(field.name for field in fields(AppConfig))
+ENGINE_KWARGS = {"account_id", "mode", "dry_run", "trading_enabled", "clock", "sleep", "wake_buffer"}
 
 
 def make_engine(broker, tmp_path, state=None, **overrides):
@@ -131,7 +132,7 @@ def make_engine(broker, tmp_path, state=None, **overrides):
         "account_id": "acc-1",
         "mode": Mode.SANDBOX,
         "clock": lambda: NOW,
-        **{key: value for key, value in overrides.items() if key not in CONFIG_FIELDS},
+        **{key: value for key, value in overrides.items() if key in ENGINE_KWARGS},
     }
     return Engine(broker, config, state if state is not None else BotState(), **engine_options)
 
@@ -382,6 +383,26 @@ def test_news_gate_can_be_disabled(tmp_path):
     make_engine(broker, tmp_path, news=NewsConfig(enabled=False)).tick()
     assert sides(broker) == [Side.BUY]
     assert broker.calls["get_news"] == 0
+
+
+def test_trading_disabled_from_pult_blocks_buy_only(tmp_path):
+    broker = FakeBroker(candles=series(FLAT + [200]))
+    state = BotState()
+    make_engine(broker, tmp_path, state, trading_enabled=False).tick()
+    assert broker.orders == []
+    assert "с пульта" in state.instruments["SBER_TQBR"].last_action
+    assert state.is_processed("SBER_TQBR", LAST_CLOSED)  # сигнал не повторится
+
+    # Продажа при выключенной торговле работает: закрыть позицию можно всегда.
+    seller = FakeBroker(candles=series(FLAT + [50]), lots=4)
+    make_engine(seller, tmp_path, trading_enabled=False).tick()
+    assert sides(seller) == [Side.SELL]
+
+
+def test_trading_enabled_by_default(tmp_path):
+    broker = FakeBroker(candles=series(FLAT + [200]))
+    make_engine(broker, tmp_path).tick()
+    assert sides(broker) == [Side.BUY]
 
 
 def test_news_api_error_does_not_stop_trading(tmp_path, caplog):

@@ -341,13 +341,17 @@ class TBankAPI:
             )
         return orders
 
+    def cancel_order(self, account_id: str, order_id: str) -> None:
+        """Снимает одну заявку счёта."""
+        self._services.orders.cancel_order(
+            CancelOrderRequest(account_id=account_id, order_id=order_id)
+        )
+
     def cancel_all_orders(self, account_id: str) -> int:
         """Снимает все активные заявки счёта. Возвращает, сколько снято."""
         cancelled = 0
         for order in self.get_orders(account_id):
-            self._services.orders.cancel_order(
-                CancelOrderRequest(account_id=account_id, order_id=order.order_id)
-            )
+            self.cancel_order(account_id, order.order_id)
             cancelled += 1
         return cancelled
 

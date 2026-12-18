@@ -22,6 +22,11 @@ on:
           - setup
           - cancel-all
           - check
+          - close-position
+      figi:
+        description: "FIGI для close-position"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -61,10 +66,11 @@ jobs:
       - name: Команда робота
         run: |
           case "${{ inputs.command || 'tick' }}" in
-            setup)      python -m trading_boy --config config.ci.toml --env ci.env setup-sandbox --yes ;;
-            cancel-all) python -m trading_boy --config config.ci.toml --env ci.env cancel-all --yes ;;
-            check)      python -m trading_boy --config config.ci.toml --env ci.env check ;;
-            *)          python -m trading_boy --config config.ci.toml --env ci.env run --once ;;
+            setup)         python -m trading_boy --config config.ci.toml --env ci.env setup-sandbox --yes ;;
+            cancel-all)    python -m trading_boy --config config.ci.toml --env ci.env cancel-all --yes ;;
+            check)         python -m trading_boy --config config.ci.toml --env ci.env check ;;
+            close-position) python -m trading_boy --config config.ci.toml --env ci.env close-position "${{ inputs.figi }}" ;;
+            *)             python -m trading_boy --config config.ci.toml --env ci.env run --once ;;
           esac
 
       - name: Данные дашборда

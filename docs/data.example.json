@@ -1,6 +1,6 @@
 {
   "bot": "trading_boy",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "updated_at": "2026-12-17T15:05:00+00:00",
   "mode": "sandbox",
   "mode_title": "ПЕСОЧНИЦА — виртуальные деньги",
@@ -8,6 +8,10 @@
   "strategy": {
     "fast_period": 20,
     "slow_period": 50
+  },
+  "control": {
+    "trading_enabled": true,
+    "instruments": null
   },
   "portfolio": {
     "total": {
@@ -1312,7 +1316,7 @@
       ],
       "trades": [
         {
-          "time": "2026-12-17T20:59:15+00:00",
+          "time": "2026-12-18T07:09:17+00:00",
           "candle_time": "2026-11-14T22:00:00+00:00",
           "side": "BUY",
           "lots": 3,

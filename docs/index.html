@@ -28,6 +28,30 @@
 <main>
   <section id="cards" class="cards"></section>
 
+  <section id="pult" class="pult hidden">
+    <h2>Пульт</h2>
+    <div class="pult-row">
+      <label class="switch">
+        <input type="checkbox" id="trade-toggle">
+        <span class="slider"></span>
+        <span class="switch-label">Вход в сделки <b id="trade-state">разрешён</b></span>
+      </label>
+      <button id="cancel-all" class="btn">Снять все заявки</button>
+    </div>
+    <div class="pult-row">
+      <span class="muted">Инструменты:</span>
+      <span id="instrument-chips" class="chips"></span>
+      <input id="add-instrument" type="text" placeholder="TICKER_TQBR" maxlength="20">
+      <button id="add-instrument-btn" class="btn small-btn">+</button>
+    </div>
+    <div id="pult-note" class="pult-note muted hidden"></div>
+    <noscript>Пульту нужен JavaScript.</noscript>
+  </section>
+  <section id="pult-off" class="pult-off hidden">
+    Пульт неактивен: страница открыта без сервера пульта. Управление доступно при запуске
+    <code>.venv/bin/python -m trading_boy serve</code> — тогда здесь появятся кнопки.
+  </section>
+
   <section class="chart-block">
     <div class="chart-head">
       <nav id="tabs" class="tabs"></nav>
@@ -49,7 +73,7 @@
     <div class="table-block">
       <h2>Позиции</h2>
       <table id="positions"><thead>
-        <tr><th>Инструмент</th><th>Лоты</th><th>Средняя цена</th></tr>
+        <tr><th>Инструмент</th><th>Лоты</th><th>Средняя цена</th><th></th></tr>
       </thead><tbody></tbody></table>
     </div>
     <div class="table-block">

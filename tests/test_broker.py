@@ -164,6 +164,7 @@ class FakeServices:
         self.accounts = []
         self.cancelled = []
         self.news_pages = []
+        self.echo_orders = False
         self.market_data = SimpleNamespace(
             get_candles=self.get_candles, get_trading_status=self.get_trading_status
         )
@@ -211,6 +212,16 @@ class FakeServices:
 
     def post_order(self, request):
         self._call("post_order", _fields(request))
+        if self.echo_orders:
+            # Режим для команд закрытия: заявка «исполняется» ровно так, как просили.
+            return PostOrderResponse(
+                order_id=f"echo-{request.order_id[:8]}",
+                execution_report_status=FILL,
+                lots_requested=request.quantity,
+                lots_executed=request.quantity,
+                executed_order_price=money(300),
+                message="",
+            )
         return self.post_response
 
     def get_orders(self, request):

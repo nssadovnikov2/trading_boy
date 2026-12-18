@@ -69,6 +69,7 @@ class Engine:
         account_id: str,
         mode: Mode,
         dry_run: bool = False,
+        trading_enabled: bool = True,
         clock: Callable[[], datetime] = _utcnow,
         sleep: Callable[[float], None] = time.sleep,
         wake_buffer: timedelta = WAKE_BUFFER,
@@ -79,6 +80,7 @@ class Engine:
         self._account_id = account_id
         self._mode = mode
         self._dry_run = dry_run
+        self._trading_enabled = trading_enabled
         self._clock = clock
         self._sleep = sleep
         self._wake_buffer = wake_buffer
@@ -209,6 +211,11 @@ class Engine:
             return
 
         side = Side.BUY if target_long else Side.SELL
+        if side is Side.BUY and not self._trading_enabled:
+            action = "покупка запрещена с пульта (торговля остановлена)"
+            self._state.mark_processed(instrument_id, last.time, last_signal, action)
+            logger.warning("%s: %s — %s", instrument_id, action, signal_note)
+            return
         if side is Side.BUY:
             reason = self._news_gate(instrument_id)
             if reason is not None:
@@ -322,6 +329,8 @@ class Engine:
         logger.info("=== trading_boy %s: %s ===", __version__, MODE_TITLES[self._mode])
         if self._dry_run:
             logger.info("Режим dry run: заявки не выставляются, робот только пишет в журнал, что сделал бы.")
+        if not self._trading_enabled:
+            logger.warning("Вход в сделки запрещён с пульта: покупок не будет, продажи работают.")
         logger.info("Счёт: %s", self._account_id)
         logger.info(
             "Инструменты: %s; свечи: %s",
