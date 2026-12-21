@@ -2,6 +2,2022 @@
   "version": 1,
   "items": [
     {
+      "id": 110464474,
+      "time": "2026-12-21T23:15:50.051871+00:00",
+      "source": "tass",
+      "title": "Польские перевозчики страдают из-за \"безумных действий\" ряда стран ЕС - Пушилин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464473,
+      "time": "2026-12-21T23:12:42.038243+00:00",
+      "source": "tass",
+      "title": "В России с января начнет действовать ГОСТ на игрушечное оружие",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464472,
+      "time": "2026-12-21T23:11:59.050633+00:00",
+      "source": "tass",
+      "title": "В РФ планируют построить ГЭС общей мощностью 7,7 ГВт до 2050 года - Цивилев",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464471,
+      "time": "2026-12-21T23:10:45.241549+00:00",
+      "source": "tass",
+      "title": "Иран поразил американский ЗРК Patriot в Кувейте - КСИР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464470,
+      "time": "2026-12-21T23:00:45.025189+00:00",
+      "source": "tass",
+      "title": "Число компаний в сфере животноводства в РФ сократилось почти на тыс. за год - исследование",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464469,
+      "time": "2026-12-21T22:55:58.221737+00:00",
+      "source": "tass",
+      "title": "В АТОР заявили о завершении организованного российского туризма в Черногории",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464468,
+      "time": "2026-12-21T22:44:39.174512+00:00",
+      "source": "tass",
+      "title": "Три популярных ИИ были использованы в кибератаках на Россию в 2026 году - компания",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464467,
+      "time": "2026-12-21T22:37:53.938054+00:00",
+      "source": "interfax",
+      "title": "Кувейтские силы ПВО отражают налет иранских ракет и беспилотников - армия Кувейта",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464466,
+      "time": "2026-12-21T22:31:58.069934+00:00",
+      "source": "interfax",
+      "title": "Американские гарантии безопасности Украине зависят от договоренностей между РФ и Европой - Кушнер",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464465,
+      "time": "2026-12-21T22:13:48.992493+00:00",
+      "source": "interfax",
+      "title": "СБ ООН поддержал кандидатуру Кэтрин Поллард на пост и.о. генсека (версия 2)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464463,
+      "time": "2026-12-21T22:03:58.176733+00:00",
+      "source": "tass",
+      "title": "Системы ПВО Кувейта отражают удары ракет и беспилотников - армия",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464461,
+      "time": "2026-12-21T21:53:36.167539+00:00",
+      "source": "tass",
+      "title": "Аэропорт Калуги приостановил прием и выпуск воздушных судов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464460,
+      "time": "2026-12-21T21:52:21.620869+00:00",
+      "source": "interfax",
+      "title": "Рахмон и Жапаров обсудили расширение торгово-экономического сотрудничества",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464458,
+      "time": "2026-12-21T21:46:42.985560+00:00",
+      "source": "interfax",
+      "title": "СБ ООН поддержал кандидатуру Кэтрин Поллард на пост и.о. генсека",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464457,
+      "time": "2026-12-21T21:39:11.969877+00:00",
+      "source": "interfax",
+      "title": "ВМС Ирана сообщили о подрыве очередного танкера в Ормузском проливе - СМИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464456,
+      "time": "2026-12-21T21:36:13.083859+00:00",
+      "source": "ria",
+      "title": "Экс-супруг Лерчек погасил штраф в 194,5 млн руб по делу о незаконных валютных операциях",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -0.9,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "штраф",
+            -0.9
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464455,
+      "time": "2026-12-21T21:29:37.039076+00:00",
+      "source": "tass",
+      "title": "Кушнер увязал гарантии безопасности Украины с пересмотром системы безопасности в Европе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464453,
+      "time": "2026-12-21T21:25:12.929211+00:00",
+      "source": "interfax",
+      "title": "Носитель Super Heavy совершил посадку на стартовую площадку после запуска корабля Starship",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464452,
+      "time": "2026-12-21T21:23:59.570944+00:00",
+      "source": "interfax",
+      "title": "Путин поблагодарил энергетиков за оперативное восстановление электроснабжения в Новороссии, Донбассе и на приграничных территориях",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464451,
+      "time": "2026-12-21T21:19:14.014869+00:00",
+      "source": "ria",
+      "title": "Путин: от работы энергетического комплекса зависит наращивание промышленного потенциала РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464450,
+      "time": "2026-12-21T21:17:43.321706+00:00",
+      "source": "tass",
+      "title": "США ПРИМУТ РЕШЕНИЕ ПО ГАРАНТИЯМ БЕЗОПАСНОСТИ ДЛЯ УКРАИНЫ ТОЛЬКО ПОСЛЕ ТОГО, КАК РОССИЯ И ЕВРОПА ВЫРАБОТАЮТ НОВЫЕ РАМКИ БЕЗОПАСНОСТИ В РЕГИОНЕ - КУШНЕР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464449,
+      "time": "2026-12-21T21:15:28.187513+00:00",
+      "source": "interfax",
+      "title": "Крупнейшая в мире ракета Starship стартовала в новый тестовый орбитальный полет",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464448,
+      "time": "2026-12-21T21:15:26.054606+00:00",
+      "source": "ria",
+      "title": "Путин выразил особую признательность энергетикам России за труд в Новороссии и Донбассе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464447,
+      "time": "2026-12-21T21:14:08.876693+00:00",
+      "source": "ria",
+      "title": "Путин: важно и дальше внедрять в энергетическую отрасль инновации, проводить цифровизацию",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464445,
+      "time": "2026-12-21T21:10:28.894924+00:00",
+      "source": "ria",
+      "title": "Путин: от работы энергетического комплекса зависит наращивание промышленного потенциала РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464444,
+      "time": "2026-12-21T21:08:56.991901+00:00",
+      "source": "ria",
+      "title": "Путин поздравил работников и ветеранов энергетической отрасли с Днем энергетика",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464443,
+      "time": "2026-12-21T21:06:44.909162+00:00",
+      "source": "ria",
+      "title": "ПУТИН: ВАЖНО И ДАЛЬШЕ ВНЕДРЯТЬ В ЭНЕРГЕТИЧЕСКУЮ ОТРАСЛЬ ИННОВАЦИИ, ПРОВОДИТЬ ЦИФРОВИЗАЦИЮ СЕРВИСОВ И УСЛУГ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464442,
+      "time": "2026-12-21T21:03:55.874460+00:00",
+      "source": "ria",
+      "title": "ПУТИН ВЫРАЗИЛ ОСОБУЮ ПРИЗНАТЕЛЬНОСТЬ ЭНЕРГЕТИКАМ РОССИИ ЗА ТРУД В НОВОРОССИИ И ДОНБАССЕ, А ТАКЖЕ НА ПРИГРАНИЧНЫХ ТЕРРИТОРИЯХ - КРЕМЛЬ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464441,
+      "time": "2026-12-21T21:03:48.897373+00:00",
+      "source": "ria",
+      "title": "ПУТИН ОТМЕТИЛ, ЧТО ОТ НАДЕЖНОЙ РАБОТЫ ЭНЕРГЕТИЧЕСКОГО КОМПЛЕКСА ЗАВИСЯТ НАРАЩИВАНИЕ ПРОМЫШЛЕННОГО ПОТЕНЦИАЛА РОССИИ И БЛАГОПОЛУЧИЕ ЛЮДЕЙ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464440,
+      "time": "2026-12-21T21:02:29.914265+00:00",
+      "source": "ria",
+      "title": "ПУТИН ПОЗДРАВИЛ РАБОТНИКОВ И ВЕТЕРАНОВ ЭНЕРГЕТИЧЕСКОЙ ОТРАСЛИ РФ С ДНЕМ ЭНЕРГЕТИКА - КРЕМЛЬ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464438,
+      "time": "2026-12-21T21:01:07.961027+00:00",
+      "source": "ria",
+      "title": "Заболеваемость COVID-19 в России выросла до 26,2% за неделю - Роспотребнадзор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 1.0,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "выросла",
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464439,
+      "time": "2026-12-21T21:01:07.960513+00:00",
+      "source": "ria",
+      "title": "Свиной грипп доминирует в структуре заболеваемости гриппом в РФ - Роспотребнадзор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464437,
+      "time": "2026-12-21T21:01:05.957566+00:00",
+      "source": "ria",
+      "title": "Более миллиона случаев ОРВИ, гриппа и COVID зарегистрировано в России на прошлой неделе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464436,
+      "time": "2026-12-21T21:01:04.972745+00:00",
+      "source": "ria",
+      "title": "Заболеваемость гриппом в России на прошлой неделе выросла почти на 35% - Роспотребнадзор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 1.0,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "выросла",
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464435,
+      "time": "2026-12-21T21:01:03.965496+00:00",
+      "source": "ria",
+      "title": "Роспотребнадзор: 564 школы в 47 регионах закрыты из-за роста заболеваемости ОРВИ и гриппом",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.8,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "роста",
+            0.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464434,
+      "time": "2026-12-21T21:01:03.006428+00:00",
+      "source": "ria",
+      "title": "Около 67 млн россиян привились от гриппа - Роспотребнадзор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464433,
+      "time": "2026-12-21T21:00:41.016021+00:00",
+      "source": "ria",
+      "title": "СБ ООН рекомендовал назначить Поллард временным генсеком",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464432,
+      "time": "2026-12-21T21:00:36.020777+00:00",
+      "source": "tass",
+      "title": "Занятия почти в 11 тыс. классов частично приостановлены в РФ - Роспотребнадзор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464431,
+      "time": "2026-12-21T21:00:33.034853+00:00",
+      "source": "tass",
+      "title": "Число случаев гриппа в РФ за неделю выросло более чем на треть - Роспотребнадзор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464430,
+      "time": "2026-12-21T21:00:08.194490+00:00",
+      "source": "ria",
+      "title": "ЗАБОЛЕВАЕМОСТЬ COVID-19 В РОССИИ ВЫРОСЛА ДО 26,2% НА ПРОШЛОЙ НЕДЕЛЕ - РОСПОТРЕБНАДЗОР",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 1.0,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "выросла",
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464429,
+      "time": "2026-12-21T21:00:08.193414+00:00",
+      "source": "ria",
+      "title": "ДОЛЯ ВИРУСОВ ГРИППА В ОБЩЕЙ СТРУКТУРЕ ЗАБОЛЕВАЕМОСТИ В РФ СОСТАВЛЯЕТ 55,4%, ДОМИНИРУЕТ СВИНОЙ ГРИПП - РОСПОТРЕБНАДЗОР",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464428,
+      "time": "2026-12-21T21:00:06.055043+00:00",
+      "source": "ria",
+      "title": "БОЛЕЕ 1,1 МЛН СЛУЧАЕВ ОРВИ, ГРИППА И COVID-19 ЗАРЕГИСТРИРОВАНО В РОССИИ НА ПРОШЛОЙ НЕДЕЛЕ - РОСПОТРЕБНАДЗОР",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464426,
+      "time": "2026-12-21T21:00:05.539850+00:00",
+      "source": "ria",
+      "title": "БОЛЕЕ 38 ТЫС СЛУЧАЕВ ГРИППА ОБНАРУЖЕНО В РОССИИ НА ПРОШЛОЙ НЕДЕЛЕ, ЭТО ПОЧТИ НА 35% БОЛЬШЕ, ЧЕМ НЕДЕЛЕЙ РАНЕЕ - РОСПОТРЕБНАДЗОР",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464427,
+      "time": "2026-12-21T21:00:05.528114+00:00",
+      "source": "ria",
+      "title": "РОСПОТРЕБНАДЗОР: 564 ШКОЛЫ В 47 РЕГИОНАХ И 112 ДЕТСАДОВ В 30 РЕГИОНАХ ПОЛНОСТЬЮ ЗАКРЫТЫ ИЗ-ЗА РОСТА ЗАБОЛЕВАЕМОСТИ ОРВИ И ГРИППОМ В РОССИИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.8,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "роста",
+            0.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464425,
+      "time": "2026-12-21T21:00:05.527265+00:00",
+      "source": "interfax",
+      "title": "Бюллетень (выходит ежедневно)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464424,
+      "time": "2026-12-21T21:00:04.400867+00:00",
+      "source": "interfax",
+      "title": "Бюллетень (выходит ежедневно)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464423,
+      "time": "2026-12-21T21:00:03.589146+00:00",
+      "source": "ria",
+      "title": "ОКОЛО 67 МЛН ГРАЖДАН ПРИВИЛИСЬ ОТ ГРИППА В РАМКАХ ВСЕРОССИЙСКОЙ КАМПАНИИ ПО ВАКЦИНАЦИИ - РОСПОТРЕБНАДЗОР",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464422,
+      "time": "2026-12-21T21:00:00.700747+00:00",
+      "source": "interfax",
+      "title": "Более 550 школ в 47 регионах РФ закрыты для предотвращения распространения респираторных инфекций - Роспотребнадзор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464421,
+      "time": "2026-12-21T21:00:00.511548+00:00",
+      "source": "interfax",
+      "title": "Число зарегистрированных в РФ случаев гриппа продолжает расти - Роспотребнадзор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464420,
+      "time": "2026-12-21T21:00:00.474931+00:00",
+      "source": "interfax",
+      "title": "В Петербурге пройдет заседание Высшего евразийского экономического совета",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464419,
+      "time": "2026-12-21T20:57:52.166538+00:00",
+      "source": "tass",
+      "title": "СБ ООН рекомендовал назначить Кэтрин Поллард исполняющей обязанности генсека",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464417,
+      "time": "2026-12-21T20:50:36.060061+00:00",
+      "source": "ria",
+      "title": "СБ ООН НА ФОНЕ ОТСУТСТВИЯ КОНСЕНСУСА ПО НОВОМУ ГЕНСЕКУ РЕКОМЕНДОВАЛ НАЗНАЧИТЬ КЭТРИН ПОЛЛАРД ВРЕМЕННЫМ ГЛАВОЙ ОРГАНИЗАЦИИ — ПОСТПРЕД КОЛУМБИИ ПРИ ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464413,
+      "time": "2026-12-21T20:00:43.775185+00:00",
+      "source": "tass",
+      "title": "Власти Молдавии дали \"Яндексу Go\" 90 дней на смену регистрации",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464412,
+      "time": "2026-12-21T19:53:58.995340+00:00",
+      "source": "ria",
+      "title": "Экс-супруг Лерчек погасил штраф в 194,5 млн руб по делу о незаконных валютных операциях",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -0.9,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "штраф",
+            -0.9
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464411,
+      "time": "2026-12-21T19:52:40.044097+00:00",
+      "source": "ria",
+      "title": "ШТРАФ В 194,5 МЛН РУБ, НАЗНАЧЕННЫЙ ЭКС-СУПРУГУ БЛОГЕРА ЛЕРЧЕК ЧЕКАЛИНУ ЗА НЕЗАКОННЫЕ ВАЛЮТНЫЕ ОПЕРАЦИИ, ПОЛНОСТЬЮ ПОГАШЕН, СООБЩИЛ РИА НОВОСТИ АДВОКАТ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": -0.9,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "штраф",
+            -0.9
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464410,
+      "time": "2026-12-21T19:48:16.643430+00:00",
+      "source": "interfax",
+      "title": "Пассажирские катера будут ежедневно ходить между Крымом и Кубанью - власти",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464408,
+      "time": "2026-12-21T19:39:40.045092+00:00",
+      "source": "tass",
+      "title": "Поддельные страницы Claude Code обошли официальный сайт в поисковике Microsoft Bing",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464407,
+      "time": "2026-12-21T19:34:28.027657+00:00",
+      "source": "tass",
+      "title": "Траты туристов по картам в Калининграде составят 28,1 млрд руб. в 2026 г. - прогноз",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464405,
+      "time": "2026-12-21T19:30:43.182090+00:00",
+      "source": "tass",
+      "title": "Около тысячи рабочих мест создано на Харасавэйском месторождении на Ямале",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464404,
+      "time": "2026-12-21T19:28:44.848498+00:00",
+      "source": "interfax",
+      "title": "Эрдоган пригрозил ЕС последствиями отказа принять Турцию в проект\"Сделано в ЕС\"",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464403,
+      "time": "2026-12-21T19:25:28.664769+00:00",
+      "source": "tass",
+      "title": "Свыше 780 млн рублей из бюджета РФ направят для пострадавшей от паводка Чечни",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464401,
+      "time": "2026-12-21T19:10:14.176044+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов корпоративными облигациями на Московской бирже, основные торги",
+      "summary": "",
+      "instruments": [
+        "SBER_TQBR",
+        "SVCB_TQBR",
+        "VTBR_TQBR",
+        "T_TQBR",
+        "DOMRF_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464400,
+      "time": "2026-12-21T19:10:05.741099+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов инвестиционными паями на основном рынке Московской биржи",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464399,
+      "time": "2026-12-21T19:10:05.240613+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов акциями на основном рынке Московской биржи",
+      "summary": "",
+      "instruments": [
+        "CBOM_TQBR",
+        "NLMK_TQBR",
+        "RDRB_TQBR",
+        "SBER_TQBR",
+        "SVCB_TQBR",
+        "VTBR_TQBR",
+        "UGLD_TQBR",
+        "MBNK_TQBR",
+        "DOMRF_TQBR",
+        "BTBR_TQBR",
+        "CNRU_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464398,
+      "time": "2026-12-21T19:10:04.743591+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов корпоративными облигациями на Московской бирже, переговорные сделки",
+      "summary": "",
+      "instruments": [
+        "SBER_TQBR",
+        "SVCB_TQBR",
+        "VTBR_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464397,
+      "time": "2026-12-21T19:10:04.637921+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов региональными облигациями на Московской бирже, основные торги",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464396,
+      "time": "2026-12-21T19:10:03.936494+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов рублевыми гособлигациями (ОФЗ) на Мосбирже, основные торги",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464395,
+      "time": "2026-12-21T19:10:03.775593+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов рублевыми гособлигациями (ОФЗ) на Мосбирже, переговорные сделки",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464394,
+      "time": "2026-12-21T19:10:03.770126+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов региональными облигациями на Московской бирже, переговорные сделки",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464393,
+      "time": "2026-12-21T19:05:45.175993+00:00",
+      "source": "tass",
+      "title": "Инвестиции \"Северстали\" в 2027 году ожидаются ниже уровня 2026 года",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.5,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "инвестиции",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464390,
+      "time": "2026-12-21T19:01:07.655420+00:00",
+      "source": "interfax",
+      "title": "В Совете мира после переговоров с Айзенкотом увидели возможности для демилитаризации Газы путем дипломатии",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464389,
+      "time": "2026-12-21T18:57:00.892585+00:00",
+      "source": "ria",
+      "title": "Европа пытается усилить стремление Армении к евроинтеграции - Песков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464387,
+      "time": "2026-12-21T18:47:49.126935+00:00",
+      "source": "ria",
+      "title": "ЕВРОПА ПЫТАЕТСЯ УСИЛИТЬ СТРЕМЛЕНИЕ АРМЕНИИ К ЕВРОИНТЕГРАЦИИ, САМА РЕСПУБЛИКА ЕЩЕ НЕ ОПРЕДЕЛИЛАСЬ С ВЫБОРОМ - ПЕСКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464386,
+      "time": "2026-12-21T18:44:55.080760+00:00",
+      "source": "tass",
+      "title": "Чешские власти с января перестанут регулировать цены на бензин и дизтопливо - ČTK",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464383,
+      "time": "2026-12-21T18:33:44.141003+00:00",
+      "source": "tass",
+      "title": "Инвестиции \"Северстали\" в 2027 году ожидаются ниже уровня 2026 года",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.5,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "инвестиции",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464379,
+      "time": "2026-12-21T18:06:42.064494+00:00",
+      "source": "tass",
+      "title": "Грузия в 2027 году откроет торгпредство в Китае",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464377,
+      "time": "2026-12-21T18:02:23.112435+00:00",
+      "source": "tass",
+      "title": "В Херсонской области запустили 3 новых производства и поддержали 7 предприятий за год",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464376,
+      "time": "2026-12-21T17:57:41.060832+00:00",
+      "source": "tass",
+      "title": "Более 200 млн рублей туристического налога собрали в Калининградской области",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464375,
+      "time": "2026-12-21T17:56:23.210410+00:00",
+      "source": "tass",
+      "title": "Лидеры стран СНГ обсудили перспективы расширение связей, в том числе в сфере ИИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464374,
+      "time": "2026-12-21T17:52:58.903749+00:00",
+      "source": "ria",
+      "title": "Силы ПВО за день сбили 4 украинских БПЛА - МО РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464373,
+      "time": "2026-12-21T17:52:42.196147+00:00",
+      "source": "tass",
+      "title": "Средства ПВО РФ за день сбили четыре украинских беспилотника",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464372,
+      "time": "2026-12-21T17:51:23.190115+00:00",
+      "source": "tass",
+      "title": "СРЕДСТВА ПВО РФ ЗА ДЕНЬ СБИЛИ ЧЕТЫРЕ УКРАИНСКИХ БПЛА НАД БЕЛГОРОДСКОЙ, КУРСКОЙ И БРЯНСКОЙ ОБЛАСТЯМИ - МИНОБОРОНЫ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464370,
+      "time": "2026-12-21T17:49:52.046109+00:00",
+      "source": "ria",
+      "title": "МО РФ: С 8.00 ДО 20.00 МСК ДЕЖУРНЫМИ СИЛАМИ ПВО ПЕРЕХВАЧЕНЫ И УНИЧТОЖЕНЫ ЧЕТЫРЕ УКРАИНСКИХ ДРОНА",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464369,
+      "time": "2026-12-21T17:40:16.465595+00:00",
+      "source": "interfax",
+      "title": "Застройщикам предоставят отсрочку по выплате неустоек дольщикам до 2029 года",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464366,
+      "time": "2026-12-21T17:36:40.083185+00:00",
+      "source": "tass",
+      "title": "РФ вошла в группу ATLAS, формирующую мировые правила для атомных судов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464363,
+      "time": "2026-12-21T17:30:24.048559+00:00",
+      "source": "tass",
+      "title": "52 региона России поддерживают многодетные семьи без критериев нуждаемости - Котяков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464362,
+      "time": "2026-12-21T17:30:09.164745+00:00",
+      "source": "ria",
+      "title": "Единое пособие в 2027 году будут ежемесячно получать родители около 8 млн детей - Котяков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464361,
+      "time": "2026-12-21T17:30:07.036998+00:00",
+      "source": "ria",
+      "title": "Социальные выплаты проиндексируют с 1 февраля 2027 г по фактической инфляции - Котяков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464360,
+      "time": "2026-12-21T17:30:05.137271+00:00",
+      "source": "ria",
+      "title": "Материнским капиталом в 2027 году воспользуются порядка 2 млн семей в России - Котяков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464359,
+      "time": "2026-12-21T17:30:04.094141+00:00",
+      "source": "ria",
+      "title": "Масштабная поддержка российских семей с детьми в 2027 г будет продолжена - Котяков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464357,
+      "time": "2026-12-21T17:30:03.540127+00:00",
+      "source": "ria",
+      "title": "СОЦИАЛЬНЫЕ ВЫПЛАТЫ, В ТОМ ЧИСЛЕ ЕДИНОВРЕМЕННУЮ ВЫПЛАТУ ПРИ РОЖДЕНИИ РЕБЕНКА, ПРОИНДЕКСИРУЮТ С 1 ФЕВРАЛЯ 2027 Г ПО ФАКТИЧЕСКОЙ ИНФЛЯЦИИ - КОТЯКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464358,
+      "time": "2026-12-21T17:30:03.399089+00:00",
+      "source": "ria",
+      "title": "СРЕДСТВАМИ МАТКАПИТАЛА В 2027 ГОДУ ВОСПОЛЬЗУЮТСЯ ПОРЯДКА 2 МЛН РОССИЙСКИХ СЕМЕЙ - КОТЯКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464356,
+      "time": "2026-12-21T17:30:03.398430+00:00",
+      "source": "ria",
+      "title": "ЕДИНОЕ ПОСОБИЕ В 2027 ГОДУ В РОССИИ ЕЖЕМЕСЯЧНО БУДУТ ПОЛУЧАТЬ РОДИТЕЛИ ПОРЯДКА 8 МЛН ДЕТЕЙ И СВЫШЕ 100 ТЫС БЕРЕМЕННЫХ - КОТЯКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464355,
+      "time": "2026-12-21T17:28:41.259468+00:00",
+      "source": "tass",
+      "title": "Отключения ЗАЭС от внешнего снабжения были в центре консультаций в Калининграде - Гросси",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464354,
+      "time": "2026-12-21T17:28:12.597590+00:00",
+      "source": "interfax",
+      "title": "Рынки акций Европы выросли в начале недели",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 1.0,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "выросли",
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464352,
+      "time": "2026-12-21T17:23:10.918522+00:00",
+      "source": "ria",
+      "title": "Посольство РФ передало в ведомство канцлера ФРГ материалы о неонацизме на Украине - МИД",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464350,
+      "time": "2026-12-21T17:20:41.047570+00:00",
+      "source": "tass",
+      "title": "Акции Anthropic снижались почти на 12%, показав сильнейшее падение с IPO",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.0,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "падение",
+            -1.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464349,
+      "time": "2026-12-21T17:20:21.051855+00:00",
+      "source": "tass",
+      "title": "Товарооборот РФ со странами СНГ по итогам года может превысить $120 млрд - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464348,
+      "time": "2026-12-21T17:18:39.940942+00:00",
+      "source": "ria",
+      "title": "Гросси назвал важными прошедшие в Калининграде консультации по ЗАЭС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464347,
+      "time": "2026-12-21T17:18:01.186534+00:00",
+      "source": "interfax",
+      "title": "Индексы российского рынка корпоративных облигаций",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464346,
+      "time": "2026-12-21T17:18:00.839018+00:00",
+      "source": "interfax",
+      "title": "Капитализация облигаций, включенных в индекс IFX-Cbonds",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464345,
+      "time": "2026-12-21T17:17:10.535732+00:00",
+      "source": "interfax",
+      "title": "КРАТКИЙ ОБЗОР СОБЫТИЙ ДНЯ 21 ДЕКАБРЯ",
+      "summary": "",
+      "instruments": [
+        "AFLT_TQBR",
+        "ALRS_TQBR",
+        "GAZP_TQBR",
+        "OGKB_TQBR",
+        "SIBN_TQBR",
+        "T_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464344,
+      "time": "2026-12-21T17:15:52.033485+00:00",
+      "source": "tass",
+      "title": "Нигерия стремится сотрудничать с РФ по всем направлениям - министр обороны республики",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464343,
+      "time": "2026-12-21T17:15:26.029488+00:00",
+      "source": "tass",
+      "title": "ВС Нигерии показывают решительность в борьбе против исламистских группировок - Белоусов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464342,
+      "time": "2026-12-21T17:15:25.113998+00:00",
+      "source": "tass",
+      "title": "Андрей Белоусов провел переговоры с министром обороны Нигерии Кристофером Мусой",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464341,
+      "time": "2026-12-21T17:15:25.112065+00:00",
+      "source": "tass",
+      "title": "МИНИСТР ОБОРОНЫ РФ АНДРЕЙ БЕЛОУСОВ ПРОВЕЛ ПЕРЕГОВОРЫ С МИНИСТРОМ ОБОРОНЫ НИГЕРИИ КРИСТОФЕРОМ МУСОЙ - МИНОБОРОНЫ РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464339,
+      "time": "2026-12-21T17:15:02.653294+00:00",
+      "source": "interfax",
+      "title": "Капитализация рынка акций РФ в понедельник снизилась на 1,26%",
+      "summary": "",
+      "instruments": [
+        "LKOH_TQBR",
+        "MOEX_TQBR",
+        "ROSN_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": -0.9,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "снизилась",
+            -0.9
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464338,
+      "time": "2026-12-21T17:13:32.927570+00:00",
+      "source": "ria",
+      "title": "Путин предложил объявить 2027 год в СНГ годом 70-летия открытия космической эры",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464337,
+      "time": "2026-12-21T17:13:09.932383+00:00",
+      "source": "ria",
+      "title": "ГРОССИ НАЗВАЛ ВАЖНЫМИ ПРОШЕДШИЕ В КАЛИНИНГРАДЕ КОНСУЛЬТАЦИИ ПО ЗАЭС С РОССИЙСКОЙ СТОРОНОЙ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464332,
+      "time": "2026-12-21T17:08:31.088476+00:00",
+      "source": "tass",
+      "title": "Мужчина погиб и две женщины пострадали от атак ВСУ в Каменке-Днепровской на Запорожье",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464330,
+      "time": "2026-12-21T17:04:22.073165+00:00",
+      "source": "tass",
+      "title": "Российский рынок акций закрылся снижением основных индексов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464329,
+      "time": "2026-12-21T17:02:56.092248+00:00",
+      "source": "interfax",
+      "title": "Товарооборот РФ со странами СНГ в 2026г может превысить $120 млрд, доля нацвалют в расчетах составляет более 90% - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464328,
+      "time": "2026-12-21T17:02:44.967699+00:00",
+      "source": "ria",
+      "title": "Товарооборот РФ с партнерами по СНГ по итогам года может превысить $120 млрд - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464326,
+      "time": "2026-12-21T17:02:14.865266+00:00",
+      "source": "ria",
+      "title": "Путин назвал русский язык мощной объединяющей силой стран СНГ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464325,
+      "time": "2026-12-21T17:02:12.894276+00:00",
+      "source": "ria",
+      "title": "Путин призвал устранять торговые барьеры в СНГ, чтобы добиться солидного роста торговли",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.8,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "роста",
+            0.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464323,
+      "time": "2026-12-21T17:01:20.054701+00:00",
+      "source": "tass",
+      "title": "В Херсонской области провели на 40% больше ярмарок и открыли 6 магазинов федеральной сети",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464319,
+      "time": "2026-12-21T16:59:38.032633+00:00",
+      "source": "tass",
+      "title": "Пассажиропоток аэропорта Перми планируется увеличить на 15% - власти",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464318,
+      "time": "2026-12-21T16:58:41.038172+00:00",
+      "source": "tass",
+      "title": "Путин назвал русский язык мощной объединяющей силой на пространстве бывшего СССР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464316,
+      "time": "2026-12-21T16:57:38.313563+00:00",
+      "source": "tass",
+      "title": "Укрепление сотрудничества в СНГ остается внешнеполитическим приоритетом РФ - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464314,
+      "time": "2026-12-21T16:56:08.919730+00:00",
+      "source": "ria",
+      "title": "Позитивная динамика взаимной торговли в СНГ способствует росту экономик стран СНГ - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464312,
+      "time": "2026-12-21T16:55:08.936706+00:00",
+      "source": "ria",
+      "title": "Выбор стран СНГ в пользу сохранения политических связей полностью себя оправдывает - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464311,
+      "time": "2026-12-21T16:55:02.052985+00:00",
+      "source": "eDisclosure",
+      "title": "Заседание совета директоров ПАО «Акционерная финансовая корпорация «Система» проведено 18 декабря 2026 года",
+      "summary": "18 декабря 2026 года состоялось заседание совета директоров ПАО «Акционерная финансовая корпорация «Система» по повестке дня, включающей рассмотрение консолидированного бюджета на 2027 год, стратегии компании, результатов международного развития, аудита, дивидендной политики и одобрения нескольких сделок.",
+      "instruments": [
+        "AFKS_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464310,
+      "time": "2026-12-21T16:54:57.896036+00:00",
+      "source": "ria",
+      "title": "Путин назвал неизменным приоритетом России развитие сотрудничества со странами СНГ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464309,
+      "time": "2026-12-21T16:54:26.849544+00:00",
+      "source": "interfax",
+      "title": "Нетаньяху утверждает, что Айзенкот отказался от запланированных ударов по Ирану",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464308,
+      "time": "2026-12-21T16:53:52.042549+00:00",
+      "source": "tass",
+      "title": "Путин предложил СНГ объявить 2027-й Годом 70-летия открытия космической эры",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464306,
+      "time": "2026-12-21T16:53:00.606345+00:00",
+      "source": "interfax",
+      "title": "Кибератака привела к утечке данных клиентов IKEA",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464305,
+      "time": "2026-12-21T16:52:36.032387+00:00",
+      "source": "tass",
+      "title": "Использование нацвалют во взаимных расчетах защищает экономики стран СНГ - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464303,
+      "time": "2026-12-21T16:52:01.030167+00:00",
+      "source": "ria",
+      "title": "Доля нацвалют стран СНГ во взаимных расчетах превысила 90% - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464301,
+      "time": "2026-12-21T16:49:39.024115+00:00",
+      "source": "tass",
+      "title": "Выбор стран СНГ в пользу сохранения связей полностью себя оправдывает - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464299,
+      "time": "2026-12-21T16:46:38.046125+00:00",
+      "source": "tass",
+      "title": "ПУТИН НАЗВАЛ РУССКИЙ ЯЗЫК МОЩНОЙ ОБЪЕДИНЯЮЩЕЙ СИЛОЙ НА ВСЕМ ПОСТСОВЕТСКОМ ПРОСТРАНСТВЕ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464298,
+      "time": "2026-12-21T16:46:37.043749+00:00",
+      "source": "tass",
+      "title": "ПУТИН ПРЕДЛОЖИЛ ОБЪЯВИТЬ 2027 ГОД В СНГ ГОДОМ 70-ЛЕТИЯ ОТКРЫТИЯ КОСМИЧЕСКОЙ ЭРЫ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464297,
+      "time": "2026-12-21T16:46:34.905505+00:00",
+      "source": "ria",
+      "title": "ПУТИН ПРИЗВАЛ УСТРАНЯТЬ ТОРГОВЫЕ БАРЬЕРЫ И УПРОЩАТЬ ТАМОЖЕННЫЕ ПРОЦЕДУРЫ В СНГ, ЧТОБЫ ДОБИТЬСЯ СОЛИДНОГО РОСТА ТОРГОВЛИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.8,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "роста",
+            0.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110464296,
+      "time": "2026-12-21T16:46:31.925308+00:00",
+      "source": "ria",
+      "title": "ПУТИН НАЗВАЛ РУССКИЙ ЯЗЫК МОЩНОЙ ОБЪЕДИНЯЮЩЕЙ СИЛОЙ СТРАН СНГ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464294,
+      "time": "2026-12-21T16:46:02.901795+00:00",
+      "source": "ria",
+      "title": "ПУТИН ПРЕДЛОЖИЛ ОБЪЯВИТЬ 2027-Й ГОД В СНГ ГОДОМ 70-ЛЕТИЯ ОТКРЫТИЯ КОСМИЧЕСКОЙ ЭРЫ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464293,
+      "time": "2026-12-21T16:45:00.576218+00:00",
+      "source": "interfax",
+      "title": "ДОМ.РФ выкупил по оферте 24,5% выпуска облигаций 002P-09 на 4,9 млрд рублей",
+      "summary": "",
+      "instruments": [
+        "DOMRF_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110464292,
+      "time": "2026-12-21T16:44:52.001001+00:00",
+      "source": "ria",
+      "title": "ТОВАРООБОРОТ РОССИИ С ПАРТНЕРАМИ ПО СНГ ПО ИТОГАМ ГОДА, КАК ОЖИДАЕТСЯ, ПРЕВЫСИТ $120 МЛРД - ПУТИН",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110464291,
       "time": "2026-12-21T16:42:52.917479+00:00",
       "source": "ria",
@@ -71623,1976 +73639,6 @@
       "summary": "",
       "instruments": [],
       "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457669,
-      "time": "2026-12-17T09:02:26.580673+00:00",
-      "source": "tass",
-      "title": "Попытки подготовить Белоруссию для аннексии будут жестко пресечены - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457668,
-      "time": "2026-12-17T09:02:24.088890+00:00",
-      "source": "tass",
-      "title": "ЭКСПОРТ БЕЛОРУССКИХ ТОВАРОВ В СТРАНЫ - УЧАСТНИЦЫ СНГ И ЕАЭС, КРОМЕ РОССИИ, ВОЗРОС С НАЧАЛА ГОДА ПОЧТИ НА 30% - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457667,
-      "time": "2026-12-17T09:02:14.984192+00:00",
-      "source": "ria",
-      "title": "МО РФ: ГРУППИРОВКА \"ЗАПАД\" ЗАНЯЛА БОЛЕЕ ВЫГОДНЫЕ РУБЕЖИ И ПОЗИЦИИ, ПОТЕРИ ВСУ ЗА СУТКИ СОСТАВИЛИ ДО 210 ВОЕННОСЛУЖАЩИХ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457666,
-      "time": "2026-12-17T09:02:10.988955+00:00",
-      "source": "ria",
-      "title": "ГРУППИРОВКА ВОЙСК \"ЦЕНТР\" УЛУЧШИЛА ТАКТИЧЕСКОЕ ПОЛОЖЕНИЕ, ПОТЕРИ УКРАИНСКИХ ВООРУЖЕННЫХ ФОРМИРОВАНИЙ СОСТАВИЛИ СВЫШЕ 335 ВОЕННОСЛУЖАЩИХ - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457665,
-      "time": "2026-12-17T09:02:06.009299+00:00",
-      "source": "ria",
-      "title": "ПОДРАЗДЕЛЕНИЯ ГРУППИРОВКИ \"ВОСТОК\" ПРОДВИНУЛИСЬ ВГЛУБЬ ОБОРОНЫ ПРОТИВНИКА, ВСУ ПОТЕРЯЛИ БОЛЕЕ 100 ВОЕННОСЛУЖАЩИХ - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457664,
-      "time": "2026-12-17T09:01:46.981398+00:00",
-      "source": "ria",
-      "title": "МО РФ: ПОДРАЗДЕЛЕНИЯ ГРУППИРОВКИ ВОЙСК \"СЕВЕР\" УЛУЧШИЛИ ПОЛОЖЕНИЕ ПО ПЕРЕДНЕМУ КРАЮ, ПРОТИВНИК ЗА СУТКИ ПОТЕРЯЛ ДО 155 ВОЕННОСЛУЖАЩИХ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457662,
-      "time": "2026-12-17T09:01:37.056911+00:00",
-      "source": "ria",
-      "title": "Венгрия согласилась открыть 4 и 5 главы переговоров о вступлении Украины в ЕС — Мадьяр",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457661,
-      "time": "2026-12-17T09:01:26.684104+00:00",
-      "source": "tass",
-      "title": "ТУРЦИЯ ПРОДОЛЖАЕТ ПЕРЕГОВОРЫ С США ПО ОТМЕНЕ САНКЦИЙ CAATSA И ПОСТАВКАМ ИСТРЕБИТЕЛЕЙ F-35 - МИНОБОРОНЫ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -1.2,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "санкций",
-            -1.2
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457660,
-      "time": "2026-12-17T09:01:26.683396+00:00",
-      "source": "tass",
-      "title": "ОБСЕ развалилась, а НАТО превратилась в агрессивный блок - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457659,
-      "time": "2026-12-17T09:00:43.987265+00:00",
-      "source": "ria",
-      "title": "Лукашенко: Россия не требует от Белоруссии отказаться от суверенитета в отличие от Запада",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457658,
-      "time": "2026-12-17T09:00:30.285929+00:00",
-      "source": "tass",
-      "title": "Роскачество выявило отсутствие разрешительных документов в 48,8% карточек зубных паст",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457657,
-      "time": "2026-12-17T08:59:49.492042+00:00",
-      "source": "interfax",
-      "title": "Суд разрешил Лебединскому ГОКу выкупить воздухоразделительную установку у \"Линде Газ Рус\"",
-      "summary": "",
-      "instruments": [
-        "GAZP_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457656,
-      "time": "2026-12-17T08:59:25.070729+00:00",
-      "source": "tass",
-      "title": "Белорусы должны быть готовы к защите своей страны - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457654,
-      "time": "2026-12-17T08:59:03.939786+00:00",
-      "source": "ria",
-      "title": "Лукашенко заявил, что на следующей неделе планирует встретиться с Путиным",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457653,
-      "time": "2026-12-17T08:57:53.081609+00:00",
-      "source": "tass",
-      "title": "ExxonMobil приняла инвестрешение по новому СПГ-проекту в Папуа - Новой Гвинее",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457652,
-      "time": "2026-12-17T08:57:25.083616+00:00",
-      "source": "tass",
-      "title": "ВСЕ РАСЧЕТЫ БЕЛОРУССИИ И РФ ПЕРЕВЕДЕНЫ В НАЦВАЛЮТЫ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457651,
-      "time": "2026-12-17T08:57:24.913675+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО 97% РАСЧЕТОВ МЕЖДУ БЕЛОРУССИЕЙ И РФ ОСУЩЕСТВЛЯЕТСЯ В НАЦВАЛЮТАХ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457650,
-      "time": "2026-12-17T08:57:15.216838+00:00",
-      "source": "interfax",
-      "title": "Президенты США и Южной Кореи могут обсудить тему диалога с Пхеньяном - южнокорейский МИД",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457649,
-      "time": "2026-12-17T08:55:56.177904+00:00",
-      "source": "tass",
-      "title": "Ввод коммерческих ЦОД мощностью около 20 МВт ожидается в Петербурге в 2027 году",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457648,
-      "time": "2026-12-17T08:55:50.081850+00:00",
-      "source": "tass",
-      "title": "Минск не будет симметрично реагировать на закрытые ЕС границы - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457647,
-      "time": "2026-12-17T08:55:31.982119+00:00",
-      "source": "ria",
-      "title": "РОССИЯ НЕ ТРЕБУЕТ ОТ БЕЛОРУССИИ СДАТЬ СУВЕРЕНИТЕТ, А ЗАПАД ВЫДВИГАЕТ ТРЕБОВАНИЯ, ОБЕЩАЯ \"ЖИЗНЬ В РАЮ\" - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457645,
-      "time": "2026-12-17T08:55:24.183110+00:00",
-      "source": "tass",
-      "title": "Товарооборот Азербайджана и РФ за 11 месяцев 2026 г. снизился на 25%",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -0.9,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "снизился",
-            -0.9
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457646,
-      "time": "2026-12-17T08:55:24.182856+00:00",
-      "source": "tass",
-      "title": "Белоруссия и Россия работают над созданием противодействия беспилотникам - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457644,
-      "time": "2026-12-17T08:54:51.063246+00:00",
-      "source": "tass",
-      "title": "ЛУКАШЕНКО ПОРУЧИЛ НПЗ НЕ ОСТАНАВЛИВАТЬСЯ, ЧТОБЫ ПОДДЕРЖАТЬ РОССИЮ В СФЕРЕ НЕФТЕПЕРЕРАБОТКИ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457643,
-      "time": "2026-12-17T08:54:43.033181+00:00",
-      "source": "tass",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО НА СЛЕДУЮЩЕЙ НЕДЕЛЕ ВСТРЕТИТСЯ С ПУТИНЫМ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457642,
-      "time": "2026-12-17T08:53:14.932041+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО НА СЛЕДУЮЩЕЙ НЕДЕЛЕ ПЛАНИРУЕТ ВСТРЕТИТЬСЯ С ПУТИНЫМ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457640,
-      "time": "2026-12-17T08:52:50.058901+00:00",
-      "source": "tass",
-      "title": "Запад агрессивно вербует белорусскую молодежь, чтобы направить против страны - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457639,
-      "time": "2026-12-17T08:50:58.931416+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО, ВЫСТРАИВАЯ СОЮЗ С РОССИЕЙ, НЕЛЬЗЯ ПОТЕРЯТЬ СУВЕРЕНИТЕТ, И ПУТИН ЭТО ХОРОШО ПОНИМАЕТ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457638,
-      "time": "2026-12-17T08:50:42.094236+00:00",
-      "source": "interfax",
-      "title": "Банк \"Ренессанс кредит\" 22 декабря проведет сбор заявок на облигации объемом 1,4 млрд руб. в рамках секьюритизации потребкредитов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457637,
-      "time": "2026-12-17T08:50:26.084853+00:00",
-      "source": "tass",
-      "title": "Белоруссия завершает испытание твердотопливных двигателей для реактивных ракет - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457636,
-      "time": "2026-12-17T08:50:21.881085+00:00",
-      "source": "ria",
-      "title": "Белоруссия будет усиливать работу по укреплению безопасности в Евразии - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457635,
-      "time": "2026-12-17T08:49:51.031688+00:00",
-      "source": "tass",
-      "title": "ЛУКАШЕНКО НАЗВАЛ ВЕЛИКОБРИТАНИЮ \"ГЛАВНЫМ ПИРАТОМ В МИРЕ\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457634,
-      "time": "2026-12-17T08:49:47.938264+00:00",
-      "source": "ria",
-      "title": "Лукашенко поблагодарил РФ за \"Панцирь\", заявив, что Москва для Минска \"ничего не жалеет\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457633,
-      "time": "2026-12-17T08:48:38.553339+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: Диапазоны торгов рубля на ближайшие дни - 83-85 руб./$1 и 89-91 руб./EUR1 - банк \"Русский Стандарт\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457632,
-      "time": "2026-12-17T08:47:50.040618+00:00",
-      "source": "tass",
-      "title": "Запад пытается открыть второй фронт в Калининграде - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457630,
-      "time": "2026-12-17T08:46:48.908132+00:00",
-      "source": "ria",
-      "title": "БЕЛОРУССИЯ БУДЕТ ПРИЛАГАТЬ УСИЛИЯ ДЛЯ МИРНОГО ДИАЛОГА С СОСЕДЯМИ, ЗНАЕТ, ЧТО БОЛЬШИНСТВО ЖИТЕЛЕЙ ЕС И США НЕ ХОТЯТ ВОЙНЫ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457629,
-      "time": "2026-12-17T08:46:22.037330+00:00",
-      "source": "tass",
-      "title": "МИНСК НЕ БУДЕТ СИММЕТРИЧНО РЕАГИРОВАТЬ НА СТЕНЫ И ЗАКРЫТЫЕ ГРАНИЦЫ СО СТОРОНЫ ЕС, БУДЕТ ОБЕСПЕЧИВАТЬ БЕСПРЕПЯТСТВЕННОЕ ДВИЖЕНИЕ ТОВАРОВ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457628,
-      "time": "2026-12-17T08:45:26.084470+00:00",
-      "source": "tass",
-      "title": "Россия за 11 месяцев увеличила выручку от экспорта рыбы в Норвегию на 14%, до $117 млн",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457627,
-      "time": "2026-12-17T08:45:22.086044+00:00",
-      "source": "tass",
-      "title": "Военное присутствие западных соседей Белоруссии продолжает расти - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457626,
-      "time": "2026-12-17T08:45:21.077874+00:00",
-      "source": "ria",
-      "title": "Попытки аннексии Белоруссии, интервенции и захвата власти будут пресекаться - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457625,
-      "time": "2026-12-17T08:45:17.276893+00:00",
-      "source": "interfax",
-      "title": "Exxon, Santos и партнеры согласовали инвестпроект для Papua LNG на сумму $14 млрд",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457624,
-      "time": "2026-12-17T08:44:58.967983+00:00",
-      "source": "ria",
-      "title": "КОЛЛЕКТИВНЫЕ СИЛЫ И МИРОТВОРЦЫ ОДКБ ПОКАЗАЛИ СВОЮ ЭФФЕКТИВНОСТЬ, БЕЛОРУССИЯ БУДЕТ УСИЛИВАТЬ РАБОТУ ПО УКРЕПЛЕНИЮ БЕЗОПАСНОСТИ В ЕВРАЗИИ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457623,
-      "time": "2026-12-17T08:44:50.041175+00:00",
-      "source": "tass",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО ОБСЕ РАЗВАЛИЛАСЬ, А НАТО ПРЕВРАТИЛАСЬ В АГРЕССИВНЫЙ БЛОК",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457622,
-      "time": "2026-12-17T08:44:01.741718+00:00",
-      "source": "interfax",
-      "title": "ВТБ разместит 17 декабря однодневные бонды серии КС-4-1354 на 50 млрд руб. по цене 99,9644% от номинала",
-      "summary": "",
-      "instruments": [
-        "MOEX_TQBR",
-        "VTBR_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457621,
-      "time": "2026-12-17T08:43:50.031001+00:00",
-      "source": "tass",
-      "title": "Белоруссии нельзя ввязываться в оголтелую гонку вооружений - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457620,
-      "time": "2026-12-17T08:43:50.015999+00:00",
-      "source": "ria",
-      "title": "Белорусы, прежде всего силовики, должны быть готовы защищать страну - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457619,
-      "time": "2026-12-17T08:43:20.009259+00:00",
-      "source": "ria",
-      "title": "БЕЛОРУССИЯ И РОССИЯ ОСУЩЕСТВЛЯЮТ СОВМЕСТНОЕ ЕЖЕДНЕВНОЕ БОЕВОЕ ДЕЖУРСТВО ПО ПРОТИВОВОЗДУШНОЙ ОБОРОНЕ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457618,
-      "time": "2026-12-17T08:42:50.038173+00:00",
-      "source": "tass",
-      "title": "РОССИЯ, НЕСМОТРЯ НА СЛОЖНОСТИ, ПОДДЕРЖИВАЕТ СОВМЕСТНУЮ РЕГИОНАЛЬНУЮ ГРУППИРОВКУ ВОЙСК РФ И БЕЛОРУССИИ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457617,
-      "time": "2026-12-17T08:42:26.441884+00:00",
-      "source": "interfax",
-      "title": "Google выплатит рекордный $1 млрд для урегулирования претензий в нарушении закона о детях",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457615,
-      "time": "2026-12-17T08:41:52.162091+00:00",
-      "source": "ria",
-      "title": "Белоруссия не воюющая страна, но хорошо осознает свои риски - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457614,
-      "time": "2026-12-17T08:41:25.141782+00:00",
-      "source": "tass",
-      "title": "ПОПЫТКИ ПОДГОТОВИТЬ БЕЛОРУССИЮ ДЛЯ АННЕКСИИ И ИНТЕРВЕНЦИИ БУДУТ ЖЕСТОЧАЙШИМ ОБРАЗОМ ПРЕСЕКАТЬСЯ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457613,
-      "time": "2026-12-17T08:41:02.080901+00:00",
-      "source": "ria",
-      "title": "Белоруссия продолжит проверку армии, учитывая опыт украинского конфликта - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457612,
-      "time": "2026-12-17T08:40:52.991050+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО ПОПЫТКИ АННЕКСИИ БЕЛОРУССИИ, ИНТЕРВЕНЦИИ И ЗАХВАТА ВЛАСТИ БУДУТ ЖЕСТОЧАЙШЕ ПРЕСЕКАТЬСЯ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457611,
-      "time": "2026-12-17T08:40:49.948386+00:00",
-      "source": "ria",
-      "title": "Белоруссия в случае конфликта может мобилизовать около 700 тыс человек - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457610,
-      "time": "2026-12-17T08:40:49.027867+00:00",
-      "source": "tass",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО БЕЛОРУССИЯ МОЖЕТ САМОСТОЯТЕЛЬНО ПРОИЗВОДИТЬ РЗСО \"ГРАД\" И ЗРК \"БУК\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457608,
-      "time": "2026-12-17T08:40:27.081065+00:00",
-      "source": "tass",
-      "title": "Учения Запада у границ Белоруссии - элементы наступательной стратегии, заявил Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457606,
-      "time": "2026-12-17T08:39:49.076154+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССИЯ ВМЕСТЕ С РОССИЕЙ РАБОТАЕТ НАД СОЗДАНИЕМ ПРОТИВОДЕЙСТВИЯ ДЛЯ БЕСПИЛОТНИКОВ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457605,
-      "time": "2026-12-17T08:37:59.942800+00:00",
-      "source": "ria",
-      "title": "Лукашенко заявил, что Запад ради новой резни славян будет использовать беглую оппозицию",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457604,
-      "time": "2026-12-17T08:37:30.959554+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ПОБЛАГОДАРИЛ РОССИЮ ЗА \"ПАНЦИРЬ\": РОССИЯНЕ ДЛЯ НАС НИЧЕГО НЕ ЖАЛЕЮТ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457603,
-      "time": "2026-12-17T08:37:23.023273+00:00",
-      "source": "tass",
-      "title": "МЭА ожидает ежегодного снижения спроса на уголь в России почти на 2% до 2031 года",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457602,
-      "time": "2026-12-17T08:37:13.981220+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО БЕЛОРУССИЯ УЖЕ ПОЛНОСТЬЮ САМОСТОЯТЕЛЬНО МОЖЕТ ПРОИЗВОДИТЬ РЗСО \"ГРАД\" И ЗРК \"БУК\"",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457601,
-      "time": "2026-12-17T08:36:33.031782+00:00",
-      "source": "tass",
-      "title": "Блокада Ирана не привела к изменениям, которых ждали ее инициаторы - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457600,
-      "time": "2026-12-17T08:36:30.039129+00:00",
-      "source": "tass",
-      "title": "Любая искра между РФ и НАТО может спровоцировать конфликт у границ Белоруссии - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457599,
-      "time": "2026-12-17T08:35:59.954158+00:00",
-      "source": "ria",
-      "title": "Лукашенко заявил о росте иностранного военного присутствия в соседних странах ЕС",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457598,
-      "time": "2026-12-17T08:35:45.587793+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание Совета директоров ПАО «Россети Северо-Запад» планируется на 24 декабря 2026 года",
-      "summary": "Публичное акционерное общество «Россети Северо-Запад» объявило о проведении заседания Совета директоров 24 декабря 2026 года. На повестке дня будут рассмотрены вопросы: согласование сделки по приобретению основных средств для производства и распределения электрической энергии, утверждение программы страховой защиты на 2027 год, определение вознаграждения руководителя подразделения внутреннего аудита и утверждение плана деятельности и бюджета внутреннего аудита на 2027 год. Сообщение подписано начальником департамента корпоративного управления и взаимодействия с акционерами А.А. Темнышевым.",
-      "instruments": [
-        "MRKZ_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457597,
-      "time": "2026-12-17T08:35:36.295488+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО: БЕЛОРУССИЯ - НЕ ВОЮЮЩАЯ СТРАНА, НО ХОРОШО ОСОЗНАЕТ СВОИ РИСКИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457596,
-      "time": "2026-12-17T08:35:25.028339+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССИЯ УСПЕШНО ЗАВЕРШАЕТ ИСПЫТАНИЕ СОБСТВЕННЫХ ТВЕРДОТОПЛИВНЫХ ДВИГАТЕЛЕЙ ДЛЯ ЛИНЕЙКИ РЕАКТИВНЫХ СНАРЯДОВ И РАКЕТ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457594,
-      "time": "2026-12-17T08:35:04.284139+00:00",
-      "source": "interfax",
-      "title": "Ростехнадзор продлил работу комиссии по установлению причин аварии на Амурском ГХК",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457593,
-      "time": "2026-12-17T08:34:40.948993+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО МИНСК НЕ БУДЕТ ВВЯЗЫВАТЬСЯ В ГОНКУ ВООРУЖЕНИЙ, НО И ДОПУСТИТЬ ХРОНИЧЕСКОГО ОТСТАВАНИЯ В ОСНАЩЕНИИ АРМИИ НЕЛЬЗЯ ДОПУСТИТЬ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457592,
-      "time": "2026-12-17T08:34:23.040185+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССИИ НЕЛЬЗЯ ВВЯЗЫВАТЬСЯ В ОГОЛТЕЛУЮ ГОНКУ ВООРУЖЕНИЙ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457591,
-      "time": "2026-12-17T08:34:17.883530+00:00",
-      "source": "ria",
-      "title": "Лукашенко: Запад нагнетает обстановку, Белоруссия вынуждена защищаться",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457590,
-      "time": "2026-12-17T08:34:03.940096+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО БЕЛОРУССИЯ ИМЕЕТ 100-ТЫСЯЧНУЮ АРМИЮ, В СЛУЧАЕ КОНФЛИКТА МОЖЕТ МОБИЛИЗОВАТЬ 700 ТЫС ЧЕЛОВЕК",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457589,
-      "time": "2026-12-17T08:33:50.007570+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССИЯ МОЖЕТ МОБИЛИЗОВАТЬ ПРИ НЕОБХОДИМОСТИ ДО 700 ТЫС. ЧЕЛОВЕК - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457588,
-      "time": "2026-12-17T08:33:49.065353+00:00",
-      "source": "tass",
-      "title": "АРМИЯ БЕЛОРУССИИ НАСЧИТЫВАЕТ 100 ТЫС. ЧЕЛОВЕК - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457587,
-      "time": "2026-12-17T08:33:40.928236+00:00",
-      "source": "ria",
-      "title": "Венгрия согласилась открыть 4 и 5 главы переговоров о вступлении Украины в ЕС — Мадьяр",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457585,
-      "time": "2026-12-17T08:33:25.888374+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО: ИСХОДЯ ИЗ ОПЫТА УКРАИНСКОГО КОНФЛИКТА В БЕЛОРУССИИ ПРОДОЛЖАТ ПРОВЕРКИ АРМИИ И НАРОДНОГО ОПОЛЧЕНИЯ, ЧТОБЫ КАЖДЫЙ МОГ ЗАЩИЩАТЬ СТРАНУ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457584,
-      "time": "2026-12-17T08:33:25.082053+00:00",
-      "source": "tass",
-      "title": "Белоруссия никогда не предаст союзников - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457583,
-      "time": "2026-12-17T08:33:09.887336+00:00",
-      "source": "ria",
-      "title": "Запад хочет открыть второй фронт в Калининграде - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457582,
-      "time": "2026-12-17T08:32:52.025492+00:00",
-      "source": "tass",
-      "title": "Опыт войны на Ближнем Востоке показал неэффективность \"зонтиков\" и военных баз - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457581,
-      "time": "2026-12-17T08:32:51.025288+00:00",
-      "source": "tass",
-      "title": "ПРАВКА: ТАСС: ЗАПАД АГРЕССИВНО ВЕРБУЕТ БЕЛОРУССКУЮ МОЛОДЕЖЬ, ЧТОБЫ НАПРАВИТЬ ЕЕ ПРОТИВ СТРАНЫ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457580,
-      "time": "2026-12-17T08:32:25.085259+00:00",
-      "source": "ria",
-      "title": "Военные бюджеты западных соседей Белоруссии растут, граждане недовольны - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.7,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "растут",
-            0.7
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457579,
-      "time": "2026-12-17T08:32:24.080516+00:00",
-      "source": "tass",
-      "title": "Украинцы не могли устраивать провокации на Балтике без внешней поддержки - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457578,
-      "time": "2026-12-17T08:31:54.081324+00:00",
-      "source": "tass",
-      "title": "Белоруссии не нужна война, но Запад нагнетает обстановку - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457577,
-      "time": "2026-12-17T08:31:33.089686+00:00",
-      "source": "ria",
-      "title": "Нужно остановить эскалацию в мире, вести переговоры о безопасности в Евразии - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457576,
-      "time": "2026-12-17T08:31:26.085296+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССИЯ ДОЛЖНА БЫТЬ ГОТОВА ЗАЩИТИТЬ СТРАНУ, ПОДГОТОВКА СИЛОВИКОВ, ОПОЛЧЕНИЯ ДОЛЖНА БЫТЬ СЕРЬЕЗНОЙ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457575,
-      "time": "2026-12-17T08:29:54.061803+00:00",
-      "source": "tass",
-      "title": "ДОМ.РФ выставил на торги пул из 87 квартир в готовом ЖК в Саратове за 483 млн рублей",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457574,
-      "time": "2026-12-17T08:29:49.062640+00:00",
-      "source": "tass",
-      "title": "Белоруссия устала от конфликта на Украине и желает его завершения - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457573,
-      "time": "2026-12-17T08:29:38.001043+00:00",
-      "source": "ria",
-      "title": "Лукашенко: даже искра между РФ и НАТО спровоцирует военную активность у границ Белоруссии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457572,
-      "time": "2026-12-17T08:29:21.107145+00:00",
-      "source": "tass",
-      "title": "Комплексный проект развития Арктики и ТТК планируют утвердить до мая 2027 года - Чекунков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457571,
-      "time": "2026-12-17T08:29:01.430199+00:00",
-      "source": "interfax",
-      "title": "Инвестиции ОТЭКО в комплекс аммиака и карбамида в Тамани составят 1,7 трлн руб. - власти",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.5,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "инвестиции",
-            0.5
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457570,
-      "time": "2026-12-17T08:28:57.997608+00:00",
-      "source": "ria",
-      "title": "Белоруссия круглосуточно контролирует границу и пресекает провокации - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457569,
-      "time": "2026-12-17T08:28:49.040359+00:00",
-      "source": "tass",
-      "title": "ЗАПАД АГРЕССИВНО ВЕРБУЕТ БЕЛОРУССКУЮ МОЛОДЕЖЬ, ЧТОБЫ НАПРАВИТЬ ЕЕ ПРОТИВ СТРАНЫ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457568,
-      "time": "2026-12-17T08:28:25.886529+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО ЗАПАДУ НУЖНА НОВАЯ РЕЗНЯ СЛАВЯН, ПОЭТОМУ В ВОЗМОЖНОМ ПОХОДЕ НА БЕЛОРУССИЮ БУДЕТ ИСПОЛЬЗОВАНО БОЕВОЕ КРЫЛО ИЗ БЕГЛОЙ ОППОЗИЦИИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457567,
-      "time": "2026-12-17T08:28:02.103756+00:00",
-      "source": "tass",
-      "title": "Приоритет северного завоза позволил обеспечить топливом все регионы - Чекунков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457565,
-      "time": "2026-12-17T08:27:29.055968+00:00",
-      "source": "tass",
-      "title": "УЧЕНИЯ ЗАПАДА У ГРАНИЦ БЕЛОРУССИИ - ЭЛЕМЕНТЫ НАСТУПАТЕЛЬНОЙ СТРАТЕГИИ, ЗАЯВИЛ ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457564,
-      "time": "2026-12-17T08:26:58.580161+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССИЯ НИКОГДА НЕ ПРЕДАСТ СОЮЗНИКОВ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457563,
-      "time": "2026-12-17T08:26:24.088996+00:00",
-      "source": "tass",
-      "title": "Шереметьево и \"Аэрофлот\" внедряют регистрацию на рейс через мессенджер \"Макс\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457562,
-      "time": "2026-12-17T08:26:21.102770+00:00",
-      "source": "tass",
-      "title": "Объем выданных ипотечных кредитов в ДФО и АЗРФ достиг 1,2 трлн рублей - Чекунков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457561,
-      "time": "2026-12-17T08:26:21.101692+00:00",
-      "source": "tass",
-      "title": "ВОЕННОЕ ПРИСУТСТВИЕ ЗАПАДНЫХ СОСЕДЕЙ БЕЛОРУССИИ ПРОДОЛЖАЕТ РАСТИ, ТАК КАК ОНИ ПЫТАЮТСЯ РЕШАТЬ ЭКОНОМИЧЕСКИЕ ПРОБЛЕМЫ ВОЕННЫМИ БЮДЖЕТАМИ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -0.8,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "проблемы",
-            -0.8
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457560,
-      "time": "2026-12-17T08:25:50.017008+00:00",
-      "source": "tass",
-      "title": "Более трети мероприятий мастер-планов Дальнего Востока реализуют в 2027 году - Чекунков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457559,
-      "time": "2026-12-17T08:25:37.008230+00:00",
-      "source": "tass",
-      "title": "Эксперт назвал пять распространенных схем мошенничества в новогодние праздники",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457558,
-      "time": "2026-12-17T08:25:24.084373+00:00",
-      "source": "tass",
-      "title": "БЛОКАДА ИРАНА НЕ ПРИВЕЛА К ТЕМ ИЗМЕНЕНИЯМ, НА КОТОРЫЕ РАССЧИТЫВАЛИ ЕЕ ИНИЦИАТОРЫ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457557,
-      "time": "2026-12-17T08:25:21.906472+00:00",
-      "source": "ria",
-      "title": "ВОЕННЫЕ БЮДЖЕТЫ ЗАПАДНЫХ СОСЕДЕЙ БЕЛОРУССИИ РАСТУТ ГЕОМЕТРИЧЕСКИ, ТАМ РАСТЕТ НЕДОВОЛЬСТВО НАСЕЛЕНИЯ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 1.4,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "растут",
-            0.7
-          ],
-          [
-            "растет",
-            0.7
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457556,
-      "time": "2026-12-17T08:25:19.082229+00:00",
-      "source": "ria",
-      "title": "Нужен решающий шаг в украинском урегулировании, нельзя топтаться на месте - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457555,
-      "time": "2026-12-17T08:25:05.966285+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО В СОСЕДНИХ СТРАНАХ ЕС РАСТЕТ ИНОСТРАННОЕ ВОЕННОЕ ПРИСУТСТВИЕ, НАРУШАЕТСЯ СТРАТЕГИЧЕСКОЕ РАВНОВЕСИЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.7,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "растет",
-            0.7
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457554,
-      "time": "2026-12-17T08:24:22.050270+00:00",
-      "source": "tass",
-      "title": "Минск считает угрозами нацбезопасности блоковое противостояние и санкции - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -1.2,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "санкции",
-            -1.2
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457553,
-      "time": "2026-12-17T08:24:08.008898+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО НУЖНО ОСТАНОВИТЬ ЭСКАЛАЦИЮ В МИРЕ, СЕСТЬ ЗА СТОЛ ПЕРЕГОВОРОВ О БЕЗОПАСНОМ БУДУЩЕМ В ЕВРАЗИИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457551,
-      "time": "2026-12-17T08:22:49.099038+00:00",
-      "source": "tass",
-      "title": "ЕТОР позволит беспошлинно ввозить оборудование на Дальний Восток и в Арктику - Чекунков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457552,
-      "time": "2026-12-17T08:22:49.092061+00:00",
-      "source": "tass",
-      "title": "Минск будет укреплять нацбезопасность и развивать отношения с союзниками - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457550,
-      "time": "2026-12-17T08:22:23.082361+00:00",
-      "source": "tass",
-      "title": "Ежедневно спецслужбы Белоруссии пресекают попытки провокаций - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457549,
-      "time": "2026-12-17T08:22:22.050943+00:00",
-      "source": "tass",
-      "title": "Чекунков объяснил, почему порог инвестиций для льгот ЕТОРа составит 100 млн рублей",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.5,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "инвестиций",
-            0.5
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457548,
-      "time": "2026-12-17T08:22:19.981314+00:00",
-      "source": "ria",
-      "title": "Лукашенко заявил, что Белоруссия будет укреплять свою безопасность на фоне учений Запада",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457547,
-      "time": "2026-12-17T08:22:14.009667+00:00",
-      "source": "ria",
-      "title": "СТРАНЫ ЗАПАДА НАГНЕТАЮТ ОБСТАНОВКУ, ОБВИНЯЯ БЕЛОРУССИЮ В ТОМ, ЧТО ОНА ХОЧЕТ ВОЙНЫ, РЕСПУБЛИКА ВЫНУЖДЕНА ЗАЩИЩАТЬСЯ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457546,
-      "time": "2026-12-17T08:22:07.032381+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО НА ФОНЕ УСИЛЕНИЯ РФ ОБОРОНЫ КАЛИНИНГРАДА ДАЖЕ ИСКРА МЕЖДУ РФ И НАТО МОЖЕТ СПРОВОЦИРОВАТЬ ВОЕННУЮ АКТИВНОСТЬ У ГРАНИЦ БЕЛОРУССИИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457545,
-      "time": "2026-12-17T08:22:03.063416+00:00",
-      "source": "ria",
-      "title": "Белоруссия устала от украинского конфликта, хочет его скорейшего прекращения - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457544,
-      "time": "2026-12-17T08:22:00.150095+00:00",
-      "source": "ria",
-      "title": "Белоруссия будет развивать отношения со своими союзниками и партнерами - Лукашенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457543,
-      "time": "2026-12-17T08:21:49.196117+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССИИ НЕ НУЖНА ВОЙНА, НО ЗАПАД НАГНЕТАЕТ ОБСТАНОВКУ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457542,
-      "time": "2026-12-17T08:21:34.720417+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: Процентный риск останется выраженной доминантой для рынка ОФЗ в 2027г - \"Финам\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457540,
-      "time": "2026-12-17T08:21:01.029728+00:00",
-      "source": "tass",
-      "title": "Транзитные перевозки по Севморпути в 2026 году выросли вдвое - Чекунков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 1.0,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "выросли",
-            1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457539,
-      "time": "2026-12-17T08:20:59.919353+00:00",
-      "source": "ria",
-      "title": "БЕЛОРУССКИЕ СПЕЦСЛУЖБЫ ПРОГНОЗИРОВАЛИ ПРОВОКАЦИИ НА БАЛТИКЕ ЕЩЕ ГОД НАЗАД - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457538,
-      "time": "2026-12-17T08:20:22.082163+00:00",
-      "source": "tass",
-      "title": "Инвестпортфель Дальнего Востока в 2027 году может вырасти на 2 трлн рублей - Чекунков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457537,
-      "time": "2026-12-17T08:20:05.115324+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО ЗАПАД ХОЧЕТ ОТКРЫТЬ ВТОРОЙ ФРОНТ В КАЛИНИНГРАДЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457536,
-      "time": "2026-12-17T08:19:49.021357+00:00",
-      "source": "tass",
-      "title": "УКРАИНЦЫ НЕ МОГЛИ УСТРАИВАТЬ ПРОВОКАЦИИ НА БАЛТИКЕ БЕЗ ВНЕШНЕЙ ПОДДЕРЖКИ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457535,
-      "time": "2026-12-17T08:19:25.014895+00:00",
-      "source": "tass",
-      "title": "ЗАПАД ПЫТАЕТСЯ ОТКРЫТЬ В КАЛИНИНГРАДЕ ВТОРОЙ ФРОНТ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457534,
-      "time": "2026-12-17T08:19:24.087342+00:00",
-      "source": "tass",
-      "title": "Резиденты префрежимов ДФО и Арктики заплатили 854 млрд рублей налогов - Чекунков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457532,
-      "time": "2026-12-17T08:18:49.065568+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССКИЕ СПЕЦСЛУЖБЫ ИНФОРМИРОВАЛИ О ВОЗМОЖНОСТИ ПРОВОКАЦИЙ НА БАЛТИКЕ ЕЩЕ ГОД НАЗАД - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457531,
-      "time": "2026-12-17T08:17:57.941018+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО БЕЛОРУССИЯ ДЕНЬ И НОЧЬ ДЕРЖИТ НА КОНТРОЛЕ ГРАНИЦУ, СПЕЦСЛУЖБЫ ЕЖЕДНЕВНО ПРЕСЕКАЮТ ПРОВОКАЦИИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457530,
-      "time": "2026-12-17T08:17:49.581125+00:00",
-      "source": "interfax",
-      "title": "IFM Investors выкупит водохозяйственную компанию Aqualia за 2,9 млрд евро",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457529,
-      "time": "2026-12-17T08:17:14.984881+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО НУЖЕН РЕШАЮЩИЙ ШАГ В УКРАИНСКОМ УРЕГУЛИРОВАНИИ, НЕЛЬЗЯ ТОПТАТЬСЯ НА МЕСТЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457527,
-      "time": "2026-12-17T08:16:48.062979+00:00",
-      "source": "tass",
-      "title": "БЕЛОРУССИЯ УСТАЛА ОТ КОНФЛИКТА НА УКРАИНЕ И ЖЕЛАЕТ, ЧТОБЫ ОН ЗАВЕРШИЛСЯ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457526,
-      "time": "2026-12-17T08:16:43.843672+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО БЕЛОРУССИЯ УСТАЛА ОТ УКРАИНСКОГО КОНФЛИКТА, ХОЧЕТ ЕГО СКОРЕЙШЕГО ПРЕКРАЩЕНИЯ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457525,
-      "time": "2026-12-17T08:16:27.047674+00:00",
-      "source": "tass",
-      "title": "ЕЖЕДНЕВНО СПЕЦСЛУЖБЫ БЕЛОРУССИИ ПРЕСЕКАЮТ ПОПЫТКИ ПРОВОКАЦИЙ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457524,
-      "time": "2026-12-17T08:15:22.022384+00:00",
-      "source": "tass",
-      "title": "МИНСК СЧИТАЕТ УГРОЗАМИ НАЦБЕЗОПАСНОСТИ БЛОКОВОЕ ПРОТИВОСТОЯНИЕ, ГОРЯЧИЕ КОНФЛИКТЫ И САНКЦИИ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -1.2,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "санкции",
-            -1.2
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110457523,
-      "time": "2026-12-17T08:14:27.836217+00:00",
-      "source": "ria",
-      "title": "БЕЛОРУССИЯ БУДЕТ РАЗВИВАТЬ ОТНОШЕНИЯ СО СВОИМИ СОЮЗНИКАМИ И ПАРТНЕРАМИ - ЛУКАШЕНКО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457522,
-      "time": "2026-12-17T08:13:54.950098+00:00",
-      "source": "ria",
-      "title": "ЛУКАШЕНКО ЗАЯВИЛ, ЧТО БЕЛОРУССИЯ БУДЕТ УКРЕПЛЯТЬ СВОЮ БЕЗОПАСНОСТЬ, ПОСКОЛЬКУ УЧЕНИЯ ЗАПАДА - РЕАЛЬНОСТЬ, КОТОРУЮ НАДО УЧИТЫВАТЬ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110457521,
-      "time": "2026-12-17T08:13:51.016856+00:00",
-      "source": "tass",
-      "title": "Россияне рассказали о своих лимитах на покупку гаджетов на Новый год - опрос",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
       "sentiment": {
         "value": 0.0,
         "class": "NEUTRAL",
