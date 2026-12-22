@@ -2,9 +2,9 @@
   "version": 1,
   "instruments": {
     "SBER_TQBR": {
-      "last_candle_time": "2026-12-21T15:00:00+00:00",
-      "last_signal": "SELL",
-      "last_action": "сигналы за пропущенные свечи взаимно погашены — без сделки",
+      "last_candle_time": "2026-12-22T13:00:00+00:00",
+      "last_signal": "HOLD",
+      "last_action": "",
       "orders": []
     }
   }
