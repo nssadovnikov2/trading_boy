@@ -2,6 +2,1457 @@
   "version": 1,
   "items": [
     {
+      "id": 110466276,
+      "time": "2026-12-23T01:05:21.044258+00:00",
+      "source": "tass",
+      "title": "Более половины россиян ожидают улучшения своего финансового положения в 2027 г.",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466275,
+      "time": "2026-12-23T01:01:13.015727+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: МЧС в перспективе планирует набрать в ряды противопожарной службы до 7 тыс. срочников",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466273,
+      "time": "2026-12-23T01:01:10.224545+00:00",
+      "source": "tass",
+      "title": "МЧС В ПЕРСПЕКТИВЕ ПЛАНИРУЕТ НАБРАТЬ В РЯДЫ ПРОТИВОПОЖАРНОЙ СЛУЖБЫ ДО 7 ТЫС. ВОЕННОСЛУЖАЩИХ СРОЧНОЙ СЛУЖБЫ - КУРЕНКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466274,
+      "time": "2026-12-23T01:01:10.102951+00:00",
+      "source": "tass",
+      "title": "Около 30% россиян не умеют безопасно работать с ИИ - тестирование",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466272,
+      "time": "2026-12-23T00:51:16.149138+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: В России за пять лет число взрывов бытового газа выросло втрое - глава МЧС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466271,
+      "time": "2026-12-23T00:50:12.580244+00:00",
+      "source": "tass",
+      "title": "В РОССИИ ЗА ПЯТЬ ЛЕТ ЧИСЛО ВЗРЫВОВ БЫТОВОГО ГАЗА ВЫРОСЛО ВТРОЕ - ГЛАВА МЧС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466270,
+      "time": "2026-12-23T00:39:08.588692+00:00",
+      "source": "interfax",
+      "title": "Аэропорт Череповца временно закрыт - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466269,
+      "time": "2026-12-23T00:38:31.209665+00:00",
+      "source": "tass",
+      "title": "Аэропорт Череповца приостановил прием и выпуск воздушных судов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466268,
+      "time": "2026-12-23T00:24:35.373026+00:00",
+      "source": "interfax",
+      "title": "Трамп заявил, что не видит необходимости в операции на Кубе в ближайшее время - СМИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466267,
+      "time": "2026-12-23T00:23:34.149058+00:00",
+      "source": "tass",
+      "title": "Пушилин сравнил ситуацию в экономике Германии с Великой депрессией",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466266,
+      "time": "2026-12-23T00:21:09.031506+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Нынешний год стал рекордным в РФ по числу природных ЧС за 5 лет - Куренков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466265,
+      "time": "2026-12-23T00:20:11.174404+00:00",
+      "source": "tass",
+      "title": "НЫНЕШНИЙ ГОД СТАЛ РЕКОРДНЫМ ПО ЧИСЛУ ПРИРОДНЫХ ЧРЕЗВЫЧАЙНЫХ СИТУАЦИЙ В РФ ЗА ПОСЛЕДНИЕ 5 ЛЕТ - ГЛАВА МЧС В ИНТЕРВЬЮ ТАСС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466264,
+      "time": "2026-12-23T00:17:08.248772+00:00",
+      "source": "interfax",
+      "title": "Трамп надеется, что ХАМАС сложит оружие",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466263,
+      "time": "2026-12-23T00:11:50.638411+00:00",
+      "source": "interfax",
+      "title": "Трамп: Израилю больше не нужна финансовая помощь США в сфере обороны",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466262,
+      "time": "2026-12-23T00:07:51.133173+00:00",
+      "source": "interfax",
+      "title": "Открытое горение в многоквартирном доме в сахалинском Углегорске ликвидировано - МЧС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466261,
+      "time": "2026-12-23T00:06:14.046392+00:00",
+      "source": "tass",
+      "title": "В Кузбассе восстановили отопление в домах почти 3 тыс. человек после аварии",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466260,
+      "time": "2026-12-23T00:05:24.122679+00:00",
+      "source": "tass",
+      "title": "Количество льготных ипотечных кредитов за 11 месяцев 2026 г. снизилось на 17% год к году",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466259,
+      "time": "2026-12-23T00:05:10.045561+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Обстановка на госгранице Белгородской области постоянно контролируется - Шуваев",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466258,
+      "time": "2026-12-23T00:04:46.082784+00:00",
+      "source": "interfax",
+      "title": "Астронавты трижды выйдут в космос с борта МКС для ремонта ее системы терморегулирования - NASA",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466257,
+      "time": "2026-12-23T00:01:09.042586+00:00",
+      "source": "tass",
+      "title": "Карелия стала топ-1 регионом РФ по уровню цифровой грамотности жителей",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466256,
+      "time": "2026-12-23T00:00:31.050106+00:00",
+      "source": "tass",
+      "title": "ОБСТАНОВКА НА ГОСГРАНИЦЕ БЕЛГОРОДСКОЙ ОБЛАСТИ ПОСТОЯННО КОНТРОЛИРУЕТСЯ, ЗАЯВИЛ ТАСС ШУВАЕВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466255,
+      "time": "2026-12-23T00:00:11.083333+00:00",
+      "source": "tass",
+      "title": "\"Сбер\" запустил возможность оплаты подписки на 62 зарубежных сервиса в \"Сбербанк онлайн\"",
+      "summary": "",
+      "instruments": [
+        "SBERP_TQBR",
+        "SBER_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466254,
+      "time": "2026-12-23T00:00:09.051303+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Глава МЧС заявил о стабилизации оттока кадров из пожарной охраны",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466253,
+      "time": "2026-12-23T00:00:08.037205+00:00",
+      "source": "interfax",
+      "title": "Трамп: Иран все еще может наносить удары ракетами и дронами, но меньше, чем раньше",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466252,
+      "time": "2026-12-22T23:59:31.055234+00:00",
+      "source": "tass",
+      "title": "Уничтожены 10 БПЛА на подлете к Москве",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466251,
+      "time": "2026-12-22T23:59:08.512976+00:00",
+      "source": "interfax",
+      "title": "Ещё 10 беспилотников уничтожены ПВО на подлете к Москве - Собянин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466250,
+      "time": "2026-12-22T23:58:46.902301+00:00",
+      "source": "interfax",
+      "title": "Ещё 10 беспилотников уничтожены ПВО на подлете к Москве - Собянин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466249,
+      "time": "2026-12-22T23:57:29.897940+00:00",
+      "source": "ria",
+      "title": "Десять беспилотников, летевших на Москву, уничтожены ПВО Минобороны - Собянин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466248,
+      "time": "2026-12-22T23:57:17.947633+00:00",
+      "source": "interfax",
+      "title": "ЕЩЁ 10 БЕСПИЛОТНИКОВ УНИЧТОЖЕНЫ ПВО НА ПОДЛЕТЕ К МОСКВЕ - СОБЯНИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466247,
+      "time": "2026-12-22T23:57:11.042785+00:00",
+      "source": "tass",
+      "title": "Сняты ограничения работы аэропорта Внуково",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466246,
+      "time": "2026-12-22T23:57:10.022353+00:00",
+      "source": "tass",
+      "title": "10 БЕСПИЛОТНИКОВ УНИЧТОЖЕНЫ ПВО МИНОБОРОНЫ НА ПОДЛЕТЕ К МОСКВЕ - СОБЯНИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466245,
+      "time": "2026-12-22T23:56:18.943199+00:00",
+      "source": "ria",
+      "title": "ДЕСЯТЬ БЕСПИЛОТНИКОВ УНИЧТОЖЕНЫ ПВО МИНОБОРОНЫ - СОБЯНИН",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466244,
+      "time": "2026-12-22T23:56:09.911719+00:00",
+      "source": "interfax",
+      "title": "Трамп заявляет, что в ближайшее время не планирует предпринимать действий против Ирана (версия 2)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466243,
+      "time": "2026-12-22T23:56:01.878019+00:00",
+      "source": "ria",
+      "title": "Сняты ограничения на прием и выпуск воздушных судов в аэропорту \"Внуково\"",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466242,
+      "time": "2026-12-22T23:55:37.946091+00:00",
+      "source": "interfax",
+      "title": "Аэропорт Внуково вернулся к штатной работе - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466241,
+      "time": "2026-12-22T23:55:11.009507+00:00",
+      "source": "tass",
+      "title": "ОГРАНИЧЕНИЯ НА ПРИЕМ И ВЫПУСК САМОЛЕТОВ ОТМЕНЕНЫ В АЭРОПОРТУ ВНУКОВО - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466240,
+      "time": "2026-12-22T23:54:27.846687+00:00",
+      "source": "ria",
+      "title": "ВРЕМЕННЫЕ ОГРАНИЧЕНИЯ СНЯТЫ В АЭРОПОРТУ ВНУКОВО - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466239,
+      "time": "2026-12-22T23:51:06.050249+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: В 2026 году ущерб от чрезвычайных ситуаций в РФ сократился на 25% - глава МЧС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466238,
+      "time": "2026-12-22T23:50:10.056748+00:00",
+      "source": "tass",
+      "title": "МАТЕРИАЛЬНЫЙ УЩЕРБ ОТ ЧРЕЗВЫЧАЙНЫХ СИТУАЦИЙ В РОССИИ СНИЗИЛСЯ В ЭТОМ ГОДУ НА 25% - ГЛАВА МЧС В ИНТЕРВЬЮ ТАСС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -0.9,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "снизился",
+            -0.9
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110466237,
+      "time": "2026-12-22T23:45:33.153363+00:00",
+      "source": "ria",
+      "title": "Трамп пообещал принять решение по Ирану, если Тегеран не капитулирует",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466236,
+      "time": "2026-12-22T23:44:06.033075+00:00",
+      "source": "tass",
+      "title": "США не планируют каких-либо незамедлительных действий против Ирана - Трамп",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466235,
+      "time": "2026-12-22T23:43:35.017289+00:00",
+      "source": "interfax",
+      "title": "Трамп заявляет, что в ближайшее время не планирует предпринимать действий против Ирана",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466234,
+      "time": "2026-12-22T23:43:20.682581+00:00",
+      "source": "interfax",
+      "title": "Трамп заявляет, что в ближайшее время не планирует предпринимать действий против Ирана",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466233,
+      "time": "2026-12-22T23:43:02.057951+00:00",
+      "source": "ria",
+      "title": "Посольство России назвало шагом к эскалации производство БПЛА для Киева в Британии",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466232,
+      "time": "2026-12-22T23:41:55.886866+00:00",
+      "source": "ria",
+      "title": "ТРАМП ПООБЕЩАЛ ПРИНЯТЬ РЕШЕНИЕ ПО ИРАНУ, ЕСЛИ ТЕГЕРАН НЕ КАПИТУЛИРУЕТ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466231,
+      "time": "2026-12-22T23:41:01.953857+00:00",
+      "source": "ria",
+      "title": "СОГЛАШЕНИЕ ЛОНДОНА И КИЕВА О СОЗДАНИИ ДРОНОВ В БРИТАНИИ ЯВЛЯЕТСЯ ШАГОМ К ЭСКАЛАЦИИ - ПОСОЛЬСТВО РФ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.4,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "соглашение",
+            0.4
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110466230,
+      "time": "2026-12-22T23:36:45.867659+00:00",
+      "source": "interfax",
+      "title": "ТРАМП ЗАЯВЛЯЕТ, ЧТО В БЛИЖАЙШЕЕ ВРЕМЯ НЕ ПЛАНИРУЕТ ПРЕДПРИНИМАТЬ ДЕЙСТВИЙ ПРОТИВ ИРАНА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466229,
+      "time": "2026-12-22T23:36:05.183976+00:00",
+      "source": "tass",
+      "title": "США НЕ ПЛАНИРУЮТ ПРЕДПРИНИМАТЬ КАКИЕ-ТО НЕЗАМЕДЛИТЕЛЬНЫЕ ДЕЙСТВИЯ ПРОТИВ ИРАНА - ТРАМП",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466228,
+      "time": "2026-12-22T23:35:05.020371+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Шуваев рассказал, как неоднократно попадал под атаки ВСУ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466227,
+      "time": "2026-12-22T23:33:06.187176+00:00",
+      "source": "tass",
+      "title": "Эксперт рассказал, на какие бриллианты растут цены весь XXI век",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.7,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "растут",
+            0.7
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110466226,
+      "time": "2026-12-22T23:26:58.556819+00:00",
+      "source": "interfax",
+      "title": "Пхеньян расценивает обновленную стратегию нацбезопасности Японии как серьезный вызов миру и стабильности в регионе - МИД КНДР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466225,
+      "time": "2026-12-22T23:22:49.156598+00:00",
+      "source": "interfax",
+      "title": "Многоквартирный дом горит на Сахалине на площади 1 тыс. кв. м, проводится эвакуация жильцов - МЧС (версия 2)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466224,
+      "time": "2026-12-22T23:21:08.706519+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: МЧС рассматривает возможность приобретения самолета МС-21 - Куренков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466223,
+      "time": "2026-12-22T23:20:04.361101+00:00",
+      "source": "tass",
+      "title": "МЧС РАССМАТРИВАЕТ ВОЗМОЖНОСТЬ ПРИОБРЕТЕНИЯ САМОЛЕТА МС-21 - КУРЕНКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466222,
+      "time": "2026-12-22T23:19:01.932590+00:00",
+      "source": "ria",
+      "title": "Миротворческую операцию в Приднестровье пытаются дискредитировать - МИД",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466221,
+      "time": "2026-12-22T23:17:00.862101+00:00",
+      "source": "ria",
+      "title": "МИРОТВОРЧЕСКУЮ ОПЕРАЦИЮ В ПРИДНЕСТРОВЬЕ ПЫТАЮТСЯ ДИСКРЕДИТИРОВАТЬ И ЗАТРУДНИТЬ ЕЕ ОСУЩЕСТВЛЕНИЕ - МИД РФ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466220,
+      "time": "2026-12-22T23:16:05.931765+00:00",
+      "source": "ria",
+      "title": "Аэропорт \"Внуково\" обслуживает рейсы по согласованию с соответствующими органами",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466219,
+      "time": "2026-12-22T23:15:11.057613+00:00",
+      "source": "interfax",
+      "title": "Аэропорт Внуково принимает и отправляет рейсы по согласованию",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466218,
+      "time": "2026-12-22T23:15:04.036009+00:00",
+      "source": "tass",
+      "title": "Аэропорт Внуково обслуживает рейсы по согласованию",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466217,
+      "time": "2026-12-22T23:14:04.122668+00:00",
+      "source": "tass",
+      "title": "АЭРОПОРТ ВНУКОВО ОБСЛУЖИВАЕТ РЕЙСЫ ПО СОГЛАСОВАНИЮ - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466216,
+      "time": "2026-12-22T23:13:49.884379+00:00",
+      "source": "ria",
+      "title": "АЭРОПОРТ ВНУКОВО ПРИНИМАЕТ И ОТПРАВЛЯЕТ РЕЙСЫ ПО СОГЛАСОВАНИЮ - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466215,
+      "time": "2026-12-22T23:13:48.289888+00:00",
+      "source": "interfax",
+      "title": "АЭРОПОРТ ВНУКОВО ПРИНИМАЕТ И ОТПРАВЛЯЕТ РЕЙСЫ ПО СОГЛАСОВАНИЮ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466214,
+      "time": "2026-12-22T23:07:06.210674+00:00",
+      "source": "tass",
+      "title": "Nvidia впервые включили в мировой индекс космических компаний",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466213,
+      "time": "2026-12-22T22:48:42.972727+00:00",
+      "source": "interfax",
+      "title": "Новым директором по коммуникациям Белого дома станет Джаррод Эйджен",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466212,
+      "time": "2026-12-22T22:46:18.620978+00:00",
+      "source": "interfax",
+      "title": "Выезд из Ярославля в сторону Москвы открыт - губернатор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466211,
+      "time": "2026-12-22T22:44:34.335783+00:00",
+      "source": "interfax",
+      "title": "Танкер подвергся атаке вблизи иракского нефтяного терминала в Персидском заливе - UKMTO",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466210,
+      "time": "2026-12-22T22:43:25.940128+00:00",
+      "source": "interfax",
+      "title": "17 БПЛА сбиты на подлете к Москве - Собянин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466209,
+      "time": "2026-12-22T22:43:06.080729+00:00",
+      "source": "interfax",
+      "title": "17 БПЛА сбиты на подлете к Москве - Собянин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466208,
+      "time": "2026-12-22T22:42:18.713965+00:00",
+      "source": "interfax",
+      "title": "17 БПЛА СБИТЫ НА ПОДЛЕТЕ К МОСКВЕ - СОБЯНИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466207,
+      "time": "2026-12-22T22:32:32.010417+00:00",
+      "source": "tass",
+      "title": "Биткойн рос более чем на 10%, до $49,58 тыс.",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466206,
+      "time": "2026-12-22T22:31:06.037809+00:00",
+      "source": "tass",
+      "title": "На подлете к Москве сбиты 17 БПЛА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466205,
+      "time": "2026-12-22T22:30:04.041097+00:00",
+      "source": "tass",
+      "title": "Развитие ИИ приведет к массовому целевому фишингу - прогноз",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466204,
+      "time": "2026-12-22T22:30:00.352888+00:00",
+      "source": "interfax",
+      "title": "Минпросвещения РФ опубликовало рекомендации по взаимодействию детсадов с родителями",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466203,
+      "time": "2026-12-22T22:28:44.867658+00:00",
+      "source": "ria",
+      "title": "Сбиты 17 БПЛА, летевших на Москву - Собянин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466202,
+      "time": "2026-12-22T22:28:02.022866+00:00",
+      "source": "tass",
+      "title": "СБИТЫ 17 БПЛА НА ПОДЛЕТЕ К МОСКВЕ - СОБЯНИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466201,
+      "time": "2026-12-22T22:26:33.850909+00:00",
+      "source": "ria",
+      "title": "СБИТЫ 17 БПЛА НА ПОДЛЕТЕ К МОСКВЕ - СОБЯНИН",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466200,
+      "time": "2026-12-22T22:26:16.019821+00:00",
+      "source": "tass",
+      "title": "БИТКОЙН РАСТЕТ БОЛЕЕ ЧЕМ НА 10%, ДО $49,58 ТЫС. - ДАННЫЕ ПЛОЩАДКИ BINANCE",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.7,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "растет",
+            0.7
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110466199,
+      "time": "2026-12-22T22:19:16.010922+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Сотрудникам МЧС в приграничных регионах могут присвоить статус ветеранов боевых действий",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466198,
+      "time": "2026-12-22T22:17:30.046679+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: С 2022 года от украинских атак погибли 42 сотрудника МЧС, 416 ранены - Куренков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466197,
+      "time": "2026-12-22T22:16:09.038674+00:00",
+      "source": "tass",
+      "title": "Вопрос прекращения военной помощи США Израилю остается на повестке - Трамп",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466196,
+      "time": "2026-12-22T22:15:34.039112+00:00",
+      "source": "tass",
+      "title": "С НАЧАЛА СВО В РЕЗУЛЬТАТЕ ЦЕЛЕНАПРАВЛЕННЫХ УКРАИНСКИХ АТАК ПОГИБЛИ 42 СОТРУДНИКА МЧС РФ, 416 ПОЛУЧИЛИ РАНЕНИЯ - КУРЕНКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466195,
+      "time": "2026-12-22T22:07:01.026952+00:00",
+      "source": "tass",
+      "title": "ТРАМП ЗАЯВИЛ НА ВСТРЕЧЕ С АЙЗЕНКОТОМ, ЧТО ВОПРОС ПРЕКРАЩЕНИЯ ВОЕННОЙ ПОМОЩИ США ИЗРАИЛЮ ОСТАЕТСЯ НА ПОВЕСТКЕ ДНЯ, БУДЕТ ОБСУЖДАТЬСЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466194,
+      "time": "2026-12-22T22:05:36.980393+00:00",
+      "source": "ria",
+      "title": "Пожар в жилом доме в Углегорске разросся до 1,2 тыс \"квадратов\"",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466193,
+      "time": "2026-12-22T22:02:29.034206+00:00",
+      "source": "tass",
+      "title": "Nvidia устранила в ИИ-платформе Dynamo уязвимость захвата серверов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466191,
+      "time": "2026-12-22T21:58:12.027391+00:00",
+      "source": "tass",
+      "title": "Биткойн рос более чем на 6,5% и торговался выше $48 тыс.",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466189,
+      "time": "2026-12-22T21:54:08.036742+00:00",
+      "source": "tass",
+      "title": "До 1,2 тыс. кв. м увеличилось площадь пожара в Углегорске",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466188,
+      "time": "2026-12-22T21:53:14.111296+00:00",
+      "source": "interfax",
+      "title": "Выезд из Ярославля в сторону Москвы перекрыт в связи с атакой БПЛА - губернатор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466187,
+      "time": "2026-12-22T21:53:05.219818+00:00",
+      "source": "tass",
+      "title": "ИИ-сервис Notta на два дня остановил работу из-за кибератаки",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466178,
+      "time": "2026-12-22T21:34:23.043588+00:00",
+      "source": "interfax",
+      "title": "ВМС Ирана сообщили о подрыве нефтяного танкера на мине в районе Ормузского пролива - СМИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466177,
+      "time": "2026-12-22T21:31:00.189113+00:00",
+      "source": "tass",
+      "title": "Провокации против Приднестровья получат незамедлительный ответ - Галузин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466176,
+      "time": "2026-12-22T21:25:38.639731+00:00",
+      "source": "interfax",
+      "title": "Американский истребитель нанес удар по судну, нарушившему режим блокады Ирана - CENTCOM",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466175,
+      "time": "2026-12-22T21:16:00.099364+00:00",
+      "source": "tass",
+      "title": "Площадь пожара в Углегорске составляет 1 тыс. кв. метров",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466173,
+      "time": "2026-12-22T21:09:59.049814+00:00",
+      "source": "tass",
+      "title": "МОСКВА ПРЕДУПРЕЖДАЕТ КИЕВ И КИШИНЕВ, ЧТО ЛЮБЫЕ ПРОВОКАЦИИ ПРОТИВ ПРИДНЕСТРОВЬЯ ПОЛУЧАТ НЕЗАМЕДЛИТЕЛЬНЫЙ И АДЕКВАТНЫЙ ОТВЕТ - ЗАМГЛАВЫ МИД РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466172,
+      "time": "2026-12-22T21:08:32.891549+00:00",
+      "source": "interfax",
+      "title": "Многоквартирный дом горит на Сахалине на площади 1 тыс. кв. м, проводится эвакуация жильцов - МЧС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466171,
+      "time": "2026-12-22T21:02:28.139049+00:00",
+      "source": "interfax",
+      "title": "Успешный полет Starship стал первым в мире случаем возвращения всей ракетной системы на Землю - Маск",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466170,
+      "time": "2026-12-22T21:00:33.940602+00:00",
+      "source": "ria",
+      "title": "Командование дальней авиации в 2026 г получало самолеты с цифровым оборудованием - МО РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466169,
+      "time": "2026-12-22T21:00:26.938411+00:00",
+      "source": "ria",
+      "title": "КОМАНДОВАНИЕ ДАЛЬНЕЙ АВИАЦИИ В 2026 Г ПРОДОЛЖИЛО ПОЛУЧАТЬ МОДЕРНИЗИРОВАННЫЕ БОЕВЫЕ САМОЛЕТЫ С СОВРЕМЕННЫМ ЦИФРОВЫМ ОБОРУДОВАНИЕМ - МО РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466168,
+      "time": "2026-12-22T21:00:04.659964+00:00",
+      "source": "interfax",
+      "title": "Правительство РФ рассмотрит изменения в закон об автомобильных дорогах",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466167,
+      "time": "2026-12-22T21:00:04.278811+00:00",
+      "source": "interfax",
+      "title": "Российско-Арабский форум сотрудничества с участием Лаврова пройдет в Москве",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466166,
+      "time": "2026-12-22T21:00:03.351008+00:00",
+      "source": "interfax",
+      "title": "Бюллетень (выходит ежедневно)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466165,
+      "time": "2026-12-22T21:00:03.046722+00:00",
+      "source": "interfax",
+      "title": "Бюллетень (выходит ежедневно)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110466163,
+      "time": "2026-12-22T20:58:02.259968+00:00",
+      "source": "tass",
+      "title": "Три сделки принесли робототехнике в РФ 1,4 млрд рублей за год",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110466162,
       "time": "2026-12-22T20:39:33.538148+00:00",
       "source": "interfax",
@@ -72610,1457 +74061,6 @@
       "summary": "",
       "instruments": [],
       "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459304,
-      "time": "2026-12-17T15:57:06.981954+00:00",
-      "source": "ria",
-      "title": "РОССИЯ СОБРАЛА 145 МЛН ТОНН ЗЕРНА, В ТОМ ЧИСЛЕ 96 МЛН ТОНН ПШЕНИЦЫ - МИНСЕЛЬХОЗ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459302,
-      "time": "2026-12-17T15:56:31.081254+00:00",
-      "source": "ria",
-      "title": "Путин вручил командующему РВСН Каракаеву орден \"За заслуги перед Отечеством\" I степени",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459303,
-      "time": "2026-12-17T15:56:31.080656+00:00",
-      "source": "ria",
-      "title": "Европарламент рискует стать посмешищем для всего мира - евродепутат Картайзер",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459301,
-      "time": "2026-12-17T15:56:29.484484+00:00",
-      "source": "interfax",
-      "title": "Министр обороны РФ заявил об активном внедрении ИИ в войска беспилотных систем",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459299,
-      "time": "2026-12-17T15:55:21.112939+00:00",
-      "source": "tass",
-      "title": "Начальник войск беспилотных систем ВС РФ пообещал Путину полностью разгромить врага",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459298,
-      "time": "2026-12-17T15:55:04.584171+00:00",
-      "source": "tass",
-      "title": "Путин вручил звезду Героя России начальнику войск беспилотных систем ВС РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459296,
-      "time": "2026-12-17T15:54:09.263012+00:00",
-      "source": "tass",
-      "title": "Перед РФ стоит много задач по повышению возможностей ВС РФ - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459297,
-      "time": "2026-12-17T15:54:09.262145+00:00",
-      "source": "tass",
-      "title": "Войска группировки \"Днепр\" практически вышли на окраины Запорожья - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459295,
-      "time": "2026-12-17T15:53:49.933646+00:00",
-      "source": "ria",
-      "title": "Путин поблагодарил военнослужащих за героизм и доблесть на передовой",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459294,
-      "time": "2026-12-17T15:53:42.037431+00:00",
-      "source": "tass",
-      "title": "Путин отметил талант командиров ВС РФ, их уверенные действия на сложных направлениях",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459293,
-      "time": "2026-12-17T15:53:30.882285+00:00",
-      "source": "ria",
-      "title": "Путин назвал СВО борьбой России за правду, справедливость и будущее страны",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459290,
-      "time": "2026-12-17T15:53:04.280864+00:00",
-      "source": "tass",
-      "title": "Путин наградил командующего РВСН орденом \"За заслуги перед Отечеством\" I степени",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459288,
-      "time": "2026-12-17T15:52:09.551492+00:00",
-      "source": "ria",
-      "title": "Путин заявил, что не видит ни одной армии, которая развивалась так же быстро, как ВС РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459287,
-      "time": "2026-12-17T15:51:58.634176+00:00",
-      "source": "interfax",
-      "title": "Путин призвал Запад не провоцировать РФ, она ни на кого нападать не собирается",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459286,
-      "time": "2026-12-17T15:51:45.082391+00:00",
-      "source": "tass",
-      "title": "Ни одна армия в мире не развивается так же быстро и уверенно, как ВС РФ - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459285,
-      "time": "2026-12-17T15:51:37.883389+00:00",
-      "source": "ria",
-      "title": "Евродепутат назвал бесполезными все 22 пакета санкций ЕС против России",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -1.2,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "санкций",
-            -1.2
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110459284,
-      "time": "2026-12-17T15:51:07.984390+00:00",
-      "source": "ria",
-      "title": "Лукашенко и Путин обсудили вопросы в канун встречи в Петербурге - \"Пул первого\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459283,
-      "time": "2026-12-17T15:51:05.904057+00:00",
-      "source": "ria",
-      "title": "Путин отметил целеустремленность и талант руководящего состава ВС РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459282,
-      "time": "2026-12-17T15:50:56.928148+00:00",
-      "source": "ria",
-      "title": "Путин поздравил Вооруженные силы РФ с наступающим Новым годом и поблагодарил за службу",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459281,
-      "time": "2026-12-17T15:50:20.084342+00:00",
-      "source": "tass",
-      "title": "РФ признательна странам, проявившим твердую позицию по резолюции о борьбе с нацизмом - МИД",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459280,
-      "time": "2026-12-17T15:49:57.651007+00:00",
-      "source": "interfax",
-      "title": "Войска \"Южной\" группировки активно действуют на подходах к Славянску - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459279,
-      "time": "2026-12-17T15:49:46.821391+00:00",
-      "source": "interfax",
-      "title": "Белоусов: запускается серийное производство ракетного комплекса с гиперзвуковой ракетой \"Камертон\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459278,
-      "time": "2026-12-17T15:49:44.280648+00:00",
-      "source": "tass",
-      "title": "Южная группировка ВС РФ с боями уверенно идет к Славянску и Краматорску - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459277,
-      "time": "2026-12-17T15:49:33.983870+00:00",
-      "source": "ria",
-      "title": "ВС РФ развиваются на собственных научной, производственной и кадровой базах - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459275,
-      "time": "2026-12-17T15:48:45.191600+00:00",
-      "source": "eDisclosure",
-      "title": "Совета директоров ПАО «ИНГРАД» утверждены новые Положения по инсайдерской информации и корпоративному секретарю",
-      "summary": "17 декабря 2026 года Совет директоров Публичного акционерного общества «ИНГРАД» утвердил новое Положение об инсайдерской информации и внес изменения в Положение о Корпоративном секретаре. В новой редакции Положение об инсайдерской информации вступит в силу 17 декабря 2026 года. Генеральному директору поручено утвердить обновлённые Правила внутреннего контроля по предотвращению неправомерного использования инсайдерской информации и манипулирования рынком до 30 декабря 2026 года.",
-      "instruments": [
-        "KFBA_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459274,
-      "time": "2026-12-17T15:48:11.380485+00:00",
-      "source": "ria",
-      "title": "Гарантиями безопасности России являются сплоченность народа и надежность ВС РФ - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459273,
-      "time": "2026-12-17T15:47:45.080432+00:00",
-      "source": "tass",
-      "title": "Минпросвещения и Рособрнадзор утвердили расписание ОГЭ на 2027 год",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459272,
-      "time": "2026-12-17T15:47:35.881848+00:00",
-      "source": "interfax",
-      "title": "Путин: войска группировки \"Днепр\" вышли практически на окраину города Запорожье",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459271,
-      "time": "2026-12-17T15:47:34.968924+00:00",
-      "source": "ria",
-      "title": "Путин отметил движение российских войск к Дружковке в ДНР",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459270,
-      "time": "2026-12-17T15:47:29.907998+00:00",
-      "source": "ria",
-      "title": "\"Север\" создает зону безопасности у границ РФ и продвигается рекордными темпами - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459269,
-      "time": "2026-12-17T15:47:04.084122+00:00",
-      "source": "tass",
-      "title": "ВЫСОКИЕ ГОСНАГРАДЫ ОТРАЖАЮТ БЛАГОДАРНОСТЬ ВСЕГО НАРОДА ВОИНАМ, СОВЕРШИВШИМ ПОДВИГИ - ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459268,
-      "time": "2026-12-17T15:47:01.089523+00:00",
-      "source": "ria",
-      "title": "Основной период ОГЭ-2027 пройдет со 2 июня по 5 июля - Рособрнадзор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459267,
-      "time": "2026-12-17T15:46:43.029222+00:00",
-      "source": "tass",
-      "title": "ПУТИН НАГРАДИЛ НАЧАЛЬНИКА ГЛАВНОГО ОПЕРАТИВНОГО УПРАВЛЕНИЯ ГЕНШТАБА ВС РФ РУДСКОГО ОРДЕНОМ СВЯТОГО ГЕОРГИЯ 4-Й СТЕПЕНИ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459266,
-      "time": "2026-12-17T15:46:19.982019+00:00",
-      "source": "interfax",
-      "title": "Никакая система ПВО не дает 100% гарантии, 2-3% украинских БПЛА прорываются к целям - Белоусов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459264,
-      "time": "2026-12-17T15:46:15.982648+00:00",
-      "source": "ria",
-      "title": "Путин обратился к западным деятелям: успокойтесь и не провоцируйте Россию",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459263,
-      "time": "2026-12-17T15:45:38.280348+00:00",
-      "source": "ria",
-      "title": "Россия настроена на диалог с Западом и на поиск решений - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459262,
-      "time": "2026-12-17T15:45:16.988181+00:00",
-      "source": "ria",
-      "title": "Задач по повышению возможностей ВС России еще очень много - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459261,
-      "time": "2026-12-17T15:45:16.458964+00:00",
-      "source": "tass",
-      "title": "ПУТИН НАГРАДИЛ КОМАНДУЮЩЕГО РВСН ГЕНЕРАЛ-ПОЛКОВНИКА КАРАКАЕВА ОРДЕНОМ \"ЗА ЗАСЛУГИ ПЕРЕД ОТЕЧЕСТВОМ\" I СТЕПЕНИ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459260,
-      "time": "2026-12-17T15:44:46.929263+00:00",
-      "source": "ria",
-      "title": "Россия настроена на восстановление полномасштабного сотрудничества с Западом - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459259,
-      "time": "2026-12-17T15:44:43.981842+00:00",
-      "source": "ria",
-      "title": "ПУТИН ВРУЧИЛ КОМАНДУЮЩЕМУ РВСН КАРАКАЕВУ ОРДЕН \"ЗА ЗАСЛУГИ ПЕРЕД ОТЕЧЕСТВОМ\" I СТЕПЕНИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459258,
-      "time": "2026-12-17T15:44:34.328972+00:00",
-      "source": "interfax",
-      "title": "Российская армия развивается так быстро, как ни одна армия в мире - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459257,
-      "time": "2026-12-17T15:44:29.980326+00:00",
-      "source": "ria",
-      "title": "Бойцы \"Южной\" группировки сражаются мужественно, бои тяжелые, но войска двигаются - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459256,
-      "time": "2026-12-17T15:44:24.097781+00:00",
-      "source": "tass",
-      "title": "Группировка войск \"Север\" движется рекордными темпами, констатировал Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459254,
-      "time": "2026-12-17T15:44:05.899261+00:00",
-      "source": "tass",
-      "title": "Минпросвещения и Рособрнадзор утвердили расписание ЕГЭ на 2027 год",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459253,
-      "time": "2026-12-17T15:43:43.038643+00:00",
-      "source": "tass",
-      "title": "ОСНОВНОЙ ПЕРИОД ОГЭ ПРОЙДЕТ СО 2 ИЮНЯ ПО 5 ИЮЛЯ - СООБЩИЛИ ТАСС В РОСОБРНАДЗОРЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459252,
-      "time": "2026-12-17T15:43:21.883687+00:00",
-      "source": "interfax",
-      "title": "Белоусов: Киев за год увеличил количество массированных ударов по гражданской инфраструктуре в глубине территории РФ в пять раз",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459251,
-      "time": "2026-12-17T15:43:02.903585+00:00",
-      "source": "ria",
-      "title": "ВСЕ 22 ПАКЕТА САНКЦИЙ ЕВРОСОЮЗА ПРОТИВ РОССИИ БЕСПОЛЕЗНЫ, ЗАВЕЛИ ЕГО В ПОЛИТИЧЕСКИЙ ТУПИК – ЕВРОДЕПУТАТ КАРТАЙЗЕР В ПИСЬМЕ В РАСПОРЯЖЕНИИ РИА НОВОСТИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": -1.2,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "санкций",
-            -1.2
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110459250,
-      "time": "2026-12-17T15:42:51.918364+00:00",
-      "source": "ria",
-      "title": "Россия очень надеется на свои Вооруженные силы - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459249,
-      "time": "2026-12-17T15:42:32.007333+00:00",
-      "source": "ria",
-      "title": "ОСНОВНОЙ ПЕРИОД ОГЭ-2027 ПРОЙДЕТ С 2 ИЮНЯ ПО 5 ИЮЛЯ, НАЧНЕТСЯ ОН С ЭКЗАМЕНА ПО МАТЕМАТИКЕ - РОСОБРНАДЗОР РИА НОВОСТИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459247,
-      "time": "2026-12-17T15:42:14.981237+00:00",
-      "source": "ria",
-      "title": "Белоусов: успеху на поле боя помогало устойчивое комплектование войск личным составом",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459248,
-      "time": "2026-12-17T15:42:14.980625+00:00",
-      "source": "ria",
-      "title": "Путин: Группировка \"Запад\" работает уверенно, бойцы продвинулись на 8 км западнее Купянска",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459246,
-      "time": "2026-12-17T15:41:58.013709+00:00",
-      "source": "ria",
-      "title": "НАЧАЛЬНИК ВОЙСК БЕСПИЛОТНЫХ СИСТЕМ ЛЯМИН: БУДЕМ НЕЩАДНО БИТЬ ВРАГА ДО ПОЛНОГО ЕГО РАЗГРОМА",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459242,
-      "time": "2026-12-17T15:41:18.281384+00:00",
-      "source": "tass",
-      "title": "НАЧАЛЬНИК ВОЙСК БЕСПИЛОТНЫХ СИСТЕМ ВС РФ ГЕНЕРАЛ-ПОЛКОВНИК ЛЯМИН ПООБЕЩАЛ ПРЕЗИДЕНТУ РФ \"НЕЩАДНО БИТЬ ВРАГА ДО ПОЛНОГО РАЗГРОМА\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459241,
-      "time": "2026-12-17T15:41:08.780978+00:00",
-      "source": "tass",
-      "title": "ПУТИН ВРУЧИЛ ЗВЕЗДУ ГЕРОЯ РОССИИ НАЧАЛЬНИКУ ВОЙСК БЕСПИЛОТНЫХ СИСТЕМ ГЕНЕРАЛ-ПОЛКОВНИКУ ДЕНИСУ ЛЯМИНУ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459240,
-      "time": "2026-12-17T15:41:05.980809+00:00",
-      "source": "ria",
-      "title": "Россия ни на кого не собирается нападать, но готова к отражению любой агрессии - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459239,
-      "time": "2026-12-17T15:40:58.606730+00:00",
-      "source": "interfax",
-      "title": "Путин заявил о высокой эффективности действий группировки \"Центр\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459238,
-      "time": "2026-12-17T15:40:42.983438+00:00",
-      "source": "ria",
-      "title": "Войска группировки \"Днепр\" практически вышли на окраину Запорожья - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459237,
-      "time": "2026-12-17T15:40:22.081199+00:00",
-      "source": "tass",
-      "title": "Позиция ЕС по резолюции в ООН против нацизма вызывает серьезную озабоченность - Захарова",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459236,
-      "time": "2026-12-17T15:40:09.147180+00:00",
-      "source": "ria",
-      "title": "Группировки \"Днепр\" и \"Восток\" действуют очень слаженно - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459235,
-      "time": "2026-12-17T15:39:57.945265+00:00",
-      "source": "ria",
-      "title": "\"Южная\" группировка войск действует очень активно - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459234,
-      "time": "2026-12-17T15:39:42.983576+00:00",
-      "source": "ria",
-      "title": "ПУТИН ВРУЧИЛ ЗОЛОТУЮ ЗВЕЗДУ ГЕРОЯ РОССИИ НАЧАЛЬНИКУ ВОЙСК БЕСПИЛОТНЫХ СИСТЕМ ЛЯМИНУ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459232,
-      "time": "2026-12-17T15:39:23.081892+00:00",
-      "source": "tass",
-      "title": "Группировка \"Запад\" работает уверенно, на 8 км отошла вперед от Купянска - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459231,
-      "time": "2026-12-17T15:38:59.035048+00:00",
-      "source": "interfax",
-      "title": "СОВЕТ ДИРЕКТОРОВ ТМК ОПРЕДЕЛИЛИ ЦЕНУ ВЫКУПА АКЦИЙ 62,3 РУБ./ШТ - КОМПАНИЯ",
-      "summary": "",
-      "instruments": [
-        "TRMK_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459229,
-      "time": "2026-12-17T15:38:38.081712+00:00",
-      "source": "ria",
-      "title": "ПУТИН ПОБЛАГОДАРИЛ ВОЕННОСЛУЖАЩИХ ЗА ГЕРОИЗМ И ДОБЛЕСТЬ НА ПЕРЕДОВОЙ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459228,
-      "time": "2026-12-17T15:38:25.008887+00:00",
-      "source": "ria",
-      "title": "Спасатели нашли тело третьего погибшего при атаке на пермское предприятие",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459226,
-      "time": "2026-12-17T15:37:49.917861+00:00",
-      "source": "ria",
-      "title": "ПУТИН НАЗВАЛ СВО БОРЬБОЙ РОССИИ ЗА ПРАВДУ, СПРАВЕДЛИВОСТЬ И БУДУЩЕЕ СТРАНЫ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459225,
-      "time": "2026-12-17T15:37:32.087313+00:00",
-      "source": "ria",
-      "title": "ПУТИН ОТМЕТИЛ ЦЕЛЕУСТРЕМЛЕННОСТЬ И ТАЛАНТ РУКОВОДЯЩЕГО СОСТАВА ВС РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459224,
-      "time": "2026-12-17T15:37:28.888615+00:00",
-      "source": "ria",
-      "title": "Рособрнадзор: основной период ЕГЭ-2027 начнется с экзаменов по истории, литературе и химии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459223,
-      "time": "2026-12-17T15:37:03.251023+00:00",
-      "source": "tass",
-      "title": "ПЕРЕД РФ СТОИТ ЕЩЕ МНОГО ЗАДАЧ ПО ПОВЫШЕНИЮ ВОЗМОЖНОСТЕЙ ВООРУЖЕННЫХ СИЛ - ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459221,
-      "time": "2026-12-17T15:36:50.929526+00:00",
-      "source": "ria",
-      "title": "РОССИЯ РАЗВИВАЕТ ВС РФ НА СОБСТВЕННОЙ НАУЧНОЙ, ПРОИЗВОДСТВЕННОЙ И КАДРОВОЙ БАЗЕ, ЗАЯВИЛ ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459220,
-      "time": "2026-12-17T15:36:31.914220+00:00",
-      "source": "ria",
-      "title": "ГАРАНТИЯМИ БЕЗОПАСНОСТИ РОССИИ ЯВЛЯЕТСЯ УСТОЙЧИВОСТЬ ЕЕ ЭКОНОМИКИ, СПЛОЧЕННОСТЬ НАРОДА И НАДЕЖНОСТЬ ВС РФ - ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459219,
-      "time": "2026-12-17T15:36:28.981298+00:00",
-      "source": "ria",
-      "title": "Школьники 8 и 9 июля смогут пересдать один из предметов ЕГЭ-2027 - Рособрнадзор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459218,
-      "time": "2026-12-17T15:36:19.282792+00:00",
-      "source": "tass",
-      "title": "ПУТИН ЗАЯВИЛ, ЧТО НЕ ВИДИТ В МИРЕ НИ ОДНОЙ АРМИИ, КОТОРАЯ БЫ ТАК ЖЕ, КАК ВС РФ, БЫСТРО И УВЕРЕННО РАЗВИВАЛАСЬ И ПОВЫШАЛА БОЕСПОСОБНОСТЬ НА СВОЕЙ БАЗЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459216,
-      "time": "2026-12-17T15:36:05.026231+00:00",
-      "source": "ria",
-      "title": "ПУТИН ПОЗДРАВИЛ ВООРУЖЕННЫЕ СИЛЫ РОССИИ С НАСТУПАЮЩИМ НОВЫМ ГОДОМ И ПОБЛАГОДАРИЛ ВОЕННЫХ ЗА СЛУЖБУ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459215,
-      "time": "2026-12-17T15:35:54.952432+00:00",
-      "source": "ria",
-      "title": "Досрочный период ЕГЭ-2027 пройдет с 19 марта по 19 апреля - Рособрнадзор РИА Новости",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459214,
-      "time": "2026-12-17T15:35:34.982965+00:00",
-      "source": "ria",
-      "title": "РОССИЯ ОЧЕНЬ НАДЕЕТСЯ НА СВОИ ВООРУЖЕНИЕ СИЛЫ - ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459213,
-      "time": "2026-12-17T15:35:31.981913+00:00",
-      "source": "ria",
-      "title": "Путин отметил эффективность группировки \"Центр\": бойцы двигаются к границе на Доброполье",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459212,
-      "time": "2026-12-17T15:35:29.984084+00:00",
-      "source": "ria",
-      "title": "РОССИЯ НАСТРОЕНА НА ВОССТАНОВЛЕНИЕ ПОЛНОМАСШТАБНОГО СОТРУДНИЧЕСТВА С ЗАПАДОМ, ЕСЛИ У НЕГО ЕСТЬ ЖЕЛАНИЕ- ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459211,
-      "time": "2026-12-17T15:35:11.081177+00:00",
-      "source": "ria",
-      "title": "ЗАДАЧ ПО ПОВЫШЕНИЮ ВОЗМОЖНОСТЕЙ ВС РФ ЕЩЕ ОЧЕНЬ МНОГО - ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459210,
-      "time": "2026-12-17T15:35:09.488550+00:00",
-      "source": "ria",
-      "title": "ПУТИН ЗАЯВИЛ, ЧТО НЕ ВИДИТ НИ ОДНОЙ АРМИИ МИРА, КОТОРАЯ ТАК ЖЕ БЫСТРО РАЗВИВАЛАСЬ, КАК РОССИЙСКАЯ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459209,
-      "time": "2026-12-17T15:35:03.085138+00:00",
-      "source": "tass",
-      "title": "Путин поблагодарил военнослужащих всех группировок ВС РФ на СВО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459208,
-      "time": "2026-12-17T15:35:01.901928+00:00",
-      "source": "ria",
-      "title": "Дополнительный период ЕГЭ-2027 пройдет с 3 по 24 сентября - Рособрнадзор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459207,
-      "time": "2026-12-17T15:34:59.892380+00:00",
-      "source": "ria",
-      "title": "Основной период ЕГЭ-2027 пройдет с 1 июня по 9 июля - Рособрнадзор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459206,
-      "time": "2026-12-17T15:34:57.392839+00:00",
-      "source": "eDisclosure",
-      "title": "Внеочередное заочное голосование акционеров ПАО «Трубная Металлургическая Компания» запланировано на 05 февраля 2027 года",
-      "summary": "Публичное акционерное общество «Трубная Металлургическая Компания» (ПАО «ТМК») созывает внеочередное общее собрание акционеров в форме заочного голосования. Дата окончания приема бюллетеней — 05 февраля 2027 года. Акционеры могут участвовать через почтовый адрес в Москве или заполнить электронные формы на сайтах Регистратора и Общества. В повестке дня два вопроса о согласии на совершение крупных сделок, при голосовании против которых акционеры могут требовать выкуп акций по цене в размере 62,30 рублей за одну акцию. Требования о выкупе должны быть предъявлены не позднее 22 марта 2027 года.",
-      "instruments": [
-        "TRMK_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.9,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "выкуп акций",
-            0.9
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110459205,
-      "time": "2026-12-17T15:34:42.084428+00:00",
-      "source": "tass",
-      "title": "ДОСРОЧНЫЙ ПЕРИОД ЕГЭ-2027 ПРОЙДЕТ С 19 МАРТА ПО 19 АПРЕЛЯ, СООБЩИЛИ ТАСС В РОСОБРНАДЗОРЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459204,
-      "time": "2026-12-17T15:34:34.612709+00:00",
-      "source": "interfax",
-      "title": "ПУТИН: МЫ НАСТРОЕНЫ НА ДИАЛОГ И НА ВОССТАНОВЛЕНИЕ ПОЛНОМАСШТАБНОГО СОТРУДНИЧЕСТВА, ЕСЛИ ЕСТЬ ТАКОЕ ЖЕЛАНИЕ У ЗАПАДНЫХ ДЕЯТЕЛЕЙ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459203,
-      "time": "2026-12-17T15:34:33.286231+00:00",
-      "source": "ria",
-      "title": "ЕВРОПАРЛАМЕНТ РИСКУЕТ СТАТЬ ПОСМЕШИЩЕМ ДЛЯ ВСЕГО МИРА ИЗ-ЗА ПОЗИЦИИ ПРОТИВ ДИАЛОГА С РФ - ЕВРОДЕПУТАТ КАРТАЙЗЕР В ПИСЬМЕ В РАСПОРЯЖЕНИИ РИА НОВОСТИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459202,
-      "time": "2026-12-17T15:34:29.940650+00:00",
-      "source": "ria",
-      "title": "БОЙЦЫ \"ЮЖНОЙ\" ГРУППИРОВКИ СРАЖАЮТСЯ МУЖЕСТВЕННО, НА ПОДХОДАХ К СЛАВЯНСКУ ТЯЖЕЛЫЕ БОИ, НО ВОЙСКА ДВИГАЮТСЯ - ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459201,
-      "time": "2026-12-17T15:34:23.934575+00:00",
-      "source": "interfax",
-      "title": "ПУТИН ПРИЗВАЛ ЗАПАДНЫХ ДЕЯТЕЛЕЙ НЕ ПРОВОЦИРОВАТЬ РОССИЮ: МЫ НИ НА КОГО НЕ НАПАДАЕМ, НО ГОТОВЫ ОТРАЗИТЬ ЛЮБУЮ АГРЕССИЮ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459200,
-      "time": "2026-12-17T15:34:22.881740+00:00",
-      "source": "ria",
-      "title": "Ситуационный центр МО РФ для решения жизненных ситуаций планируется запустить в 2027 году",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459199,
-      "time": "2026-12-17T15:34:22.082526+00:00",
-      "source": "tass",
-      "title": "Необходимо активное привлечение гражданских инноваций в интересах ВС РФ - Белоусов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459197,
-      "time": "2026-12-17T15:34:12.494376+00:00",
-      "source": "eDisclosure",
-      "title": "Совет директоров ПАО «Трубная Металлургическая Компания» одобрил крупные взаимосвязанные сделки",
-      "summary": "17 декабря 2026 года Совет директоров ПАО «Трубная Металлургическая Компания» одобрил дополнительные соглашения к кредитным договорам, связанные с изменением условий кредитных линий. Все решения были приняты единогласно (8 голосов «за») при наличии кворума. Крупные сделки оцениваются в пределах от 25% до 50% балансовой стоимости активов компании на последнюю отчетную дату. Решения зафиксированы в протоколе № 16 от 17.12.2026. Акции обыкновенные ПАО «ТМК» (регистрационный номер 1-01-29031-H, ISIN: RU000A0B6NK6) остаются в составе эмитента.",
-      "instruments": [
-        "TRMK_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459198,
-      "time": "2026-12-17T15:34:11.903638+00:00",
-      "source": "tass",
-      "title": "В 2026 году построили и модернизировали 8 военных госпиталей",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459196,
-      "time": "2026-12-17T15:34:10.081546+00:00",
-      "source": "tass",
-      "title": "ПРАВКА: Более 2,5 тыс. военных пользуются технологиями ИИ на российской платформе - Белоусов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459195,
-      "time": "2026-12-17T15:34:03.280778+00:00",
-      "source": "tass",
-      "title": "ПУТИН ЗАЯВИЛ О ГОТОВНОСТИ РОССИИ К ДИАЛОГУ С ЗАПАДОМ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459194,
-      "time": "2026-12-17T15:34:03.221938+00:00",
-      "source": "tass",
-      "title": "Потребности военнослужащих в реабилитации закрыты почти полностью - Белоусов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459193,
-      "time": "2026-12-17T15:33:44.313176+00:00",
-      "source": "tass",
-      "title": "НАТО наращивает производство техники и развивает логистику для переброски сил в сторону РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459192,
-      "time": "2026-12-17T15:33:41.985425+00:00",
-      "source": "ria",
-      "title": "Путин поблагодарил военнослужащих всех группировок войск",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459191,
-      "time": "2026-12-17T15:33:41.084671+00:00",
-      "source": "tass",
-      "title": "РФ НИ НА КОГО НЕ СОБИРАЕТСЯ НАПАДАТЬ, НО ГОТОВА К ОТРАЖЕНИЮ ЛЮБОЙ АГРЕССИИ ПРОТИВ СЕБЯ - ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459190,
-      "time": "2026-12-17T15:33:41.084568+00:00",
-      "source": "tass",
-      "title": "ПУТИН ПРИЗВАЛ ЗАПАДНЫЙ ИСТЕБЛИШМЕНТ \"УСПОКОИТЬСЯ И НЕ ПРОВОЦИРОВАТЬ РОССИЮ\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459189,
-      "time": "2026-12-17T15:33:37.028479+00:00",
-      "source": "ria",
-      "title": "РОССИЯ НИ НА КОГО НЕ СОБИРАЕТСЯ НАПАДАТЬ, НО ГОТОВА К ОТРАЖЕНИЮ ЛЮБОЙ АГРЕССИИ - ПУТИН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110459188,
-      "time": "2026-12-17T15:33:34.887390+00:00",
-      "source": "ria",
-      "title": "ПУТИН ОБРАТИЛСЯ К ЗАПАДНЫМ ДЕЯТЕЛЯМ: УСПОКОЙТЕСЬ И НЕ ПРОВОЦИРУЙТЕ РОССИЮ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
       "sentiment": {
         "value": 0.0,
         "class": "NEUTRAL",
