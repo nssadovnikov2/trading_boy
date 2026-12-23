@@ -2,10 +2,21 @@
   "version": 1,
   "instruments": {
     "SBER_TQBR": {
-      "last_candle_time": "2026-12-22T19:00:00+00:00",
-      "last_signal": "HOLD",
-      "last_action": "",
-      "orders": []
+      "last_candle_time": "2026-12-23T13:00:00+00:00",
+      "last_signal": "BUY",
+      "last_action": "BUY 1: FILL",
+      "orders": [
+        {
+          "candle_time": "2026-12-23T13:00:00+00:00",
+          "time": "2026-12-23T14:43:25+00:00",
+          "order_id": "5bef2be1-a6dc-4538-bef6-b2c8eb4cd236",
+          "side": "BUY",
+          "requested_lots": 1,
+          "executed_lots": 1,
+          "executed_price": "273.81",
+          "status": "EXECUTION_REPORT_STATUS_FILL"
+        }
+      ]
     }
   }
 }
