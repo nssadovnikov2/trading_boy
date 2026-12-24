@@ -2,6 +2,879 @@
   "version": 1,
   "items": [
     {
+      "id": 110468098,
+      "time": "2026-12-24T01:11:23.044169+00:00",
+      "source": "tass",
+      "title": "Оптимально тратить на Новый год до трети месячного дохода - эксперт",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468097,
+      "time": "2026-12-24T01:10:26.010508+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Через базу дропов ЦБ РФ с июля 2024 г. прошли около 340 тыс. человек",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468096,
+      "time": "2026-12-24T01:05:13.267313+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Шуваев не исключил новых задержаний по делу о строительстве фортификаций на госгранице",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468095,
+      "time": "2026-12-24T01:05:13.266607+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Через базу дропов ЦБ с июля 2024 года прошли около 340 тыс. человек",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468094,
+      "time": "2026-12-24T01:00:44.277829+00:00",
+      "source": "tass",
+      "title": "Основанные россиянами компании вошли в рейтинг 10 многообещающих стартапов Forbes",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468093,
+      "time": "2026-12-24T01:00:22.271846+00:00",
+      "source": "tass",
+      "title": "ШУВАЕВ В ИНТЕРВЬЮ ТАСС ЗАЯВИЛ, ЧТО НЕ ИСКЛЮЧАЕТ НОВЫХ ЗАДЕРЖАНИЙ ПО ДЕЛУ О СТРОИТЕЛЬСТВЕ ФОРТИФИКАЦИЙ НА ГОСГРАНИЦЕ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468092,
+      "time": "2026-12-24T00:50:05.093330+00:00",
+      "source": "ria",
+      "title": "Лондон и Париж приступили к серьезному наращиванию ядерных арсеналов – Гатилов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468091,
+      "time": "2026-12-24T00:50:03.148319+00:00",
+      "source": "ria",
+      "title": "ЛОНДОН И ПАРИЖ ПРИСТУПИЛИ К НЕПРОЗРАЧНОМУ И СЕРЬЕЗНОМУ НАРАЩИВАНИЮ ЯДЕРНЫХ АРСЕНАЛОВ, ЗАЯВИЛ РИА НОВОСТИ ГАТИЛОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468090,
+      "time": "2026-12-24T00:39:25.060030+00:00",
+      "source": "tass",
+      "title": "Посол РФ указал МИД Канады, что РФ не наносит удары по дипломатическим объектам на Украине",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468089,
+      "time": "2026-12-24T00:30:44.070519+00:00",
+      "source": "tass",
+      "title": "ИНТЕРВЬЮ: Власти просчитывают варианты отселения в белгородском приграничье при эскалации - Шуваев",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468088,
+      "time": "2026-12-24T00:27:25.854080+00:00",
+      "source": "ria",
+      "title": "РФ никогда не бьет по дипобъектам - миссия в Канаде о вызове посла в МИД",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468087,
+      "time": "2026-12-24T00:26:08.905146+00:00",
+      "source": "ria",
+      "title": "Посол РФ напомнил МИД Канады об опасности пребывания в Киеве и у военных объектов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468086,
+      "time": "2026-12-24T00:19:01.966426+00:00",
+      "source": "ria",
+      "title": "Россия выступает за скорейший созыв формата \"5+2\" по Приднестровью - посол МИД РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468085,
+      "time": "2026-12-24T00:17:03.040783+00:00",
+      "source": "ria",
+      "title": "РОССИЯ СЧИТАЕТ ФОРМАТ \"5+2\" ПО УРЕГУЛИРОВАНИЮ КОНФЛИКТА В ПРИДНЕСТРОВЬЕ АКТУАЛЬНЫМ И ВЫСТУПАЕТ ЗА СКОРЕЙШИЙ СОЗЫВ ЗАСЕДАНИЯ – ПОСОЛ МИД РФ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468084,
+      "time": "2026-12-24T00:15:58.047605+00:00",
+      "source": "ria",
+      "title": "ПОСОЛ РФ СТЕПАНОВ НАПОМНИЛ МИД КАНАДЫ О ПРЕДУПРЕЖДЕНИЯХ РФ ОБ ОПАСНОСТИ ПРЕБЫВАНИЯ В КИЕВЕ И ВБЛИЗИ ВОЕННЫХ ОБЪЕКТОВ - ДИПМИССИЯ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468083,
+      "time": "2026-12-24T00:13:18.028331+00:00",
+      "source": "ria",
+      "title": "ВЫЗВАННЫЙ В МИД КАНАДЫ ПОСОЛ СТЕПАНОВ УКАЗАЛ, ЧТО РФ НИКОГДА НЕ НАНОСИТ УДАРОВ ПО ГРАЖДАНСКИМ И ДИПЛОМАТИЧЕСКИМ ОБЪЕКТАМ - ПОСОЛЬСТВО РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468082,
+      "time": "2026-12-24T00:12:43.204216+00:00",
+      "source": "tass",
+      "title": "ПОСОЛ РФ ЗАЯВИЛ ВО ВРЕМЯ БЕСЕДЫ В МИД КАНАДЫ, ЧТО ВС РОССИИ НИКОГДА НЕ НАНОСЯТ УДАРОВ ПО ГРАЖДАНСКИМ И ДИПЛОМАТИЧЕСКИМ ОБЪЕКТАМ УКРАИНЫ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468081,
+      "time": "2026-12-23T23:55:58.146476+00:00",
+      "source": "tass",
+      "title": "Трамп надеется на прогресс в деле урегулирования на Украине и завершение конфликта",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468080,
+      "time": "2026-12-23T23:55:48.456517+00:00",
+      "source": "interfax",
+      "title": "Рождественское перемирие между Россией и Украиной - важный шаг на пути к урегулированию конфликта, считает Трамп",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468079,
+      "time": "2026-12-23T23:52:21.716232+00:00",
+      "source": "interfax",
+      "title": "Рождественское перемирие между Россией и Украиной - важный шаг на пути к урегулированию конфликта, считает Трамп",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468078,
+      "time": "2026-12-23T23:52:04.218859+00:00",
+      "source": "tass",
+      "title": "Трамп назвал важным шагом к урегулированию перемирие между РФ и Украиной",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468077,
+      "time": "2026-12-23T23:38:03.150981+00:00",
+      "source": "tass",
+      "title": "ТРАМП НАДЕЕТСЯ НА ПРОГРЕСС В ДЕЛЕ УРЕГУЛИРОВАНИЯ НА УКРАИНЕ И ЗАВЕРШЕНИЕ КОНФЛИКТА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468076,
+      "time": "2026-12-23T23:37:26.848410+00:00",
+      "source": "interfax",
+      "title": "Три человека погибли в результате обрушения склада в Техасе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468075,
+      "time": "2026-12-23T23:37:19.178472+00:00",
+      "source": "tass",
+      "title": "ПЕРЕМИРИЕ МЕЖДУ РОССИЕЙ И УКРАИНОЙ ЗНАМЕНУЕТ СОБОЙ ВАЖНЫЙ ШАГ НА ПУТИ К УРЕГУЛИРОВАНИЮ КОНФЛИКТА - ТРАМП",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468074,
+      "time": "2026-12-23T23:33:03.188523+00:00",
+      "source": "tass",
+      "title": "В РФ ситуация с кибербезопасностью банков стабильнее, чем в Европе - эксперт",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468073,
+      "time": "2026-12-23T23:24:43.205841+00:00",
+      "source": "tass",
+      "title": "Бразилия осуждает угрозы США в адрес Кубы и считает недопустимой агрессию в регионе - МИД",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468072,
+      "time": "2026-12-23T22:49:41.273066+00:00",
+      "source": "interfax",
+      "title": "США и Китай продлили торговое перемирие до июля 2027 года - Бессент",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468071,
+      "time": "2026-12-23T22:31:02.204606+00:00",
+      "source": "tass",
+      "title": "Люди старше 64 лет чаще всего в 2026 году закупали \"средства защиты\" от 5G",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468070,
+      "time": "2026-12-23T22:20:49.045409+00:00",
+      "source": "tass",
+      "title": "Предновогодняя встреча Путина с кабмином состоится на этой неделе - Песков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468069,
+      "time": "2026-12-23T22:20:40.964550+00:00",
+      "source": "ria",
+      "title": "Путин проведет встречу с членами правительства - Песков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468068,
+      "time": "2026-12-23T22:20:18.169058+00:00",
+      "source": "tass",
+      "title": "ПРЕДНОВОГОДНЯЯ ВСТРЕЧА ПУТИНА С ПРАВИТЕЛЬСТВОМ РФ СОСТОИТСЯ ПОЗЖЕ НА ЭТОЙ НЕДЕЛЕ, СООБЩИЛ ТАСС ПЕСКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468067,
+      "time": "2026-12-23T22:17:32.034120+00:00",
+      "source": "ria",
+      "title": "ПУТИН ПРОВЕДЕТ ВСТРЕЧУ С ЧЛЕНАМИ ПРАВИТЕЛЬСТВА НА НЕДЕЛЕ - ПЕСКОВ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468066,
+      "time": "2026-12-23T22:14:02.003491+00:00",
+      "source": "interfax",
+      "title": "Энергетики устранили аварию на теплосетях в центре Новосибирска",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468064,
+      "time": "2026-12-23T21:46:02.137635+00:00",
+      "source": "ria",
+      "title": "Россия не питает иллюзий по поводу политики Лондона - посольство",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468063,
+      "time": "2026-12-23T21:44:02.013881+00:00",
+      "source": "ria",
+      "title": "ПОСЛЕ ПУБЛИКАЦИИ СТЕНОГРАММЫ И РЯДА ЗАЯВЛЕНИЙ ЛОНДОНА РФ БУДЕТ СУДИТЬ О БРИТАНИИ ПО ЕЕ ДЕЛАМ, ИЛЛЮЗИЙ БЫТЬ НЕ ДОЛЖНО, ЗАЯВИЛИ РИА НОВОСТИ В ПОСОЛЬСТВЕ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468061,
+      "time": "2026-12-23T21:29:45.929380+00:00",
+      "source": "interfax",
+      "title": "В Финляндии исходят из того, что сбитый беспилотник был украинским - СМИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468059,
+      "time": "2026-12-23T21:19:07.208892+00:00",
+      "source": "tass",
+      "title": "В Пензе суд зафиксировал исчезновение 40 станков с ЧПУ по спору на $4,5 млн",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468058,
+      "time": "2026-12-23T21:14:50.120585+00:00",
+      "source": "interfax",
+      "title": "Астронавты в четверг выйдут в космос с борта МКС для ремонта системы терморегулирования - NASA",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468057,
+      "time": "2026-12-23T21:04:02.072842+00:00",
+      "source": "tass",
+      "title": "Трое жителей ДНР ранены 23 декабря в результате ударов ВСУ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468056,
+      "time": "2026-12-23T21:01:42.025045+00:00",
+      "source": "tass",
+      "title": "Начался объявленный Путиным режим прекращения огня на католическое Рождество",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468055,
+      "time": "2026-12-23T21:01:07.970757+00:00",
+      "source": "ria",
+      "title": "Прекращение огня начинается в зоне спецоперации - МО РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468054,
+      "time": "2026-12-23T21:01:01.967285+00:00",
+      "source": "ria",
+      "title": "РЕЖИМ ПРЕКРАЩЕНИЯ ОГНЯ НАЧИНАЕТСЯ В ЗОНЕ СПЕЦОПЕРАЦИИ - МО РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468052,
+      "time": "2026-12-23T21:01:01.284193+00:00",
+      "source": "tass",
+      "title": "Счетная палата РФ выявила ряд нарушений в реализации дорожных инвестпроектов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468053,
+      "time": "2026-12-23T21:01:01.163165+00:00",
+      "source": "tass",
+      "title": "В ФоРГО назвали выборы в Думу и встречу \"большой тройки\" главными событиями 2026 года",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468051,
+      "time": "2026-12-23T21:00:05.543490+00:00",
+      "source": "interfax",
+      "title": "Россия объявила режим прекращения огня в зоне СВО на католическое Рождество",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468050,
+      "time": "2026-12-23T21:00:04.945063+00:00",
+      "source": "interfax",
+      "title": "МИНОБОРОНЫ РФ: В СЛУЧАЕ НАРУШЕНИЯ УКРАИНОЙ РЕЖИМА ПРЕКРАЩЕНИЯ ОГНЯ БУДЕТ ДАН АДЕКВАТНЫЙ ОТВЕТ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -0.9,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "нарушения",
+            -0.9
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110468049,
+      "time": "2026-12-23T21:00:03.439576+00:00",
+      "source": "interfax",
+      "title": "МИНОБОРОНЫ РФ: ВООРУЖЕННЫЕ СИЛЫ РОССИИ ПОЛНОСТЬЮ ПРЕКРАЩАЮТ ОГОНЬ АРТИЛЛЕРИИ, УДАРЫ РАКЕТНЫМИ ВОЙСКАМИ, АВИАЦИЕЙ, ОРУЖИЕМ БОЛЬШОЙ ДАЛЬНОСТИ И ДРОНАМИ ПО ВСЕЙ ТЕРРИТОРИИ УКРАИНЫ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468048,
+      "time": "2026-12-23T21:00:02.427197+00:00",
+      "source": "interfax",
+      "title": "МИНОБОРОНЫ РФ: ОТДАНЫ УКАЗАНИЯ ВОЙСКАМ ОБЕСПЕЧИТЬ РЕЖИМ ПОЛНОГО ПРЕКРАЩЕНИЯ ОГНЯ НА ВСЕЙ ЛИНИИ БОЕВОГО СОПРИКОСНОВЕНИЯ, НЕ НАНОСИТЬ УДАРЫ ВГЛУБЬ ТЕРРИТОРИИ УКРАИНЫ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468047,
+      "time": "2026-12-23T21:00:01.689962+00:00",
+      "source": "interfax",
+      "title": "МИНОБОРОНЫ РФ: С 00:01 24 ДЕКАБРЯ ДО 00:01 МСК 26 ДЕКАБРЯ РОССИЯ ВВОДИТ РЕЖИМ ПРЕКРАЩЕНИЯ ОГНЯ В ЗОНЕ СВО НА УКРАИНЕ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468046,
+      "time": "2026-12-23T20:59:33.301085+00:00",
+      "source": "tass",
+      "title": "США и Китай продлили торговые договоренности до 10 июля 2027 - Бессент",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468044,
+      "time": "2026-12-23T20:49:00.174288+00:00",
+      "source": "tass",
+      "title": "Поллард пообещала проявлять осмотрительность при исполнении обязанностей генсека ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468043,
+      "time": "2026-12-23T20:42:01.051936+00:00",
+      "source": "tass",
+      "title": "Поллард заявила о недопустимости перебоев в работе ООН в переходный период",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468042,
+      "time": "2026-12-23T20:38:23.988233+00:00",
+      "source": "interfax",
+      "title": "Генассамблея ООН утвердила Поллард временным генсеком организации",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468041,
+      "time": "2026-12-23T20:37:00.092415+00:00",
+      "source": "tass",
+      "title": "Гутерриш заявил, что с назначением Поллард разбит стеклянный потолок мировой дипломатии",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468040,
+      "time": "2026-12-23T20:37:00.089901+00:00",
+      "source": "tass",
+      "title": "Трамп заявил, что не спешит с принятием решения о возобновлении операции против Ирана",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468039,
+      "time": "2026-12-23T20:35:22.609418+00:00",
+      "source": "interfax",
+      "title": "Продолжается массированная атака на Ростовскую область, есть пострадавшие - губернатор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468037,
+      "time": "2026-12-23T20:34:00.027983+00:00",
+      "source": "tass",
+      "title": "В результате атаки ВСУ на Ростовскую область есть пострадавшие",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468036,
+      "time": "2026-12-23T20:33:32.903201+00:00",
+      "source": "ria",
+      "title": "Люди пострадали из-за массированной атаки на Ростовскую область, им оказывают помощь",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468035,
+      "time": "2026-12-23T20:32:47.014873+00:00",
+      "source": "tass",
+      "title": "ПОЛЛАРД ПООБЕЩАЛА ПРОЯВЛЯТЬ ОСМОТРИТЕЛЬНОСТЬ И СДЕРЖАННОСТЬ ПРИ ИСПОЛНЕНИИ ОБЯЗАННОСТЕЙ ГЕНСЕКА ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468034,
+      "time": "2026-12-23T20:32:39.062176+00:00",
+      "source": "tass",
+      "title": "ПЕРЕХОДНЫЙ ПЕРИОД В РУКОВОДСТВЕ ООН НЕ ДОЛЖЕН ПРИВЕСТИ К ПРИОСТАНОВКЕ РАБОТЫ ОРГАНИЗАЦИИ - ПОЛЛАРД",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468033,
+      "time": "2026-12-23T20:32:19.133935+00:00",
+      "source": "interfax",
+      "title": "Мирный житель ранен в Белгородской области в результате атаки ВСУ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110468032,
+      "time": "2026-12-23T20:30:00.936757+00:00",
+      "source": "ria",
+      "title": "Персонал ЗАЭС должен иметь возможность спокойно выполнять свои обязанности - Гросси",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110468031,
       "time": "2026-12-23T20:29:27.879818+00:00",
       "source": "ria",
@@ -73092,903 +73965,6 @@
       "summary": "",
       "instruments": [],
       "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461147,
-      "time": "2026-12-18T13:50:13.643261+00:00",
-      "source": "tass",
-      "title": "РФ призывает к устранению первопричин конфликта на Ближнем Востоке - Герасимов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461146,
-      "time": "2026-12-18T13:50:04.014131+00:00",
-      "source": "ria",
-      "title": "Попытки Запада передать в АТР ядерные технологии несут риски безопасности - Герасимов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461145,
-      "time": "2026-12-18T13:49:59.421710+00:00",
-      "source": "tass",
-      "title": "Пожар в городской больнице №4 в Улан-Удэ тушат 40 человек",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461144,
-      "time": "2026-12-18T13:49:59.420317+00:00",
-      "source": "tass",
-      "title": "РОССИЯ С ПЕРВЫХ ДНЕЙ КОНФЛИКТА НА БЛИЖНЕМ ВОСТОКЕ ПРИЗЫВАЕТ К УСТРАНЕНИЮ ЕГО ПЕРВОПРИЧИН - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461143,
-      "time": "2026-12-18T13:49:46.015603+00:00",
-      "source": "ria",
-      "title": "ПОПЫТКИ США И ВЕЛИКОБРИТАНИИ ЛЕГАЛИЗОВАТЬ ПЕРЕДАЧУ ПАРТНЕРАМ В АТР ЯДЕРНЫХ ТЕХНОЛОГИЙ НЕСУТ СЕРЬЕЗНЫЕ РИСКИ БЕЗОПАСНОСТИ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461141,
-      "time": "2026-12-18T13:49:32.309965+00:00",
-      "source": "tass",
-      "title": "Нужно вводить экономические стимулы для внедрения технологий - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461139,
-      "time": "2026-12-18T13:49:32.309100+00:00",
-      "source": "tass",
-      "title": "Герасимов заявил о сохранении конфликтной ситуации в зоне Персидского залива",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461140,
-      "time": "2026-12-18T13:49:32.309039+00:00",
-      "source": "tass",
-      "title": "В ЗАПОЛЯРЬЕ УСИЛИВАЕТСЯ ВОЕННОЕ ПРИСУТСТВИЕ НАТО, ЕЖЕГОДНО АЛЬЯНС ПРОВОДИТ ДО 20 КРУПНЫХ УЧЕНИЙ В РЕГИОНЕ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461142,
-      "time": "2026-12-18T13:49:32.307762+00:00",
-      "source": "tass",
-      "title": "Сельское хозяйство имеет высокий потенциал для внедрения роботизации - Голикова",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461138,
-      "time": "2026-12-18T13:49:13.134113+00:00",
-      "source": "tass",
-      "title": "Путин призвал приблизить принятие закона о мастер-планах в Арктике и на Дальнем Востоке",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461137,
-      "time": "2026-12-18T13:49:02.381350+00:00",
-      "source": "tass",
-      "title": "Некоторые страны НАТО пытаются снять барьеры для размещения ядерного оружия - Генштаб",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461136,
-      "time": "2026-12-18T13:48:58.994096+00:00",
-      "source": "ria",
-      "title": "Путин указал на проблему старения кадров в строительной сфере России",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461135,
-      "time": "2026-12-18T13:48:47.186364+00:00",
-      "source": "interfax",
-      "title": "ГЕРАСИМОВ: СТРАНЫ НАТО СТРЕМЯТСЯ ПОЛУЧИТЬ ДОСТУП К СТРАТЕГИЧЕСКИМ РЕСУРСАМ АРКТИКИ, КОНТРОЛЬ НАД КОММУНИКАЦИЯМИ, ВКЛЮЧАЯ СЕВМОРПУТЬ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461134,
-      "time": "2026-12-18T13:48:43.085544+00:00",
-      "source": "tass",
-      "title": "В ЗОНЕ ПЕРСИДСКОГО ЗАЛИВА СОХРАНЯЕТСЯ КОНФЛИКТНАЯ СИТУАЦИЯ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461133,
-      "time": "2026-12-18T13:48:32.182193+00:00",
-      "source": "tass",
-      "title": "На Сахалине зарегистрировано землетрясение магнитудой 7,0 и объявлена тревога \"Цунами\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461132,
-      "time": "2026-12-18T13:48:29.981956+00:00",
-      "source": "ria",
-      "title": "Путин потребовал продолжать работу по обелению российской экономики",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461131,
-      "time": "2026-12-18T13:48:24.897886+00:00",
-      "source": "ria",
-      "title": "НАТО готовится сформировать за месяц у границ РФ группу до 300 тыс человек - Герасимов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461130,
-      "time": "2026-12-18T13:48:20.303163+00:00",
-      "source": "interfax",
-      "title": "Дефицит счета текущих операций США в III кв. вырос на 39%, превысил ожидания",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 1.0,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "вырос",
-            1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110461129,
-      "time": "2026-12-18T13:48:14.080252+00:00",
-      "source": "tass",
-      "title": "Вооруженные силы НАТО переведены на новую систему боеготовности - Генштаб",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461128,
-      "time": "2026-12-18T13:48:12.180753+00:00",
-      "source": "tass",
-      "title": "Евросоюз стремится трансформироваться в военную организацию - Генштаб",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461127,
-      "time": "2026-12-18T13:47:35.846433+00:00",
-      "source": "ria",
-      "title": "ЦБ РФ в I полугодии обсудит таргет по инфляции, речи о его повышении нет - Набиуллина",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461125,
-      "time": "2026-12-18T13:47:32.095263+00:00",
-      "source": "tass",
-      "title": "Шесть человек ранены в ЛНР при ударах ВСУ, сообщил Пасечник",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461126,
-      "time": "2026-12-18T13:47:32.094588+00:00",
-      "source": "tass",
-      "title": "БРИТАНИЯ И НЕКОТОРЫЕ ДРУГИЕ СТРАНЫ НАТО ПРОРАБАТЫВАЮТ МЕРОПРИЯТИЯ, СВЯЗАННЫЕ С БЛОКИРОВАНИЕМ КАЛИНИНГРАДСКОЙ ОБЛАСТИ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461123,
-      "time": "2026-12-18T13:47:17.131813+00:00",
-      "source": "tass",
-      "title": "НЕКОТОРЫЕ ГОСУДАРСТВА В НАТО ПЫТАЮТСЯ СНЯТЬ ЮРИДИЧЕСКИЕ БАРЬЕРЫ ДЛЯ РАЗМЕЩЕНИЯ ЯДЕРНОГО ОРУЖИЯ НА СВОИХ ТЕРРИТОРИЯХ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461124,
-      "time": "2026-12-18T13:47:17.128057+00:00",
-      "source": "tass",
-      "title": "ЗАПАД НАРАЩИВАЕТ УСИЛИЯ ДЛЯ БЕСПРЕПЯТСТВЕННОГО ДОСТУПА К СТРАТЕГИЧЕСКИМ РЕСУРСАМ АРКТИКИ И ПОЛУЧЕНИЯ КОНТРОЛЯ НАД СЕВМОРПУТЕМ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461122,
-      "time": "2026-12-18T13:47:06.907788+00:00",
-      "source": "ria",
-      "title": "Новые члены НАТО снимают барьеры для размещения у себя ядерного оружия - Герасимов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461121,
-      "time": "2026-12-18T13:47:00.082172+00:00",
-      "source": "tass",
-      "title": "НОВАЯ СИСТЕМА БОЕГОТОВНОСТИ НАТО ПРЕДУСМАТРИВАЕТ ВОЗМОЖНОСТЬ ФОРМИРОВАНИЯ У ГРАНИЦ РФ ГРУППИРОВКУ ДО 300 ТЫС. ЧЕЛОВЕК ЗА МЕСЯЦ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461120,
-      "time": "2026-12-18T13:46:50.890227+00:00",
-      "source": "ria",
-      "title": "Путин поручил повсеместно в транспортной отрасли России внедрять перспективные технологии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461119,
-      "time": "2026-12-18T13:46:49.912621+00:00",
-      "source": "ria",
-      "title": "НАТО НАРАЩИВАЕТ УСИЛИЯ ДЛЯ ПОЛУЧЕНИЯ КОНТРОЛЯ НАД СЕВЕРНЫМ МОРСКИМ ПУТЕМ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461118,
-      "time": "2026-12-18T13:46:47.872011+00:00",
-      "source": "ria",
-      "title": "ВСТУПИВШИЕ В НАТО ПОСЛЕ 1997 Г СТРАНЫ В НАРУШЕНИЕ ОБЯЗАТЕЛЬСТВ ПРЕДПРИНИМАЮТ МЕРЫ ПО СНЯТИЮ БАРЬЕРОВ ДЛЯ РАЗМЕЩЕНИЯ У СЕБЯ ЯДЕРНОГО ОРУЖИЯ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461117,
-      "time": "2026-12-18T13:46:36.889708+00:00",
-      "source": "ria",
-      "title": "Путин поручил правительству доработать кадровую стратегию для экономики России",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461116,
-      "time": "2026-12-18T13:46:19.584792+00:00",
-      "source": "ria",
-      "title": "Путин поручил взять под контроль налогообложение операций с цифровыми валютами",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461115,
-      "time": "2026-12-18T13:46:17.981146+00:00",
-      "source": "ria",
-      "title": "НОВАЯ СИСТЕМА БОЕГОТОВНОСТИ НАТО ПРЕДУСМАТРИВАЕТ ВОЗМОЖНОСТЬ СФОРМИРОВАТЬ ЗА МЕСЯЦ У ГРАНИЦ РФ ГРУППИРОВКУ ДО 300 ТЫС ЧЕЛОВЕК - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461114,
-      "time": "2026-12-18T13:45:58.888172+00:00",
-      "source": "ria",
-      "title": "Путин поручил усилить контроль за соблюдением правил в сфере интернет-торговли",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461113,
-      "time": "2026-12-18T13:45:54.882066+00:00",
-      "source": "ria",
-      "title": "ПУТИН ПОБЛАГОДАРИЛ КАБМИН ЗА РАБОТУ ПО ОБЕЛЕНИЮ ЭКОНОМИКИ: НЕ ПРЕДПОЛАГАЛ ТАКОГО МАСШТАБА ПРОБЛЕМЫ, РЕЧЬ ШЛА О ТРИЛЛИОНАХ РУБЛЕЙ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": -0.8,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "проблемы",
-            -0.8
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110461112,
-      "time": "2026-12-18T13:45:43.084480+00:00",
-      "source": "tass",
-      "title": "СТРЕМЛЕНИЕ ЕВРОСОЮЗА К ТРАНСФОРМАЦИИ ИЗ ПОЛИТИКО-ЭКОНОМИЧЕСКОЙ В ВОЕННУЮ ОРГАНИЗАЦИЮ ЯВЛЯЕТСЯ ОПАСНОЙ ТЕНДЕНЦИЕЙ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461111,
-      "time": "2026-12-18T13:45:38.221707+00:00",
-      "source": "tass",
-      "title": "КОЛЛЕКТИВНЫЙ ЗАПАД ПЫТАЕТСЯ ЛЮБЫМИ СПОСОБАМИ СОХРАНИТЬ ГЛОБАЛЬНОЕ ЛИДЕРСТВО И НАРАСТИТЬ ВРАЖДЕБНЫЙ АНТИРОССИЙСКИЙ КУРС - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461110,
-      "time": "2026-12-18T13:45:34.082172+00:00",
-      "source": "tass",
-      "title": "ВОЕННО-ПОЛИТИЧЕСКАЯ ОБСТАНОВКА В МИРЕ ХАРАКТЕРИЗУЕТСЯ УСИЛЕНИЕМ МЕЖГОСУДАРСТВЕННЫХ ПРОТИВОРЕЧИЙ В РАЗЛИЧНЫХ РЕГИОНАХ - ГЕРАСИМОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461109,
-      "time": "2026-12-18T13:45:14.982487+00:00",
-      "source": "ria",
-      "title": "Путин предложил разработать новую национальную модель торговой деятельности в России",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461108,
-      "time": "2026-12-18T13:45:13.303531+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание совета директоров ПАО «Россети Северный Кавказ» планируется на 23 декабря 2026 года",
-      "summary": "18 декабря 2026 года ПАО «Россети Северный Кавказ» раскрыло информацию о проведении заседания совета директоров. Повестка дня включает рассмотрение отчета за первое полугодие 2026 года по исполнению бизнес-плана на принципах МСФО, утверждение стратегии внутреннего аудита на 2026–2030 годы, актуализацию плана развития компании и согласование кандидатур для ключевых должностей. Также будет рассмотрено использование финансовой поддержки за 3 квартал 2026 года и одобрено дополнительное соглашение по внесению субсидии из федерального бюджета.",
-      "instruments": [
-        "MRKK_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.4,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "соглашение",
-            0.4
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110461105,
-      "time": "2026-12-18T13:44:32.081759+00:00",
-      "source": "tass",
-      "title": "Период сохранения высокой ключевой ставки может стать затяжным - РСПП",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461104,
-      "time": "2026-12-18T13:44:19.882169+00:00",
-      "source": "ria",
-      "title": "Путин указал на высокий уровень неконтролируемой занятости в России",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461103,
-      "time": "2026-12-18T13:44:14.027296+00:00",
-      "source": "tass",
-      "title": "Более 700 млн рублей планируют направить на развитие форелеводства на Ставрополье",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461102,
-      "time": "2026-12-18T13:44:12.793522+00:00",
-      "source": "interfax",
-      "title": "Эффект от внедрения СПОТ при импорте из ЕАЭС оценивается в 180 млрд руб. в 2026г, в 200 млрд руб. в 2027г - Силуанов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461101,
-      "time": "2026-12-18T13:44:00.968609+00:00",
-      "source": "ria",
-      "title": "ПУТИН ПОБЛАГОДАРИЛ ЧЛЕНОВ СОВЕТА ПО НАЦПРОЕКТАМ ЗА БОЛЬШУЮ РАБОТУ, ПРОДЕЛАННУЮ В 2026 ГОДУ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461100,
-      "time": "2026-12-18T13:43:37.948318+00:00",
-      "source": "ria",
-      "title": "Путин поручил сформировать план по корректировке отраслевой регуляторики в торговле",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461099,
-      "time": "2026-12-18T13:43:35.958229+00:00",
-      "source": "ria",
-      "title": "ПУТИН ПОРУЧИЛ УСИЛИВАТЬ КОНТАКТ МЕЖДУ КАБМИНОМ, БИЗНЕСОМ И РЕГИОНАМИ ДЛЯ ДОСТИЖЕНИЯ НАЦЦЕЛЕЙ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461098,
-      "time": "2026-12-18T13:43:31.038829+00:00",
-      "source": "tass",
-      "title": "\"Русснефть\" добудет по итогам 2026 года 5,7 млн т нефти и 2 млрд куб. м. газа",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461097,
-      "time": "2026-12-18T13:43:01.280339+00:00",
-      "source": "tass",
-      "title": "КИЕВ ОТКРОВЕННО ВЕДЕТ ТАКТИКУ ТЕРРОРА И ЗАПУГИВАНИЯ, ДЛЯ НЕГО НЕТ НИЧЕГО ЧЕЛОВЕЧЕСКОГО - ПАСЕЧНИК",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461096,
-      "time": "2026-12-18T13:42:52.998494+00:00",
-      "source": "ria",
-      "title": "ПУТИН УКАЗАЛ НА НЕОБХОДИМОСТЬ ПОВЫШАТЬ ОТВЕТСТВЕННОСТЬ ЗА НЕЗАКОННЫЙ ОБОРОТ ТАБАЧНОЙ И НИКОТИНОСОДЕРЖАЩЕЙ ПРОДУКЦИИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461095,
-      "time": "2026-12-18T13:42:22.849787+00:00",
-      "source": "ria",
-      "title": "ЦБ РФ сможет снизить таргет по инфляции только после его достижения - Набиуллина",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461094,
-      "time": "2026-12-18T13:42:03.161099+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание совета директоров ПАО «Новороссийский морской торговый порт» запланировано на 31 декабря 2026 года",
-      "summary": "Публичное акционерное общество «Новороссийский морской торговый порт» (ОГРН 1022302380638) сообщает о проведении заседания совета директоров 31 декабря 2026 года. Повестка дня включает утверждение изменений к трудовому договору с генеральным директором и предоставление полномочий по подписанию дополнительных соглашений. Заседание было решено провести 17 декабря 2026 года, решение подписано директором по правовому обеспечению Е.В. Соляной.",
-      "instruments": [
-        "NMTP_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461093,
-      "time": "2026-12-18T13:41:46.949264+00:00",
-      "source": "ria",
-      "title": "ПУТИН ПОТРЕБОВАЛ ПРОДОЛЖАТЬ РАБОТУ ПО ОБЕЛЕНИЮ РОССИЙСКОЙ ЭКОНОМИКИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461092,
-      "time": "2026-12-18T13:41:32.034744+00:00",
-      "source": "tass",
-      "title": "Рост производства при низкой производительности труда ведет к дефициту кадров - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.8,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "рост",
-            0.8
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110461091,
-      "time": "2026-12-18T13:41:14.080309+00:00",
-      "source": "tass",
-      "title": "Число работников в сфере добычи и ЖКХ выросло, а производительность снизилась - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -0.9,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "снизилась",
-            -0.9
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110461090,
-      "time": "2026-12-18T13:41:01.982733+00:00",
-      "source": "ria",
-      "title": "ПУТИН ПОРУЧИЛ ВЗЯТЬ ПОД КОНТРОЛЬ НАЛОГООБЛОЖЕНИЕ ОПЕРАЦИЙ С ЦИФРОВЫМИ ВАЛЮТАМИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461088,
-      "time": "2026-12-18T13:40:33.560331+00:00",
-      "source": "interfax",
-      "title": "CMA CGM готовит модернизацию контейнерного терминала в порту Лос-Анджелеса на $1 млрд",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461087,
-      "time": "2026-12-18T13:40:31.068512+00:00",
-      "source": "tass",
-      "title": "ЧИСЛО ЖЕРТВ УДАРА ВСУ ПО МАРШРУТКЕ В ЛУГАНСКЕ ВЫРОСЛО ДО ЧЕТЫРЕХ, ОТ РАНЕНИЙ СКОНЧАЛАСЬ 59-ЛЕТНЯЯ ЖЕНЩИНА - ПАСЕЧНИК",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461086,
-      "time": "2026-12-18T13:40:22.882641+00:00",
-      "source": "ria",
-      "title": "ЧИСЛО ЖЕРТВ АТАКИ ВСУ НА МАРШРУТКУ В ЛУГАНСКЕ ВЫРОСЛО ДО 4, В РЕАНИМАЦИИ УМЕРЛА ОДНА ИЗ ПОСТРАДАВШИХ, СООБЩИЛ ПАСЕЧНИК",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461084,
-      "time": "2026-12-18T13:40:01.380864+00:00",
-      "source": "tass",
-      "title": "Обеление трансграничной интернет-торговли принесет бюджету 100 млрд рублей в 2027 году",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461085,
-      "time": "2026-12-18T13:40:01.350981+00:00",
-      "source": "tass",
-      "title": "ПУТИН ПОТРЕБОВАЛ \"ПРЕКРАТИТЬ ЖУЛЬНИЧЕСТВО\" В ТОРГОВОЙ СФЕРЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110461083,
-      "time": "2026-12-18T13:39:59.909794+00:00",
-      "source": "ria",
-      "title": "ПУТИН ПОРУЧИЛ УСИЛИТЬ КОНТРОЛЬ ЗА СОБЛЮДЕНИЕМ ПРАВИЛ В СФЕРЕ ИНТЕРНЕТ-ТОРГОВЛИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
       "sentiment": {
         "value": 0.0,
         "class": "NEUTRAL",
