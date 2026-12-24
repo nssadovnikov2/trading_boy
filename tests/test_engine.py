@@ -68,6 +68,9 @@ class FakeBroker:
         self.calls["get_instrument"] += 1
         return self.instruments[instrument_id]
 
+    def list_instruments(self):
+        return list(self.instruments.values())
+
     def get_recent_candles(self, instrument_id, interval, count, to):
         self.calls["get_recent_candles"] += 1
         self.requested_counts.append(count)
@@ -385,18 +388,18 @@ def test_news_gate_can_be_disabled(tmp_path):
     assert broker.calls["get_news"] == 0
 
 
-def test_trading_disabled_from_pult_blocks_buy_only(tmp_path):
+def test_trading_disabled_from_pult_stops_analysis_and_orders(tmp_path):
     broker = FakeBroker(candles=series(FLAT + [200]))
     state = BotState()
     make_engine(broker, tmp_path, state, trading_enabled=False).tick()
     assert broker.orders == []
-    assert "с пульта" in state.instruments["SBER_TQBR"].last_action
-    assert state.is_processed("SBER_TQBR", LAST_CLOSED)  # сигнал не повторится
+    assert broker.calls == {}
+    assert state.instruments == {}
 
-    # Продажа при выключенной торговле работает: закрыть позицию можно всегда.
     seller = FakeBroker(candles=series(FLAT + [50]), lots=4)
     make_engine(seller, tmp_path, trading_enabled=False).tick()
-    assert sides(seller) == [Side.SELL]
+    assert seller.orders == []
+    assert seller.calls == {}
 
 
 def test_trading_enabled_by_default(tmp_path):

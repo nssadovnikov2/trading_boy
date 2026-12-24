@@ -46,8 +46,7 @@ def build_dashboard_data(
     """
     strategy = config.strategy.build()
     snapshot = api.get_portfolio(account_id)
-    trades_total = 0
-
+    available = api.list_instruments()
     instruments = []
     for instrument_id in config.instruments:
         info = api.get_instrument(instrument_id)
@@ -61,7 +60,6 @@ def build_dashboard_data(
         trades = [
             _trade(item) for item in (instrument_state.orders[-CHART_TRADES:] if instrument_state else [])
         ]
-        trades_total += len(instrument_state.orders) if instrument_state else 0
         instruments.append(
             {
                 "id": instrument_id,
@@ -79,6 +77,17 @@ def build_dashboard_data(
                 "trades": trades,
             }
         )
+
+    names = {item.instrument_id: item.name for item in available}
+    history = sorted(
+        (
+            {"instrument_id": instrument_id, "instrument_name": names.get(instrument_id, instrument_id), **_trade(item)}
+            for instrument_id, instrument_state in state.instruments.items()
+            for item in instrument_state.orders
+        ),
+        key=lambda item: item["time"] or "",
+        reverse=True,
+    )
 
     return {
         "bot": "trading_boy",
@@ -116,7 +125,7 @@ def build_dashboard_data(
                 }
                 for order in snapshot.active_orders
             ],
-            "trades_total": trades_total,
+            "trades_total": sum(len(item.orders) for item in state.instruments.values()),
         },
         "news": {
             "window_hours": config.news.window_hours,
@@ -125,6 +134,11 @@ def build_dashboard_data(
             ),
         },
         "instruments": instruments,
+        "available_instruments": [
+            {"id": item.instrument_id, "name": item.name, "figi": item.figi, "currency": item.currency}
+            for item in available
+        ],
+        "trade_history": history,
     }
 
 

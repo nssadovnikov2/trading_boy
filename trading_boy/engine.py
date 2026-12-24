@@ -104,6 +104,9 @@ class Engine:
 
     def tick(self) -> None:
         """Обрабатывает каждый инструмент по последним закрытым свечам."""
+        if not self._trading_enabled:
+            logger.info("Автономная работа остановлена с пульта — анализ и заявки пропущены")
+            return
         now = self._clock()
         self._positions = None
         for instrument_id in self._config.instruments:
@@ -211,11 +214,7 @@ class Engine:
             return
 
         side = Side.BUY if target_long else Side.SELL
-        if side is Side.BUY and not self._trading_enabled:
-            action = "покупка запрещена с пульта (торговля остановлена)"
-            self._state.mark_processed(instrument_id, last.time, last_signal, action)
-            logger.warning("%s: %s — %s", instrument_id, action, signal_note)
-            return
+        signal_note = f"сигнал {last_signal.value} по свече {local_time(signal_candle.time)}"
         if side is Side.BUY:
             reason = self._news_gate(instrument_id)
             if reason is not None:
@@ -227,7 +226,6 @@ class Engine:
         lots = resolve_order_lots(side, requested, info, held, last.close, self._config.limits)
         order_id = build_order_id(instrument_id, last.time, side)
         what = f"{side.value} {lots} лот. по рынку (закрытие свечи {local_time(last.time)} — {last.close})"
-        signal_note = f"сигнал {last_signal.value} по свече {local_time(signal_candle.time)}"
         if len(fresh) > 1:
             signal_note += f", догнано свечей: {len(fresh)}"
 
@@ -330,7 +328,7 @@ class Engine:
         if self._dry_run:
             logger.info("Режим dry run: заявки не выставляются, робот только пишет в журнал, что сделал бы.")
         if not self._trading_enabled:
-            logger.warning("Вход в сделки запрещён с пульта: покупок не будет, продажи работают.")
+            logger.warning("Автономная работа остановлена с пульта.")
         logger.info("Счёт: %s", self._account_id)
         logger.info(
             "Инструменты: %s; свечи: %s",
