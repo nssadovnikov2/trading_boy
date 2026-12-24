@@ -2,6 +2,1194 @@
   "version": 1,
   "items": [
     {
+      "id": 110469725,
+      "time": "2026-12-24T20:29:37.871822+00:00",
+      "source": "vedomosti",
+      "title": "Маск: на Украине намеренно нарушили условия использования Starlink",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469724,
+      "time": "2026-12-24T20:25:16.182800+00:00",
+      "source": "tass",
+      "title": "В Новомосковске после обрушения части стены в школе создан оперативный штаб",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469723,
+      "time": "2026-12-24T20:21:16.204082+00:00",
+      "source": "tass",
+      "title": "ОПЕРАТИВНЫЙ ШТАБ СОЗДАН В НОВОМОСКОВСКЕ ПОСЛЕ ОБРУШЕНИЯ ЧАСТИ СТЕНЫ В ШКОЛЕ №18, В ГОРОД ПРИБЫЛ ЗАМГУБЕРНАТОРА ТУЛЬСКОЙ ОБЛАСТИ ЯРОСЛАВ РАКОВ - ВЛАСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469722,
+      "time": "2026-12-24T20:18:30.072537+00:00",
+      "source": "vedomosti",
+      "title": "В США в канун Рождества из-за непогоды отменили более 550 рейсов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469721,
+      "time": "2026-12-24T20:06:00.886220+00:00",
+      "source": "interfax",
+      "title": "Трамп не будет ветировать законопроект, ограничивающий доступ Китая к ИИ-чипам",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469720,
+      "time": "2026-12-24T19:58:09.421397+00:00",
+      "source": "interfax",
+      "title": "Трамп планирует в ближайшие недели определить, нужна ли военная операция против Кубы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469719,
+      "time": "2026-12-24T19:57:39.947160+00:00",
+      "source": "vedomosti",
+      "title": "Трамп пообещал подписать закон об ограничении поставок чипов в Китай",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469718,
+      "time": "2026-12-24T19:53:25.963350+00:00",
+      "source": "ria",
+      "title": "Ученики школы Новомосковска, где обрушилась стена, переведены на дистанционное обучение",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469717,
+      "time": "2026-12-24T19:47:51.935411+00:00",
+      "source": "ria",
+      "title": "Детей не было в школе Новомосковска при обрушении стены – СК",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469716,
+      "time": "2026-12-24T19:44:52.885039+00:00",
+      "source": "ria",
+      "title": "Возбуждено уголовное дело по факту обрушения части стены школы в тульском Новомосковске",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.8,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "уголовное дело",
+            -1.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110469715,
+      "time": "2026-12-24T19:40:54.892172+00:00",
+      "source": "ria",
+      "title": "Ученики школы Новомосковска, где обрушилась стена, переведены на дистанционное обучение",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469714,
+      "time": "2026-12-24T19:40:15.156791+00:00",
+      "source": "tass",
+      "title": "Всех учеников школы в Новомосковске, где обрушилась часть стены, перевели на дистант",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469713,
+      "time": "2026-12-24T19:40:08.940561+00:00",
+      "source": "ria",
+      "title": "Занятия в части здания школы Новомосковска, где обрушилась стена, прекратили 21 декабря",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469712,
+      "time": "2026-12-24T19:37:34.678069+00:00",
+      "source": "vedomosti",
+      "title": "Трамп: США за несколько недель решат, нужна ли военная операция на Кубе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469711,
+      "time": "2026-12-24T19:37:09.024696+00:00",
+      "source": "tass",
+      "title": "ВСЕ УЧЕНИКИ ШКОЛЫ №18 НОВОМОСКОВСКА, ГДЕ ОБРУШИЛАСЬ НЕСУЩАЯ СТЕНА, ПЕРЕВЕДЕНЫ НА ДИСТАНЦИОННОЕ ОБУЧЕНИЕ - ВЛАСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469710,
+      "time": "2026-12-24T19:36:09.911021+00:00",
+      "source": "ria",
+      "title": "Несущая стена обрушилась в школе Новомосковска Тульской области",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469709,
+      "time": "2026-12-24T19:30:15.942625+00:00",
+      "source": "ria",
+      "title": "Детей не было в школе Новомосковска при обрушении стены – СК",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469708,
+      "time": "2026-12-24T19:27:24.907438+00:00",
+      "source": "ria",
+      "title": "Пострадавших при частичном обрушении стены в школе в тульском Новомосковске нет",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469707,
+      "time": "2026-12-24T19:26:40.989655+00:00",
+      "source": "ria",
+      "title": "Возбуждено уголовное дело по факту обрушения части стены школы в тульском Новомосковске",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.8,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "уголовное дело",
+            -1.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110469706,
+      "time": "2026-12-24T19:24:55.041959+00:00",
+      "source": "tass",
+      "title": "СК возбудил уголовное дело после обрушения части стены в школе в Новомосковске",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.8,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "уголовное дело",
+            -1.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110469701,
+      "time": "2026-12-24T19:24:33.492198+00:00",
+      "source": "vedomosti",
+      "title": "Телеканал 2х2 с 2027 года перестанет показывать «Губку Боба» и «Кунг-фу Панду»",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469704,
+      "time": "2026-12-24T19:23:55.848414+00:00",
+      "source": "ria",
+      "title": "В МОМЕНТ ОБРУШЕНИЯ В ШКОЛЕ В НОВОМОСКОВСКЕ ДЕТЕЙ В ЗДАНИИ НЕ БЫЛО, ПОСТРАДАВШИХ НЕТ, В ОБРУШИВШЕЙСЯ ЧАСТИ УЧЕБНЫЕ ЗАНЯТИЯ НЕ ПРОВОДИЛИСЬ - СК",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469703,
+      "time": "2026-12-24T19:22:29.036009+00:00",
+      "source": "tass",
+      "title": "СК ВОЗБУДИЛ ДЕЛО ПО ФАКТУ ОБРУШЕНИЯ ЧАСТИ СТЕНЫ В ШКОЛЕ №18 НОВОМОСКОВСКА В ТУЛЬСКОЙ ОБЛАСТИ - ПРЕСС-СЛУЖБА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469702,
+      "time": "2026-12-24T19:21:54.919645+00:00",
+      "source": "ria",
+      "title": "УГОЛОВНОЕ ДЕЛО ВОЗБУЖДЕНО ПО ФАКТУ ОБРУШЕНИЯ ПЕРЕКРЫТИЙ И ЧАСТИ СТЕНЫ С ЧЕТВЕРТОГО ПО ПЕРВЫЙ ЭТАЖ В ЗДАНИИ ШКОЛЫ В ТУЛЬСКОЙ ОБЛАСТИ - СК",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": -1.8,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "уголовное дело",
+            -1.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110469700,
+      "time": "2026-12-24T19:17:15.051009+00:00",
+      "source": "tass",
+      "title": "Занятия в части обрушившейся школы Новомосковска отменили 21 декабря из-за трещины фасада",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469699,
+      "time": "2026-12-24T19:16:47.863595+00:00",
+      "source": "ria",
+      "title": "Занятия в части здания школы Новомосковска, где обрушилась стена, прекратили 21 декабря",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469698,
+      "time": "2026-12-24T19:14:29.007108+00:00",
+      "source": "tass",
+      "title": "Детей не было в школе Новомосковска во время обрушения несущей стены",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469697,
+      "time": "2026-12-24T19:14:11.740490+00:00",
+      "source": "interfax",
+      "title": "Халифа Хафтар передал сыну командование силами на востоке Ливии",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469695,
+      "time": "2026-12-24T19:12:29.072879+00:00",
+      "source": "tass",
+      "title": "Не менее трех человек убиты при атаке с воздуха в иракском районе Джурф-эс-Сахр - портал",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469696,
+      "time": "2026-12-24T19:12:29.071395+00:00",
+      "source": "tass",
+      "title": "ЗАНЯТИЯ В ЧАСТИ ШКОЛЫ В НОВОМОСКОВСКЕ НЕ ПРОВОДИЛИСЬ С 21 ДЕКАБРЯ ИЗ-ЗА ВЫЯВЛЕННЫХ ПОВРЕЖДЕНИЙ ШТУКАТУРНОГО СЛОЯ И ТРЕЩИНЫ НА ФАСАДЕ - ГУБЕРНАТОР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469694,
+      "time": "2026-12-24T19:11:34.927170+00:00",
+      "source": "ria",
+      "title": "Пострадавших при частичном обрушении стены в школе в тульском Новомосковске нет",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469693,
+      "time": "2026-12-24T19:06:19.014512+00:00",
+      "source": "tass",
+      "title": "Несущая стена обрушилась в школе №18 Новомосковска Тульской области",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469692,
+      "time": "2026-12-24T19:06:09.414554+00:00",
+      "source": "interfax",
+      "title": "Астронавты вернулись на борт МКС после проведения внеплановых наружных ремонтных работ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469691,
+      "time": "2026-12-24T19:06:06.289549+00:00",
+      "source": "vedomosti",
+      "title": "В Рио-де-Жанейро с конца марта 2027 года введут туристический налог",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469690,
+      "time": "2026-12-24T19:05:53.901218+00:00",
+      "source": "ria",
+      "title": "Несущая стена обрушилась в школе Новомосковска Тульской области",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469689,
+      "time": "2026-12-24T19:02:15.027552+00:00",
+      "source": "tass",
+      "title": "ДЕТЕЙ НЕ БЫЛО В ШКОЛЕ №18 ВО ВРЕМЯ ОБРУШЕНИЯ НЕСУЩЕЙ СТЕНЫ - ГУ МЧС ПО ТУЛЬСКОЙ ОБЛАСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469688,
+      "time": "2026-12-24T19:00:54.042310+00:00",
+      "source": "tass",
+      "title": "ПОСТРАДАВШИХ НЕТ В РЕЗУЛЬТАТЕ ОБРУШЕНИЯ НЕСУЩЕЙ СТЕНЫ В ШКОЛЕ №18 НОВОМОСКОВСКА ТУЛЬСКОЙ ОБЛАСТИ - ГУ МЧС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469687,
+      "time": "2026-12-24T18:58:55.142150+00:00",
+      "source": "tass",
+      "title": "ОБРУШЕНИЕ НЕСУЩЕЙ СТЕНЫ ПРОИЗОШЛО В ШКОЛЕ №18 НОВОМОСКОВСКА ТУЛЬСКОЙ ОБЛАСТИ - ПРОКУРАТУРА РЕГИОНА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469686,
+      "time": "2026-12-24T18:58:22.165542+00:00",
+      "source": "tass",
+      "title": "Два транспортных средства атакованы с воздуха в иракском районе Джурф-эс-Сахр - портал",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469685,
+      "time": "2026-12-24T18:54:19.639736+00:00",
+      "source": "vedomosti",
+      "title": "Захарова: МИД не дарит сувениры представителям недружественных стран",
+      "summary": "",
+      "instruments": [
+        "RBCM_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469683,
+      "time": "2026-12-24T18:51:23.819196+00:00",
+      "source": "vedomosti",
+      "title": "WP: Трамп готов к компромиссам с демократами",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469682,
+      "time": "2026-12-24T18:39:06.184347+00:00",
+      "source": "interfax",
+      "title": "Системы ПВО Кувейта отражают удары БПЛА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469681,
+      "time": "2026-12-24T18:32:32.168734+00:00",
+      "source": "tass",
+      "title": "Иран не будет ограничивать географию ответа в случае новой агрессии - посол в Тунисе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469680,
+      "time": "2026-12-24T18:28:35.039659+00:00",
+      "source": "vedomosti",
+      "title": "Пентагон планирует привлечь бизнес к борьбе с киберугрозами",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469679,
+      "time": "2026-12-24T18:11:54.536552+00:00",
+      "source": "vedomosti",
+      "title": "В РПЦ рассматривают вопрос о канонизации Александра Суворова",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469678,
+      "time": "2026-12-24T18:08:21.130362+00:00",
+      "source": "interfax",
+      "title": "РФ вновь выдвинула предправления СРО аудиторов Саватюгина в совет директоров НМТП",
+      "summary": "",
+      "instruments": [
+        "NMTP_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469677,
+      "time": "2026-12-24T18:07:54.050743+00:00",
+      "source": "tass",
+      "title": "Тегеран намерен прорвать морскую блокаду в ближайшие дни или недели - посол Ирана в Тунисе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469619,
+      "time": "2026-12-24T18:07:41.435473+00:00",
+      "source": "vedomosti",
+      "title": "Путин: украинской территории в Донбассе нет",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469633,
+      "time": "2026-12-24T18:06:39.122948+00:00",
+      "source": "vedomosti",
+      "title": "Решетникова избрали главой наблюдательного совета ВТБ",
+      "summary": "",
+      "instruments": [
+        "VTBR_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469603,
+      "time": "2026-12-24T18:04:00.871318+00:00",
+      "source": "vedomosti",
+      "title": "Путин: Киев фактически участвовал в выборах в США на стороне демократов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469544,
+      "time": "2026-12-24T18:03:01.494246+00:00",
+      "source": "vedomosti",
+      "title": "Путин назвал перезахоронение пособников Гитлера признаком нацизма на Украине",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469672,
+      "time": "2026-12-24T17:56:13.268184+00:00",
+      "source": "vedomosti",
+      "title": "Глава Брянской области: Киев начал целенаправленно бить по гражданским объектам",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469371,
+      "time": "2026-12-24T17:53:29.122372+00:00",
+      "source": "vedomosti",
+      "title": "Россия запретила въезд 16 иностранцам в ответ на санкции Японии",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.2,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "санкции",
+            -1.2
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110469660,
+      "time": "2026-12-24T17:52:36.023985+00:00",
+      "source": "vedomosti",
+      "title": "Пезешкиан заявил о готовности Ирана урегулировать разногласия с Европой",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469669,
+      "time": "2026-12-24T17:36:45.060062+00:00",
+      "source": "ria",
+      "title": "Медведев пожелал Европе на Рождество избавиться от оголтелых ведьм во власти",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469668,
+      "time": "2026-12-24T17:35:48.876376+00:00",
+      "source": "vedomosti",
+      "title": "Медведев пожелал европейцам избавиться от руководителей ЕС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469667,
+      "time": "2026-12-24T17:24:06.004103+00:00",
+      "source": "interfax",
+      "title": "Рост потребления стали в РФ на 3-4% возможен не ранее 2028 года - БКС",
+      "summary": "",
+      "instruments": [
+        "CHMF_TQBR",
+        "MTLR_TQBR",
+        "NLMK_TQBR",
+        "EVRZ_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.8,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "рост",
+            0.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110469666,
+      "time": "2026-12-24T17:22:11.923378+00:00",
+      "source": "ria",
+      "title": "Документы о мире должны быть состоятельными, чтобы их не могли отменить - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469665,
+      "time": "2026-12-24T17:18:00.710985+00:00",
+      "source": "interfax",
+      "title": "Капитализация облигаций, включенных в индекс IFX-Cbonds",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469664,
+      "time": "2026-12-24T17:18:00.545804+00:00",
+      "source": "interfax",
+      "title": "Индексы российского рынка корпоративных облигаций",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469663,
+      "time": "2026-12-24T17:16:43.889423+00:00",
+      "source": "ria",
+      "title": "ВСУ сосредоточили усилия, удерживая оставшиеся под их контролем 8% территории ДНР - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469662,
+      "time": "2026-12-24T17:15:01.571631+00:00",
+      "source": "interfax",
+      "title": "Капитализация рынка акций РФ в четверг выросла на 1,74%",
+      "summary": "",
+      "instruments": [
+        "LKOH_TQBR",
+        "MOEX_TQBR",
+        "ROSN_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 1.0,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "выросла",
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110469661,
+      "time": "2026-12-24T17:14:15.860202+00:00",
+      "source": "ria",
+      "title": "Вопрос легитимности нынешних властей Украины может завести все в тупик - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469659,
+      "time": "2026-12-24T17:10:39.869777+00:00",
+      "source": "ria",
+      "title": "Путин связал резкие высказывания Зеленского в адрес Трампа с победой демократов в США",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469658,
+      "time": "2026-12-24T17:09:30.040399+00:00",
+      "source": "ria",
+      "title": "Перезахоронения пособников Гитлера на Украине являются признаком неонацизма - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469657,
+      "time": "2026-12-24T17:09:24.974396+00:00",
+      "source": "ria",
+      "title": "Бойцы группировки \"Днепр\" постепенно подходят к окраинам Запорожья - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469656,
+      "time": "2026-12-24T17:06:57.889901+00:00",
+      "source": "interfax",
+      "title": "КРАТКИЙ ОБЗОР СОБЫТИЙ ДНЯ 24 ДЕКАБРЯ",
+      "summary": "",
+      "instruments": [
+        "BSPB_TQBR",
+        "CBOM_TQBR",
+        "GAZP_TQBR",
+        "HYDR_TQBR",
+        "MAGN_TQBR",
+        "MRKS_TQBR",
+        "MTLR_TQBR",
+        "SBER_TQBR",
+        "SVCB_TQBR",
+        "USBN_TQBR",
+        "VTBR_TQBR",
+        "MBNK_TQBR",
+        "T_TQBR",
+        "GLRX_TQBR",
+        "DOMRF_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469655,
+      "time": "2026-12-24T17:05:14.251153+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов корпоративными облигациями на Московской бирже, основные торги",
+      "summary": "",
+      "instruments": [
+        "SBER_TQBR",
+        "SVCB_TQBR",
+        "VTBR_TQBR",
+        "T_TQBR",
+        "DOMRF_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469654,
+      "time": "2026-12-24T17:05:04.871300+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов корпоративными облигациями на Московской бирже, переговорные сделки",
+      "summary": "",
+      "instruments": [
+        "SVCB_TQBR",
+        "VTBR_TQBR",
+        "DOMRF_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469653,
+      "time": "2026-12-24T17:05:03.837166+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов региональными облигациями на Московской бирже, переговорные сделки",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469652,
+      "time": "2026-12-24T17:05:03.583808+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов рублевыми гособлигациями (ОФЗ) на Мосбирже, переговорные сделки",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469651,
+      "time": "2026-12-24T17:03:04.077786+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов региональными облигациями на Московской бирже, основные торги",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469650,
+      "time": "2026-12-24T17:03:01.967068+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов рублевыми гособлигациями (ОФЗ) на Мосбирже, основные торги",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469649,
+      "time": "2026-12-24T17:02:21.893183+00:00",
+      "source": "ria",
+      "title": "Начавшееся перемирие в целом соблюдается с обеих сторон - Путин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469647,
+      "time": "2026-12-24T17:02:04.075264+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов инвестиционными паями на основном рынке Московской биржи",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469646,
+      "time": "2026-12-24T17:02:03.602739+00:00",
+      "source": "interfax",
+      "title": "Итоги торгов акциями на основном рынке Московской биржи",
+      "summary": "",
+      "instruments": [
+        "CBOM_TQBR",
+        "NLMK_TQBR",
+        "RDRB_TQBR",
+        "SBER_TQBR",
+        "SVCB_TQBR",
+        "VTBR_TQBR",
+        "UGLD_TQBR",
+        "MBNK_TQBR",
+        "DOMRF_TQBR",
+        "BTBR_TQBR",
+        "CNRU_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110469645,
+      "time": "2026-12-24T16:57:42.979434+00:00",
+      "source": "vedomosti",
+      "title": "Путин назвал неуместным обсуждение украинского кризиса на саммите G20",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.4,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "кризиса",
+            -1.4
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110469643,
+      "time": "2026-12-24T16:55:01.964635+00:00",
+      "source": "eDisclosure",
+      "title": "Сбербанк России проведет заседание Наблюдательного совета 24 декабря 2026 года",
+      "summary": "Публичное акционерное общество «Сбербанк России» объявило о проведении заседания Наблюдательного совета 24 декабря 2026 года. Повесткой дня будет рассмотрение вопроса о пороге материальности рисков для корректировки вознаграждений работников, принимающих риски, на 2027 год.",
+      "instruments": [
+        "SBER_TQBR",
+        "SBERP_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110469642,
       "time": "2026-12-24T16:53:12.946960+00:00",
       "source": "ria",
@@ -132,22 +1320,6 @@
       }
     },
     {
-      "id": 110469633,
-      "time": "2026-12-24T16:46:03.353198+00:00",
-      "source": "vedomosti",
-      "title": "Решетникова избрали главой наблюдательного совета ВТБ",
-      "summary": "",
-      "instruments": [
-        "VTBR_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
       "id": 110469632,
       "time": "2026-12-24T16:45:39.342593+00:00",
       "source": "interfax",
@@ -180,20 +1352,6 @@
       "time": "2026-12-24T16:45:17.936443+00:00",
       "source": "ria",
       "title": "Документы о мире между должны быть состоятельными, чтобы их не могли отменить - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469619,
-      "time": "2026-12-24T16:43:19.009968+00:00",
-      "source": "vedomosti",
-      "title": "Путин: украинской территории на Донбассе нет",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -457,20 +1615,6 @@
       "time": "2026-12-24T16:34:59.863389+00:00",
       "source": "ria",
       "title": "Действующий глава режима на Украине нелегитимен и не мог назначать судей КС - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469603,
-      "time": "2026-12-24T16:34:19.960178+00:00",
-      "source": "vedomosti",
-      "title": "Путин: Киев фактически участвовал в выборах в США на стороне демократов",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -1401,20 +2545,6 @@
       "time": "2026-12-24T16:20:08.938931+00:00",
       "source": "ria",
       "title": "Киев почти принимал участие в предвыборной кампании в США на стороне демократов - Путин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469544,
-      "time": "2026-12-24T16:19:58.782326+00:00",
-      "source": "vedomosti",
-      "title": "Путин назвал перезахоронение пособников Гитлера признаком нацизма на Украине",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -3855,25 +4985,6 @@
         "value": 0.0,
         "class": "NEUTRAL",
         "matched": []
-      }
-    },
-    {
-      "id": 110469371,
-      "time": "2026-12-24T15:45:13.628016+00:00",
-      "source": "vedomosti",
-      "title": "Россия запретила въезд 16 иностранцам в ответ на санкции Японии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -1.2,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "санкции",
-            -1.2
-          ]
-        ]
       }
     },
     {
@@ -73396,1076 +74507,6 @@
       "summary": "",
       "instruments": [],
       "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463444,
-      "time": "2026-12-21T09:35:53.037943+00:00",
-      "source": "interfax",
-      "title": "Поэтапное внедрение нового подхода к оценке страхового риска в сегменте non-life стартует с 1 октября 2027 года - ЦБ РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463443,
-      "time": "2026-12-21T09:35:39.064400+00:00",
-      "source": "tass",
-      "title": "В Омске 15 человек пострадали при столкновении трех автобусов - УМВД",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463442,
-      "time": "2026-12-21T09:35:17.142801+00:00",
-      "source": "tass",
-      "title": "ЕВРОПЕЙЦЫ МОГУТ ПРИЕХАТЬ В МОСКВУ, ПРЕОДОЛЕВ СВОЮ ГОРДЫНЮ, И НА ПАЛЬЦАХ ОБЪЯСНИТЬ, ЧТО НОВОГО ОНИ ХОТЯТ ПРИВНЕСТИ В ПЕРЕГОВОРЫ ПО УКРАИНЕ - РЯБКОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463441,
-      "time": "2026-12-21T09:34:39.039200+00:00",
-      "source": "tass",
-      "title": "РОССИЯ ПРИВЕРЖЕНА ПРОДОЛЖЕНИЮ РАБОТЫ В ТРЕХСТОРОННЕМ ФОРМАТЕ ПЕРЕГОВОРОВ ПО УКРАИНЕ - РЯБКОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463440,
-      "time": "2026-12-21T09:33:39.237069+00:00",
-      "source": "tass",
-      "title": "В ОМСКЕ 15 ЧЕЛОВЕК ПОСТРАДАЛИ ПРИ СТОЛКНОВЕНИИ ТРЕХ АВТОБУСОВ - УМВД",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463439,
-      "time": "2026-12-21T09:32:39.137998+00:00",
-      "source": "tass",
-      "title": "Почти 78% участников итогового сочинения выбрали темы о духовно-нравственных ориентирах",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463438,
-      "time": "2026-12-21T09:32:18.142550+00:00",
-      "source": "tass",
-      "title": "Индекс Мосбиржи ускорил снижение на 1,5%",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463437,
-      "time": "2026-12-21T09:30:15.144100+00:00",
-      "source": "tass",
-      "title": "Находящиеся в Крыму поезда \"Таврия\" курсируют по расписанию",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463436,
-      "time": "2026-12-21T09:29:17.028977+00:00",
-      "source": "tass",
-      "title": "В аппарате Никитина рассказали, когда запустят полноценное ж/д движение по Крымскому мосту",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463435,
-      "time": "2026-12-21T09:28:52.062504+00:00",
-      "source": "tass",
-      "title": "3 февраля и 14 апреля можно пересдать итоговое сочинение в 2027 году",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463434,
-      "time": "2026-12-21T09:28:39.460593+00:00",
-      "source": "tass",
-      "title": "Итоговое сочинение в основной срок успешно написали 98,75% выпускников - Рособрнадзор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463433,
-      "time": "2026-12-21T09:27:57.039376+00:00",
-      "source": "tass",
-      "title": "Даты нового раунда трехсторонних переговоров по Украине пока нет - Рябков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463432,
-      "time": "2026-12-21T09:26:50.027336+00:00",
-      "source": "tass",
-      "title": "ЕВРОПА БЕСПАРДОННЫМ ОБРАЗОМ ВМЕШИВАЕТСЯ В ПЕРЕГОВОРНЫЙ ПРОЦЕСС ПО УКРАИНЕ С ЦЕЛЬЮ ОСЛОЖНИТЬ ЕГО - РЯБКОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463429,
-      "time": "2026-12-21T09:26:23.037701+00:00",
-      "source": "tass",
-      "title": "ДАТА И МЕСТО НОВОГО РАУНДА ТРЕХСТОРОННИХ ПЕРЕГОВОРОВ ПО УКРАИНЕ ПОКА НЕ ОПРЕДЕЛЕНЫ - РЯБКОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463428,
-      "time": "2026-12-21T09:25:46.138572+00:00",
-      "source": "ria",
-      "title": "Водитель ранен при подрыве машины на взрывном устройстве ВСУ под Брянском - губернатор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463426,
-      "time": "2026-12-21T09:24:36.860529+00:00",
-      "source": "interfax",
-      "title": "Рынок акций РФ днем продолжил снижение, индекс МосБиржи упал ниже 2150п и обновил минимум с конца августа",
-      "summary": "",
-      "instruments": [
-        "AFKS_TQBR",
-        "AFLT_TQBR",
-        "ALRS_TQBR",
-        "CHMF_TQBR",
-        "GAZP_TQBR",
-        "GMKN_TQBR",
-        "IRAO_TQBR",
-        "LKOH_TQBR",
-        "MAGN_TQBR",
-        "MOEX_TQBR",
-        "MTSS_TQBR",
-        "NLMK_TQBR",
-        "NVTK_TQBR",
-        "PHOR_TQBR",
-        "PLZL_TQBR",
-        "ROSN_TQBR",
-        "RUAL_TQBR",
-        "SBER_TQBR",
-        "SNGS_TQBR",
-        "TATN_TQBR",
-        "VTBR_TQBR",
-        "VKCO_TQBR",
-        "POSI_TQBR",
-        "UGLD_TQBR",
-        "YDEX_TQBR",
-        "T_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": -1.0,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "упал",
-            -1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110463421,
-      "time": "2026-12-21T09:23:46.469570+00:00",
-      "source": "eDisclosure",
-      "title": "Общество с ограниченной ответственностью \"Интерлизинг\" одобрило крупные взаимосвязанные сделки с Совкомбанком на сумму 8 млрд рублей",
-      "summary": "17 декабря 2026 года единственный участник Общества с ограниченной ответственностью «Интерлизинг» принял решения о предоставлении согласия на крупные взаимосвязанные сделки с Публичным акционерным обществом «Совкомбанк». В рамках этих сделок установлен лимит задолженности по кредитной линии в размере 8 миллиардов рублей. Основные цели кредитования включают финансирование текущей деятельности, пополнение оборотных средств, приобретение имущества для лизинга, а также рефинансирование ранее полученных кредитов. Также утверждены условия залога имущественных прав на сумму до 8 млрд рублей в обеспечение исполнения обязательств по кредитному соглашению.",
-      "instruments": [
-        "SVCB_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463419,
-      "time": "2026-12-21T09:23:18.237732+00:00",
-      "source": "interfax",
-      "title": "Пассажиры поездов, направляющихся в Крым и в обратном направлении, будут перевезены через Керченскую паромную переправу",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463418,
-      "time": "2026-12-21T09:22:23.040205+00:00",
-      "source": "tass",
-      "title": "ДОПОЛНИТЕЛЬНЫЕ ДАТЫ ДЛЯ ПОВТОРНОГО НАПИСАНИЯ ИТОГОВОГО ИЗЛОЖЕНИЯ В 2027 ГОДУ НАЗНАЧЕНЫ НА 3 ФЕВРАЛЯ И 14 АПРЕЛЯ, СООБЩИЛИ ТАСС В РОСОБРНАДЗОРЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463415,
-      "time": "2026-12-21T09:21:30.058591+00:00",
-      "source": "interfax",
-      "title": "Экспорт легковых автомобилей из КНР в РФ за 11 месяцев вырос в 1,7 раза, почти до $13 млрд",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 1.0,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "вырос",
-            1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110463413,
-      "time": "2026-12-21T09:20:15.137341+00:00",
-      "source": "tass",
-      "title": "77,9% УЧАСТНИКОВ ИТОГОВОГО СОЧИНЕНИЯ ОБРАЩАЛИСЬ К ТЕМАМ РАЗДЕЛА \"ДУХОВНО-НРАВСТВЕННЫЕ ОРИЕНТИРЫ В ЖИЗНИ ЧЕЛОВЕКА\", СООБЩИЛИ ТАСС В РОСОБРНАДЗОРЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463414,
-      "time": "2026-12-21T09:20:15.137230+00:00",
-      "source": "tass",
-      "title": "ИТОГОВОЕ ИЗЛОЖЕНИЕ В ОСНОВНОЙ ДЕНЬ НАПИСАЛИ ОКОЛО 7,2 ТЫС. ВЫПУСКНИКОВ, УСПЕШНО СПРАВИЛИСЬ С НИМ 98,84% УЧАСТНИКОВ, СООБЩИЛИ ТАСС В РОСОБРНАДЗОРЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463412,
-      "time": "2026-12-21T09:19:49.739840+00:00",
-      "source": "tass",
-      "title": "Никитин поручил перевезти пассажиров крымских поездов через Керченскую паромную переправу",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463411,
-      "time": "2026-12-21T09:18:40.070003+00:00",
-      "source": "tass",
-      "title": "ИТОГОВОЕ СОЧИНЕНИЕ В ОСНОВНОЙ СРОК 2 ДЕКАБРЯ УСПЕШНО НАПИСАЛИ 98,75% ВЫПУСКНИКОВ, ПРИНИМАВШИХ В НЕМ УЧАСТИЕ, СООБЩИЛИ ТАСС В РОСОБРНАДЗОРЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463410,
-      "time": "2026-12-21T09:17:17.045277+00:00",
-      "source": "tass",
-      "title": "Правительство разработало варианты маршрутов перевозок между Краснодарским краем и Крымом",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463409,
-      "time": "2026-12-21T09:17:00.840142+00:00",
-      "source": "interfax",
-      "title": "\"Полюс\" более чем вдвое увеличил запасы золота на Благодатном",
-      "summary": "",
-      "instruments": [
-        "PLZL_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463407,
-      "time": "2026-12-21T09:16:27.040859+00:00",
-      "source": "tass",
-      "title": "УК \"Альфа-капитал\" дала прогноз по курсам доллара, евро и юаня на 2027 год",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463406,
-      "time": "2026-12-21T09:16:01.461089+00:00",
-      "source": "interfax",
-      "title": "Лидеры роста/падения и объемов торгов на Московской бирже",
-      "summary": "",
-      "instruments": [
-        "SBER_TQBR",
-        "BTBR_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463404,
-      "time": "2026-12-21T09:14:17.637941+00:00",
-      "source": "interfax",
-      "title": "Движение ж/д транспорта по Крымскому мосту возобновлено - губернатор Севастополя",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463403,
-      "time": "2026-12-21T09:13:52.146699+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: Рубль, возможно, будет торговаться около уровня 12,35 руб./юань - банк \"Санкт-Петербург\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463402,
-      "time": "2026-12-21T09:13:48.339119+00:00",
-      "source": "interfax",
-      "title": "Bouygues Telecom, Free-iliad Group и Orange покупают SFR у Altice за 20,35 млрд евро",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463400,
-      "time": "2026-12-21T09:13:28.168060+00:00",
-      "source": "ria",
-      "title": "Поезда дальнего следования идут в Крым с пересадкой людей на катера-паромы - Аксенов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463399,
-      "time": "2026-12-21T09:11:10.457132+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание совета директоров ПАО \"Завод имени И.А. Лихачева\": рассмотрено изменение доли участия в уставном капитале ООО «Промышленное строительство»",
-      "summary": "Публичное акционерное общество \"Завод имени И.А. Лихачева\" провело заседание совета директоров в форме заочного голосования 22 декабря 2026 года. На заседании рассматривалось изменение доли участия АО \"АМО ЗИЛ\" в уставном капитале ООО \"Промышленное строительство\".",
-      "instruments": [
-        "ZILL_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463398,
-      "time": "2026-12-21T09:11:02.301381+00:00",
-      "source": "tass",
-      "title": "В аппарате Никитина рассказали, когда запустят полноценное ж/д движение по Крымскому мосту",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463397,
-      "time": "2026-12-21T09:10:29.751608+00:00",
-      "source": "interfax",
-      "title": "Рубль на этой неделе может опуститься в паре с юанем на фоне негативной динамики цен на нефть - Интерфакс-ЦЭА",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463396,
-      "time": "2026-12-21T09:07:39.944584+00:00",
-      "source": "ria",
-      "title": "Межведомственные переговоры Россия-МАГАТЭ начались в Калининграде - источник в \"Росатоме\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463395,
-      "time": "2026-12-21T09:07:16.139145+00:00",
-      "source": "tass",
-      "title": "Никитин поручил перевезти пассажиров крымских поездов через Керченскую паромную переправу",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463394,
-      "time": "2026-12-21T09:06:57.741510+00:00",
-      "source": "interfax",
-      "title": "Полноценное движение по ж/д части Крымского моста запустят после полного восстановления конструкций, в настоящее время поезда идут по отдельному графику",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463393,
-      "time": "2026-12-21T09:06:49.073861+00:00",
-      "source": "tass",
-      "title": "Организованная перевозка пассажиров через Керченский пролив уже осуществляется - Аксенов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463392,
-      "time": "2026-12-21T09:06:17.741052+00:00",
-      "source": "interfax",
-      "title": "Пассажиры поездов, направляющихся в Крым и в обратном направлении, будут перевезены через Керченскую паромную переправу",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463391,
-      "time": "2026-12-21T09:06:00.567709+00:00",
-      "source": "interfax",
-      "title": "Башкирия установила ориентир спреда к КС по флоатеру на уровне не выше 200 б.п., планируемый объем снижен до не более 2 млрд руб.",
-      "summary": "",
-      "instruments": [
-        "SVCB_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463390,
-      "time": "2026-12-21T09:05:49.342126+00:00",
-      "source": "tass",
-      "title": "ВС РФ продолжают ликвидацию окруженных солдат ВСУ в районе Кирова Запорожской области",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463389,
-      "time": "2026-12-21T09:05:48.937259+00:00",
-      "source": "ria",
-      "title": "Пассажиров поездов в Крым и на Кубань перевезут через Керченскую паромную переправу",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463387,
-      "time": "2026-12-21T09:05:38.043894+00:00",
-      "source": "ria",
-      "title": "ВСУ потеряли более 340 военнослужащих в зоне действий группировки \"Центр\" – МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463386,
-      "time": "2026-12-21T09:05:06.038575+00:00",
-      "source": "ria",
-      "title": "Подразделения группировки \"Днепр\" за сутки уничтожили до 20 военных ВСУ – МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463385,
-      "time": "2026-12-21T09:04:41.938346+00:00",
-      "source": "ria",
-      "title": "ВС РФ сорвали попытку выхода из окружения 253-го полка ВСУ в Одаровке - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463384,
-      "time": "2026-12-21T09:04:38.936902+00:00",
-      "source": "ria",
-      "title": "ВС РФ продолжают ликвидацию противника, окруженного в Кирово - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463383,
-      "time": "2026-12-21T09:04:33.993081+00:00",
-      "source": "ria",
-      "title": "Никитин провел заседание оперативного штаба по обеспечению транспортной логистики с Крымом",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463382,
-      "time": "2026-12-21T09:04:16.137655+00:00",
-      "source": "tass",
-      "title": "Правительство разработало варианты маршрутов перевозок между Краснодарским краем и Крымом",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463381,
-      "time": "2026-12-21T09:04:05.438694+00:00",
-      "source": "interfax",
-      "title": "Минобороны РФ: за сутки уничтожено 370 дронов ВСУ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463380,
-      "time": "2026-12-21T09:04:00.337962+00:00",
-      "source": "ria",
-      "title": "Пригородные поезда пропускаются по ж/д части Крымского моста по отдельному графику",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463379,
-      "time": "2026-12-21T09:03:32.940482+00:00",
-      "source": "ria",
-      "title": "Полноценное движение по Крымскому мосту запустят после полного восстановления",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463378,
-      "time": "2026-12-21T09:03:19.204357+00:00",
-      "source": "tass",
-      "title": "В Башкирии финансирование программы развития села в 2027 году увеличится почти на 55%",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463377,
-      "time": "2026-12-21T09:03:11.151776+00:00",
-      "source": "ria",
-      "title": "Средства ПВО за сутки сбили 370 дронов самолетного типа - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463376,
-      "time": "2026-12-21T09:03:08.062478+00:00",
-      "source": "ria",
-      "title": "ВСУ за сутки потеряли более 185 военных в зоне действий группировки \"Восток\" - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463375,
-      "time": "2026-12-21T09:03:03.172790+00:00",
-      "source": "ria",
-      "title": "ДВИЖЕНИЕ ПОЕЗДОВ ДАЛЬНЕГО СЛЕДОВАНИЯ ИЗ КРЫМА И НА ПОЛУОСТРОВ ОСУЩЕСТВЛЯЕТСЯ С ПЕРЕСАДКОЙ НА КАТЕРА-ПАРОМЫ, СЛЕДУЮЩИЕ ЧЕРЕЗ ПРОЛИВ – АКСЕНОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463374,
-      "time": "2026-12-21T09:02:23.087567+00:00",
-      "source": "tass",
-      "title": "ВС РФ сорвали попытку ВСУ прорвать окружение в районе Одаровки Запорожской области",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463373,
-      "time": "2026-12-21T09:02:18.017718+00:00",
-      "source": "ria",
-      "title": "Мощности ВИЭ в России составляют 3,5% от всей генерации, развитие идет по плану - Новак",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463372,
-      "time": "2026-12-21T09:02:08.069221+00:00",
-      "source": "ria",
-      "title": "ВСУ потеряли до 220 военнослужащих в зоне работы группировки \"Запад\" - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463371,
-      "time": "2026-12-21T09:01:51.229985+00:00",
-      "source": "interfax",
-      "title": "Полноценное движение по ж/д части Крымского моста запустят после полного восстановления конструкций, в настоящее время поезда идут по отдельному графику",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463370,
-      "time": "2026-12-21T09:01:10.923789+00:00",
-      "source": "ria",
-      "title": "ВСУ потеряли свыше 155 военных за сутки в зоне ответственности \"Южной\" группировки - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463369,
-      "time": "2026-12-21T09:00:50.169672+00:00",
-      "source": "ria",
-      "title": "ВСУ за сутки потеряли до 105 боевиков в зоне действий сил \"Севера\" - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463368,
-      "time": "2026-12-21T08:59:59.917338+00:00",
-      "source": "ria",
-      "title": "СРЕДСТВА ПВО ЗА СУТКИ СБИЛИ 370 БПЛА САМОЛЕТНОГО ТИПА ВСУ - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463367,
-      "time": "2026-12-21T08:59:54.875757+00:00",
-      "source": "ria",
-      "title": "Армия России установила контроль над Курганным Харьковской области - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463366,
-      "time": "2026-12-21T08:59:38.039298+00:00",
-      "source": "tass",
-      "title": "ВС РФ поразили за сутки объекты транспорта, используемые в интересах ВСУ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463363,
-      "time": "2026-12-21T08:59:14.187700+00:00",
-      "source": "tass",
-      "title": "Потери ВСУ за сутки составили порядка 1 025 военнослужащих в зоне СВО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463365,
-      "time": "2026-12-21T08:59:14.184243+00:00",
-      "source": "tass",
-      "title": "ДЛЯ ПЕРЕВОЗОК В КРЫМУ БУДУТ ЗАДЕЙСТВОВАНЫ ВСЕ НЕОБХОДИМЫЕ СИЛЫ И СРЕДСТВА, В ТОМ ЧИСЛЕ КРЫМА, КРАСНОДАРСКОГО КРАЯ, МЧС РФ - АППАРАТ НИКИТИНА",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463364,
-      "time": "2026-12-21T08:59:14.180272+00:00",
-      "source": "tass",
-      "title": "ПО КРЫМСКОМУ МОСТУ ИДУТ ТОЛЬКО ПРИГОРОДНЫЕ ПОЕЗДА ПО ГРАФИКУ, ПОЛНОЦЕННОЕ ДВИЖЕНИЕ МОГУТ ЗАПУСТИТЬ ПОСЛЕ ВОССТАНОВЛЕНИЯ КОНСТРУКЦИЙ - АППАРАТ НИКИТИНА",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463362,
-      "time": "2026-12-21T08:58:56.945409+00:00",
-      "source": "ria",
-      "title": "ПОДРАЗДЕЛЕНИЯ ГРУППИРОВКИ \"ЦЕНТР\" УЛУЧШИЛИ ТАКТИЧЕСКОЕ ПОЛОЖЕНИЕ, ВСУ ПОТЕРЯЛИ БОЛЕЕ 340 ВОЕННОСЛУЖАЩИХ - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463361,
-      "time": "2026-12-21T08:58:39.868150+00:00",
-      "source": "ria",
-      "title": "СОРВАНА ПОПЫТКА ВЫХОДА ИЗ ОКРУЖЕНИЯ ПОДРАЗДЕЛЕНИЙ 253-ГО ШТУРМОВОГО ПОЛКА ВСУ В РАЙОНЕ НАСЕЛЕННОГО ПУНКТА ОДАРОВКА ЗАПОРОЖСКОЙ ОБЛАСТИ - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463360,
-      "time": "2026-12-21T08:58:28.047421+00:00",
-      "source": "tass",
-      "title": "ВС РФ установили контроль над Курганным в Харьковской области",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463359,
-      "time": "2026-12-21T08:58:25.903593+00:00",
-      "source": "ria",
-      "title": "ПОДРАЗДЕЛЕНИЯ ГРУППИРОВКИ ВОЙСК \"ЗАПАД\" ЗАНЯЛИ БОЛЕЕ ВЫГОДНЫЕ РУБЕЖИ И ПОЗИЦИИ, ВСУ ПОТЕРЯЛИ ДО 220 ВОЕННЫХ - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110463358,
-      "time": "2026-12-21T08:58:21.894372+00:00",
-      "source": "ria",
-      "title": "МО РФ: ГРУППИРОВКА \"ВОСТОК\" ПРОДОЛЖИЛА ПРОДВИЖЕНИЕ В ГЛУБИНУ ОБОРОНЫ ПРОТИВНИКА, ВСУ ПОТЕРЯЛИ БОЛЕЕ 185 ВОЕННОСЛУЖАЩИХ ЗА СУТКИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
       "sentiment": {
         "value": 0.0,
         "class": "NEUTRAL",
