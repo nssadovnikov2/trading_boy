@@ -1,7 +1,7 @@
 {
   "bot": "trading_boy",
   "version": "0.4.0",
-  "updated_at": "2026-12-24T01:15:19.310948+00:00",
+  "updated_at": "2026-12-24T14:43:16.836937+00:00",
   "mode": "sandbox",
   "mode_title": "ПЕСОЧНИЦА — виртуальные деньги",
   "account_id": "5af90e50-f73f-430d-b53d-0634cebbce72",
@@ -15,7 +15,7 @@
   },
   "portfolio": {
     "total": {
-      "value": "100004.373095",
+      "value": "100003.073095",
       "currency": "RUB"
     },
     "cash": [
@@ -37,6 +37,449 @@
   "news": {
     "window_hours": 24,
     "items": [
+      {
+        "id": 110469239,
+        "time": "2026-12-24T14:15:53.710300+00:00",
+        "source": "interfax",
+        "title": "\"Т-Инвестиции\" сохраняют фокус в 2027г на акциях эмитентов с устойчивым финансовым положением в условиях высоких ставок",
+        "summary": "",
+        "instruments": [
+          "LKOH_TQBR",
+          "NVTK_TQBR",
+          "ROSN_TQBR",
+          "SBER_TQBR",
+          "OZON_TQBR",
+          "PRMD_TQBR",
+          "DOMRF_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110469236,
+        "time": "2026-12-24T14:15:07.581511+00:00",
+        "source": "interfax",
+        "title": "ВЗГЛЯД: Потенциал для дальнейшего снижения рынка акций еще остается - \"КИТ Финанс Брокер\"",
+        "summary": "",
+        "instruments": [
+          "GAZP_TQBR",
+          "NVTK_TQBR",
+          "SBER_TQBR",
+          "SNGS_TQBR",
+          "OZON_TQBR",
+          "DOMRF_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110469174,
+        "time": "2026-12-24T13:52:42.229578+00:00",
+        "source": "interfax",
+        "title": "Рынок акций РФ к вечеру просел к 2180п по индексу МосБиржи в отсутствие драйверов",
+        "summary": "",
+        "instruments": [
+          "AFKS_TQBR",
+          "AFLT_TQBR",
+          "ALRS_TQBR",
+          "CHMF_TQBR",
+          "GAZP_TQBR",
+          "GMKN_TQBR",
+          "HYDR_TQBR",
+          "IRAO_TQBR",
+          "LKOH_TQBR",
+          "LSRG_TQBR",
+          "MAGN_TQBR",
+          "MOEX_TQBR",
+          "MTSS_TQBR",
+          "NLMK_TQBR",
+          "NVTK_TQBR",
+          "PHOR_TQBR",
+          "PLZL_TQBR",
+          "ROSN_TQBR",
+          "RUAL_TQBR",
+          "SBER_TQBR",
+          "SNGS_TQBR",
+          "SVCB_TQBR",
+          "TATN_TQBR",
+          "VTBR_TQBR",
+          "SMLT_TQBR",
+          "OZON_TQBR",
+          "YDEX_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468927,
+        "time": "2026-12-24T12:16:01.260227+00:00",
+        "source": "interfax",
+        "title": "Лидеры роста/падения и объемов торгов на Московской бирже",
+        "summary": "",
+        "instruments": [
+          "SBER_TQBR",
+          "VTBR_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468847,
+        "time": "2026-12-24T11:36:34.855506+00:00",
+        "source": "interfax",
+        "title": "ВЗГЛЯД: \"ВТБ Мои Инвестиции\" добавили акции Х5 в топ-10 акций России",
+        "summary": "",
+        "instruments": [
+          "GAZP_TQBR",
+          "LKOH_TQBR",
+          "MOEX_TQBR",
+          "NVTK_TQBR",
+          "SBER_TQBR",
+          "SNGS_TQBR",
+          "FLOT_TQBR",
+          "MDMG_TQBR",
+          "OZON_TQBR",
+          "POSI_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.5,
+          "class": "POSITIVE",
+          "matched": [
+            [
+              "инвестиции",
+              0.5
+            ]
+          ]
+        }
+      },
+      {
+        "id": 110468744,
+        "time": "2026-12-24T11:00:00.847605+00:00",
+        "source": "interfax",
+        "title": "Сбер и НСПК запустят межбанковские платежи по биометрии, пилот стартует в начале 2027г",
+        "summary": "",
+        "instruments": [
+          "SBER_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468581,
+        "time": "2026-12-24T09:58:44.088025+00:00",
+        "source": "eDisclosure",
+        "title": "Акционерное общество «Эталон-Финанс» одобрило крупные сделки на основе поручительств с Сбербанком",
+        "summary": "23 декабря 2026 года на внеочередном заочном собрании акционеров АО «Эталон-Финанс» было принято решение о согласии на совершение односторонней сделки и крупной сделки, связанной с ранее заключенными договорами поручительства с ПАО Сбербанк. Все вопросы были одобрены единогласно (100% голосов). Решения зафиксированы в Протоколе № 07-26.",
+        "instruments": [
+          "SBER_TQBR",
+          "SBERP_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468550,
+        "time": "2026-12-24T09:37:00.246639+00:00",
+        "source": "interfax",
+        "title": "Сбербанк и ВТБ повышают ставки по вкладам",
+        "summary": "",
+        "instruments": [
+          "SBER_TQBR",
+          "VTBR_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468543,
+        "time": "2026-12-24T09:29:54.365548+00:00",
+        "source": "interfax",
+        "title": "Рынок акций РФ днем топчется ниже 2190п по индексу МосБиржи: покупатели закончились, но и продавцы затаились",
+        "summary": "",
+        "instruments": [
+          "AFKS_TQBR",
+          "AFLT_TQBR",
+          "ALRS_TQBR",
+          "CHMF_TQBR",
+          "GAZP_TQBR",
+          "GMKN_TQBR",
+          "IRAO_TQBR",
+          "LKOH_TQBR",
+          "MAGN_TQBR",
+          "MOEX_TQBR",
+          "MTSS_TQBR",
+          "NLMK_TQBR",
+          "NVTK_TQBR",
+          "PHOR_TQBR",
+          "PLZL_TQBR",
+          "ROSN_TQBR",
+          "RUAL_TQBR",
+          "SBER_TQBR",
+          "SELG_TQBR",
+          "SNGS_TQBR",
+          "TATN_TQBR",
+          "VTBR_TQBR",
+          "VKCO_TQBR",
+          "POSI_TQBR",
+          "UGLD_TQBR",
+          "YDEX_TQBR",
+          "T_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468533,
+        "time": "2026-12-24T09:16:01.869751+00:00",
+        "source": "interfax",
+        "title": "Лидеры роста/падения и объемов торгов на Московской бирже",
+        "summary": "",
+        "instruments": [
+          "SBER_TQBR",
+          "VTBR_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468326,
+        "time": "2026-12-24T07:00:00.364359+00:00",
+        "source": "interfax",
+        "title": "Сбер открыл доступ к обмену криптовалют в своем приложении",
+        "summary": "",
+        "instruments": [
+          "SBER_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468269,
+        "time": "2026-12-24T06:18:18.145760+00:00",
+        "source": "interfax",
+        "title": "Рынок акций РФ открылся в основную сессию снижением индексов МосБиржи и РТС на 0,1%, оптимизм среды угас",
+        "summary": "",
+        "instruments": [
+          "ALRS_TQBR",
+          "GAZP_TQBR",
+          "LKOH_TQBR",
+          "MAGN_TQBR",
+          "NLMK_TQBR",
+          "PHOR_TQBR",
+          "RUAL_TQBR",
+          "SBER_TQBR",
+          "UGLD_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468256,
+        "time": "2026-12-24T06:10:19.854304+00:00",
+        "source": "interfax",
+        "title": "Рынок акций РФ открылся в основную сессию снижением индексов МосБиржи и РТС на 0,1%, оптимизм среды угас",
+        "summary": "",
+        "instruments": [
+          "ALRS_TQBR",
+          "GAZP_TQBR",
+          "LKOH_TQBR",
+          "MAGN_TQBR",
+          "NLMK_TQBR",
+          "PHOR_TQBR",
+          "RUAL_TQBR",
+          "SBER_TQBR",
+          "UGLD_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468212,
+        "time": "2026-12-24T05:29:01.538018+00:00",
+        "source": "interfax",
+        "title": "Рынок акций РФ в четверг будет консолидироваться в рамках 2150-2210п по индексу МосБиржи - Интерфакс-ЦЭА",
+        "summary": "",
+        "instruments": [
+          "AFKS_TQBR",
+          "BSPB_TQBR",
+          "CHMF_TQBR",
+          "GAZP_TQBR",
+          "GMKN_TQBR",
+          "IRAO_TQBR",
+          "LKOH_TQBR",
+          "MAGN_TQBR",
+          "MTSS_TQBR",
+          "NLMK_TQBR",
+          "PHOR_TQBR",
+          "PLZL_TQBR",
+          "SBER_TQBR",
+          "SNGS_TQBR",
+          "VTBR_TQBR",
+          "OZON_TQBR",
+          "POSI_TQBR",
+          "YDEX_TQBR",
+          "T_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468185,
+        "time": "2026-12-24T04:45:44.053499+00:00",
+        "source": "interfax",
+        "title": "ОБЗОР ДЕЛОВОЙ ПРЕССЫ ЗА 24 ДЕКАБРЯ",
+        "summary": "",
+        "instruments": [
+          "ALRS_TQBR",
+          "SBER_TQBR",
+          "SFTL_MTQR",
+          "T_TQBR",
+          "RAGR_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468166,
+        "time": "2026-12-24T04:21:55.952799+00:00",
+        "source": "interfax",
+        "title": "Рынок акций РФ открылся в утреннюю сессию ростом индексов МосБиржи и РТС на 0,1%, оптимизм среды затухает",
+        "summary": "",
+        "instruments": [
+          "AFKS_TQBR",
+          "ALRS_TQBR",
+          "CHMF_TQBR",
+          "GAZP_TQBR",
+          "IRAO_TQBR",
+          "LKOH_TQBR",
+          "MAGN_TQBR",
+          "MOEX_TQBR",
+          "MTSS_TQBR",
+          "NVTK_TQBR",
+          "PLZL_TQBR",
+          "ROSN_TQBR",
+          "RUAL_TQBR",
+          "SBER_TQBR",
+          "SNGS_TQBR",
+          "TATN_TQBR",
+          "VTBR_TQBR",
+          "YDEX_TQBR",
+          "T_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468158,
+        "time": "2026-12-24T04:07:49.840209+00:00",
+        "source": "interfax",
+        "title": "Рынок акций РФ открылся в утреннюю сессию ростом индексов МосБиржи и РТС на 0,1%, оптимизм среды затухает",
+        "summary": "",
+        "instruments": [
+          "CHMF_TQBR",
+          "GAZP_TQBR",
+          "IRAO_TQBR",
+          "MAGN_TQBR",
+          "MOEX_TQBR",
+          "PLZL_TQBR",
+          "ROSN_TQBR",
+          "SBER_TQBR",
+          "SNGS_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
+      {
+        "id": 110468127,
+        "time": "2026-12-24T03:06:02.202260+00:00",
+        "source": "interfax",
+        "title": "Суммарные итоги торгов акциями на Московской бирже",
+        "summary": "",
+        "instruments": [
+          "CBOM_TQBR",
+          "NLMK_TQBR",
+          "RDRB_TQBR",
+          "SBER_TQBR",
+          "SVCB_TQBR",
+          "VTBR_TQBR",
+          "UGLD_TQBR",
+          "MBNK_TQBR",
+          "DOMRF_TQBR",
+          "BTBR_TQBR",
+          "CNRU_TQBR"
+        ],
+        "priority": false,
+        "sentiment": {
+          "value": 0.0,
+          "class": "NEUTRAL",
+          "matched": []
+        }
+      },
       {
         "id": 110467987,
         "time": "2026-12-23T19:10:15.975964+00:00",
@@ -82,484 +525,6 @@
           "class": "NEUTRAL",
           "matched": []
         }
-      },
-      {
-        "id": 110467875,
-        "time": "2026-12-23T16:45:28.906893+00:00",
-        "source": "interfax",
-        "title": "Рынок акций РФ в среду вырос вторые торги подряд в рамках коррекции, индекс МосБиржи поднялся к 2190п",
-        "summary": "",
-        "instruments": [
-          "AFKS_TQBR",
-          "AFLT_TQBR",
-          "ALRS_TQBR",
-          "BSPB_TQBR",
-          "CHMF_TQBR",
-          "FEES_TQBR",
-          "GAZP_TQBR",
-          "GMKN_TQBR",
-          "HYDR_TQBR",
-          "IRAO_TQBR",
-          "LKOH_TQBR",
-          "LSRG_TQBR",
-          "MAGN_TQBR",
-          "MOEX_TQBR",
-          "MTSS_TQBR",
-          "NLMK_TQBR",
-          "NVTK_TQBR",
-          "PHOR_TQBR",
-          "PLZL_TQBR",
-          "ROSN_TQBR",
-          "RUAL_TQBR",
-          "SBER_TQBR",
-          "SNGS_TQBR",
-          "TATN_TQBR",
-          "TGKA_TQBR",
-          "TRMK_TQBR",
-          "UPRO_TQBR",
-          "USBN_TQBR",
-          "VTBR_TQBR",
-          "SMLT_TQBR",
-          "OZON_TQBR",
-          "VKCO_TQBR",
-          "POSI_TQBR",
-          "ABIO_TQBR",
-          "DIAS_TQBR",
-          "YDEX_TQBR",
-          "T_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 1.0,
-          "class": "POSITIVE",
-          "matched": [
-            [
-              "вырос",
-              1.0
-            ]
-          ]
-        }
-      },
-      {
-        "id": 110467823,
-        "time": "2026-12-23T16:08:13.564711+00:00",
-        "source": "interfax",
-        "title": "\"БКС МИ\" исключил ЛУКОЙЛ из состава дивидендной корзины \"Топ-5 акций компаний РФ\", добавил ДОМ.РФ",
-        "summary": "",
-        "instruments": [
-          "LKOH_TQBR",
-          "SBER_TQBR",
-          "VTBR_TQBR",
-          "DOMRF_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110467796,
-        "time": "2026-12-23T16:00:02.533835+00:00",
-        "source": "interfax",
-        "title": "Лидеры роста/падения и объемов торгов на Московской бирже",
-        "summary": "",
-        "instruments": [
-          "SBER_TQBR",
-          "VTBR_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110467505,
-        "time": "2026-12-23T13:45:49.332813+00:00",
-        "source": "interfax",
-        "title": "Рынок акций РФ к вечеру сохраняет оптимизм, индекс МосБиржи превысил 2180п",
-        "summary": "",
-        "instruments": [
-          "AFKS_TQBR",
-          "AFLT_TQBR",
-          "ALRS_TQBR",
-          "BSPB_TQBR",
-          "CHMF_TQBR",
-          "GAZP_TQBR",
-          "GMKN_TQBR",
-          "IRAO_TQBR",
-          "LKOH_TQBR",
-          "MAGN_TQBR",
-          "MOEX_TQBR",
-          "MTSS_TQBR",
-          "NLMK_TQBR",
-          "NVTK_TQBR",
-          "PHOR_TQBR",
-          "PLZL_TQBR",
-          "ROSN_TQBR",
-          "RUAL_TQBR",
-          "SBER_TQBR",
-          "SNGS_TQBR",
-          "TATN_TQBR",
-          "VTBR_TQBR",
-          "OZON_TQBR",
-          "VKCO_TQBR",
-          "POSI_TQBR",
-          "YDEX_TQBR",
-          "T_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110467398,
-        "time": "2026-12-23T12:16:01.045408+00:00",
-        "source": "interfax",
-        "title": "Лидеры роста/падения и объемов торгов на Московской бирже",
-        "summary": "",
-        "instruments": [
-          "CBOM_TQBR",
-          "SBER_TQBR",
-          "VTBR_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110467216,
-        "time": "2026-12-23T11:22:19.370868+00:00",
-        "source": "interfax",
-        "title": "ВЗГЛЯД: Банковский сектор РФ входит в 2027г с достаточно сильными финансовыми позициями - \"Финам\"",
-        "summary": "",
-        "instruments": [
-          "MOEX_TQBR",
-          "SBER_TQBR",
-          "T_TQBR",
-          "DOMRF_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110467165,
-        "time": "2026-12-23T11:09:32.999584+00:00",
-        "source": "interfax",
-        "title": "ЦБ обсудит с Минфином налогообложение \"номинальных ЦФА\" для их широкого применения в трансгране",
-        "summary": "",
-        "instruments": [
-          "SBER_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110467107,
-        "time": "2026-12-23T10:45:26.398174+00:00",
-        "source": "interfax",
-        "title": "ВЗГЛЯД: Рост прибыли ДОМ.РФ в 2027г может составить 20% г/г - Альфа-банк",
-        "summary": "",
-        "instruments": [
-          "SBER_TQBR",
-          "DOMRF_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 1.4,
-          "class": "POSITIVE",
-          "matched": [
-            [
-              "рост",
-              0.8
-            ],
-            [
-              "прибыли",
-              0.6
-            ]
-          ]
-        }
-      },
-      {
-        "id": 110466961,
-        "time": "2026-12-23T09:35:50.851779+00:00",
-        "source": "interfax",
-        "title": "Рынок акций РФ днем поднялся к 2180п по индексу МосБиржи в рамках коррекции, Газпром остается в лидерах роста",
-        "summary": "",
-        "instruments": [
-          "AFKS_TQBR",
-          "AFLT_TQBR",
-          "ALRS_TQBR",
-          "CHMF_TQBR",
-          "GAZP_TQBR",
-          "GMKN_TQBR",
-          "IRAO_TQBR",
-          "LKOH_TQBR",
-          "MAGN_TQBR",
-          "MOEX_TQBR",
-          "MTSS_TQBR",
-          "NLMK_TQBR",
-          "NVTK_TQBR",
-          "PHOR_TQBR",
-          "PLZL_TQBR",
-          "ROSN_TQBR",
-          "RUAL_TQBR",
-          "SBER_TQBR",
-          "SNGS_TQBR",
-          "TATN_TQBR",
-          "VTBR_TQBR",
-          "VKCO_TQBR",
-          "YDEX_TQBR",
-          "T_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.8,
-          "class": "POSITIVE",
-          "matched": [
-            [
-              "роста",
-              0.8
-            ]
-          ]
-        }
-      },
-      {
-        "id": 110466907,
-        "time": "2026-12-23T09:16:01.109082+00:00",
-        "source": "interfax",
-        "title": "Лидеры роста/падения и объемов торгов на Московской бирже",
-        "summary": "",
-        "instruments": [
-          "CBOM_TQBR",
-          "SBER_TQBR",
-          "VTBR_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110466564,
-        "time": "2026-12-23T06:40:46.006775+00:00",
-        "source": "interfax",
-        "title": "Цены корпоблигаций в среду могут вновь подрасти в рамках коррекции после падения на итогах заседания ЦБ - Интерфакс-ЦЭА",
-        "summary": "",
-        "instruments": [
-          "SBER_TQBR",
-          "LEAS_TQBR",
-          "DOMRF_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": -1.0,
-          "class": "NEGATIVE",
-          "matched": [
-            [
-              "падения",
-              -1.0
-            ]
-          ]
-        }
-      },
-      {
-        "id": 110466530,
-        "time": "2026-12-23T06:18:39.792414+00:00",
-        "source": "interfax",
-        "title": "Рынок акций РФ открылся в основную сессию ростом индексов МосБиржи и РТС на 0,4%, лидирует \"Газпром\"",
-        "summary": "",
-        "instruments": [
-          "AFLT_TQBR",
-          "ALRS_TQBR",
-          "CHMF_TQBR",
-          "GAZP_TQBR",
-          "GMKN_TQBR",
-          "IRAO_TQBR",
-          "LKOH_TQBR",
-          "MAGN_TQBR",
-          "MOEX_TQBR",
-          "MTSS_TQBR",
-          "NLMK_TQBR",
-          "NVTK_TQBR",
-          "PHOR_TQBR",
-          "PLZL_TQBR",
-          "RUAL_TQBR",
-          "SBER_TQBR",
-          "TATN_TQBR",
-          "VTBR_TQBR",
-          "VKCO_TQBR",
-          "YDEX_TQBR",
-          "T_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110466520,
-        "time": "2026-12-23T06:14:52.525591+00:00",
-        "source": "interfax",
-        "title": "Сбер планирует построить в Тверской области ЦОД за 100 млрд руб. - власти",
-        "summary": "",
-        "instruments": [
-          "SBER_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110466457,
-        "time": "2026-12-23T05:34:45.941561+00:00",
-        "source": "interfax",
-        "title": "Рынок акций РФ в среду будет консолидироваться в коридоре 2120-2180п по индексу МосБиржи - Интерфакс-ЦЭА",
-        "summary": "",
-        "instruments": [
-          "AFLT_TQBR",
-          "BSPB_TQBR",
-          "GAZP_TQBR",
-          "IRAO_TQBR",
-          "NVTK_TQBR",
-          "PLZL_TQBR",
-          "ROSN_TQBR",
-          "RUAL_TQBR",
-          "SBER_TQBR",
-          "SIBN_TQBR",
-          "VTBR_TQBR",
-          "MDMG_TQBR",
-          "OZON_TQBR",
-          "DOMRF_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110466410,
-        "time": "2026-12-23T04:24:18.728533+00:00",
-        "source": "interfax",
-        "title": "Рынок акций РФ открылся в утреннюю сессию ростом фондовых индексов на 0,3%, лидируют бумаги \"Газпрома\"",
-        "summary": "",
-        "instruments": [
-          "AFKS_TQBR",
-          "AFLT_TQBR",
-          "ALRS_TQBR",
-          "CHMF_TQBR",
-          "GAZP_TQBR",
-          "IRAO_TQBR",
-          "LKOH_TQBR",
-          "MAGN_TQBR",
-          "MOEX_TQBR",
-          "MTSS_TQBR",
-          "NLMK_TQBR",
-          "PHOR_TQBR",
-          "PLZL_TQBR",
-          "ROSN_TQBR",
-          "RUAL_TQBR",
-          "SBER_TQBR",
-          "SNGS_TQBR",
-          "TATN_TQBR",
-          "VKCO_TQBR",
-          "YDEX_TQBR",
-          "T_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110466404,
-        "time": "2026-12-23T04:14:30.058144+00:00",
-        "source": "interfax",
-        "title": "Рынок акций РФ открылся в утреннюю сессию ростом фондовых индексов на 0,3%, лидируют бумаги \"Газпрома\"",
-        "summary": "",
-        "instruments": [
-          "AFKS_TQBR",
-          "AFLT_TQBR",
-          "ALRS_TQBR",
-          "CHMF_TQBR",
-          "GAZP_TQBR",
-          "IRAO_TQBR",
-          "LKOH_TQBR",
-          "MAGN_TQBR",
-          "MOEX_TQBR",
-          "MTSS_TQBR",
-          "NLMK_TQBR",
-          "PHOR_TQBR",
-          "PLZL_TQBR",
-          "ROSN_TQBR",
-          "RUAL_TQBR",
-          "SBER_TQBR",
-          "SNGS_TQBR",
-          "TATN_TQBR",
-          "VKCO_TQBR",
-          "YDEX_TQBR",
-          "T_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
-      },
-      {
-        "id": 110466348,
-        "time": "2026-12-23T03:06:02.345896+00:00",
-        "source": "interfax",
-        "title": "Суммарные итоги торгов на Московской бирже",
-        "summary": "",
-        "instruments": [
-          "CBOM_TQBR",
-          "NLMK_TQBR",
-          "RDRB_TQBR",
-          "SBER_TQBR",
-          "SVCB_TQBR",
-          "VTBR_TQBR",
-          "UGLD_TQBR",
-          "MBNK_TQBR",
-          "DOMRF_TQBR",
-          "BTBR_TQBR",
-          "CNRU_TQBR"
-        ],
-        "priority": false,
-        "sentiment": {
-          "value": 0.0,
-          "class": "NEUTRAL",
-          "matched": []
-        }
       }
     ]
   },
@@ -571,98 +536,10 @@
       "lot": 1,
       "currency": "rub",
       "interval": "1 hour",
-      "last_candle_time": "2026-12-23T20:00:00+00:00",
+      "last_candle_time": "2026-12-24T13:00:00+00:00",
       "last_signal": "HOLD",
       "last_action": "",
       "candles": [
-        {
-          "t": "2026-12-17T17:00:00+00:00",
-          "o": "273.55",
-          "h": "273.65",
-          "l": "273.33",
-          "c": "273.52",
-          "v": 384658
-        },
-        {
-          "t": "2026-12-17T18:00:00+00:00",
-          "o": "273.53",
-          "h": "273.6",
-          "l": "273.31",
-          "c": "273.57",
-          "v": 272193
-        },
-        {
-          "t": "2026-12-17T19:00:00+00:00",
-          "o": "273.56",
-          "h": "273.69",
-          "l": "273.46",
-          "c": "273.49",
-          "v": 280753
-        },
-        {
-          "t": "2026-12-17T20:00:00+00:00",
-          "o": "273.49",
-          "h": "273.59",
-          "l": "273.29",
-          "c": "273.43",
-          "v": 422712
-        },
-        {
-          "t": "2026-12-18T03:00:00+00:00",
-          "o": "273.69",
-          "h": "273.69",
-          "l": "273.69",
-          "c": "273.69",
-          "v": 1565
-        },
-        {
-          "t": "2026-12-18T04:00:00+00:00",
-          "o": "273.69",
-          "h": "273.7",
-          "l": "272.91",
-          "c": "273.54",
-          "v": 356869
-        },
-        {
-          "t": "2026-12-18T05:00:00+00:00",
-          "o": "273.54",
-          "h": "273.57",
-          "l": "272.13",
-          "c": "273.42",
-          "v": 994919
-        },
-        {
-          "t": "2026-12-18T06:00:00+00:00",
-          "o": "273.41",
-          "h": "274.87",
-          "l": "273.13",
-          "c": "274.31",
-          "v": 1110175
-        },
-        {
-          "t": "2026-12-18T07:00:00+00:00",
-          "o": "274.31",
-          "h": "274.34",
-          "l": "273.15",
-          "c": "273.66",
-          "v": 1523984
-        },
-        {
-          "t": "2026-12-18T08:00:00+00:00",
-          "o": "273.66",
-          "h": "273.89",
-          "l": "273.01",
-          "c": "273.69",
-          "v": 1543589
-        },
-        {
-          "t": "2026-12-18T09:00:00+00:00",
-          "o": "273.69",
-          "h": "274.18",
-          "l": "273.1",
-          "c": "273.59",
-          "v": 1614017
-        },
         {
           "t": "2026-12-18T10:00:00+00:00",
           "o": "273.58",
@@ -1534,25 +1411,102 @@
           "l": "273.75",
           "c": "278.32",
           "v": 8991392
+        },
+        {
+          "t": "2026-12-24T03:00:00+00:00",
+          "o": "277.72",
+          "h": "277.72",
+          "l": "277.72",
+          "c": "277.72",
+          "v": 103694
+        },
+        {
+          "t": "2026-12-24T04:00:00+00:00",
+          "o": "277.76",
+          "h": "278.16",
+          "l": "276.76",
+          "c": "276.93",
+          "v": 3043882
+        },
+        {
+          "t": "2026-12-24T05:00:00+00:00",
+          "o": "276.94",
+          "h": "277.14",
+          "l": "275.22",
+          "c": "276.79",
+          "v": 2314527
+        },
+        {
+          "t": "2026-12-24T06:00:00+00:00",
+          "o": "276.79",
+          "h": "276.84",
+          "l": "276.28",
+          "c": "276.34",
+          "v": 749881
+        },
+        {
+          "t": "2026-12-24T07:00:00+00:00",
+          "o": "276.34",
+          "h": "276.47",
+          "l": "275.68",
+          "c": "276.47",
+          "v": 2711404
+        },
+        {
+          "t": "2026-12-24T08:00:00+00:00",
+          "o": "276.47",
+          "h": "277.82",
+          "l": "275.73",
+          "c": "277.38",
+          "v": 2950729
+        },
+        {
+          "t": "2026-12-24T09:00:00+00:00",
+          "o": "277.41",
+          "h": "277.49",
+          "l": "276.3",
+          "c": "276.73",
+          "v": 1615144
+        },
+        {
+          "t": "2026-12-24T10:00:00+00:00",
+          "o": "276.73",
+          "h": "277",
+          "l": "276.35",
+          "c": "276.45",
+          "v": 1100287
+        },
+        {
+          "t": "2026-12-24T11:00:00+00:00",
+          "o": "276.45",
+          "h": "276.93",
+          "l": "276.32",
+          "c": "276.91",
+          "v": 817797
+        },
+        {
+          "t": "2026-12-24T12:00:00+00:00",
+          "o": "276.89",
+          "h": "276.97",
+          "l": "276.38",
+          "c": "276.71",
+          "v": 588872
+        },
+        {
+          "t": "2026-12-24T13:00:00+00:00",
+          "o": "276.7",
+          "h": "276.9",
+          "l": "276.32",
+          "c": "276.88",
+          "v": 960832
         }
       ],
       "sma_fast": [
-        "275.336",
-        "275.176",
-        "275.005",
-        "274.848",
-        "274.6925",
-        "274.5405",
-        "274.375",
-        "274.286",
-        "274.156",
-        "274.03",
-        "273.9215",
-        "273.853",
-        "273.7455",
-        "273.5075",
-        "273.2615",
-        "273.0765",
+        "273.7345",
+        "273.6445",
+        "273.408",
+        "273.219",
+        "273.0895",
         "272.9285",
         "272.7855",
         "272.6225",
@@ -1656,55 +1610,55 @@
         "272.386",
         "272.5575",
         "272.671",
-        "272.9985"
+        "272.9985",
+        "273.312",
+        "273.5865",
+        "273.854",
+        "274.121",
+        "274.387",
+        "274.706",
+        "275.0075",
+        "275.1405",
+        "275.318",
+        "275.492",
+        "275.658"
       ],
       "sma_slow": [
-        "276.1286",
-        "276.0838",
-        "276.051",
-        "276.0126",
-        "275.9828",
-        "275.9514",
-        "275.899",
-        "275.8668",
-        "275.8178",
-        "275.7582",
-        "275.7124",
-        "275.659",
-        "275.6002",
-        "275.4798",
-        "275.3522",
-        "275.2276",
-        "275.0954",
-        "274.963",
-        "274.8284",
-        "274.673",
-        "274.5188",
-        "274.3444",
-        "274.1652",
-        "273.9946",
-        "273.8452",
-        "273.713",
-        "273.5808",
-        "273.4498",
-        "273.3214",
-        "273.1982",
-        "273.0768",
-        "272.951",
-        "272.8204",
-        "272.6978",
-        "272.565",
-        "272.4406",
-        "272.312",
-        "272.1962",
-        "272.0764",
-        "271.9604",
-        "271.853",
-        "271.764",
-        "271.666",
-        "271.575",
-        "271.488",
-        "271.4234",
+        "275.5958",
+        "275.5346",
+        "275.4108",
+        "275.2846",
+        "275.1598",
+        "275.0202",
+        "274.8878",
+        "274.736",
+        "274.5804",
+        "274.4084",
+        "274.2292",
+        "274.0586",
+        "273.9092",
+        "273.777",
+        "273.6448",
+        "273.5144",
+        "273.3782",
+        "273.2562",
+        "273.1316",
+        "273.0062",
+        "272.8776",
+        "272.7538",
+        "272.6266",
+        "272.4982",
+        "272.3708",
+        "272.255",
+        "272.1358",
+        "272.017",
+        "271.91",
+        "271.8172",
+        "271.7166",
+        "271.6256",
+        "271.5352",
+        "271.471",
+        "271.4286",
         "271.3702",
         "271.323",
         "271.2622",
@@ -1778,7 +1732,18 @@
         "269.8666",
         "269.931",
         "269.996",
-        "270.132"
+        "270.132",
+        "270.291",
+        "270.484",
+        "270.6652",
+        "270.8358",
+        "270.9982",
+        "271.1816",
+        "271.3546",
+        "271.5378",
+        "271.7256",
+        "271.908",
+        "272.0946"
       ],
       "trades": [
         {
