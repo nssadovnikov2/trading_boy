@@ -34,16 +34,18 @@
       <label class="switch">
         <input type="checkbox" id="trade-toggle">
         <span class="slider"></span>
-        <span class="switch-label">Вход в сделки <b id="trade-state">разрешён</b></span>
+        <span class="switch-label">Автономная работа <b id="trade-state">запущена</b></span>
       </label>
       <button id="cancel-all" class="btn">Снять все заявки</button>
     </div>
     <div class="pult-row">
-      <span class="muted">Инструменты:</span>
+      <span class="muted">Инструменты Т-Инвестиций:</span>
       <span id="instrument-chips" class="chips"></span>
-      <input id="add-instrument" type="text" placeholder="TICKER_TQBR" maxlength="20">
-      <button id="add-instrument-btn" class="btn small-btn">+</button>
+      <input id="add-instrument" type="text" list="provider-instruments" placeholder="Тикер или название" autocomplete="off">
+      <datalist id="provider-instruments"></datalist>
+      <button id="add-instrument-btn" class="btn small-btn">Добавить</button>
     </div>
+    <p class="muted small">Остановка отключает анализ и новые сделки. Запуск возобновляет работу с новых закрытых свечей.</p>
     <div id="pult-note" class="pult-note muted hidden"></div>
     <noscript>Пульту нужен JavaScript.</noscript>
   </section>
@@ -85,9 +87,9 @@
   </section>
 
   <section class="table-block wide">
-    <h2>Сделки — <span id="trades-title"></span></h2>
+    <h2>История операций</h2>
     <table id="trades"><thead>
-      <tr><th>Время</th><th>Свеча</th><th>Сторона</th><th>Лоты</th><th>Цена</th><th>Статус</th></tr>
+      <tr><th>Время</th><th>Инструмент</th><th>Сторона</th><th>Лоты</th><th>Цена</th><th>Статус</th></tr>
     </thead><tbody></tbody></table>
   </section>
 

@@ -67,6 +67,9 @@ def test_full_data_structure():
     assert data["mode_title"] == "ПЕСОЧНИЦА — виртуальные деньги"
     assert data["account_id"] == "acc-1"
     assert data["strategy"] == {"fast_period": 20, "slow_period": 50}
+    assert data["available_instruments"][0]["id"] == "SBER_TQBR"
+    assert data["trade_history"][0]["instrument_id"] == "SBER_TQBR"
+    assert data["trade_history"][0]["instrument_name"] == "Сбербанк"
 
     portfolio = data["portfolio"]
     assert portfolio["total"] == {"value": "15000.25", "currency": "RUB"}
@@ -171,6 +174,17 @@ def test_news_block_is_empty_without_archive():
     data = build_dashboard_data(broker, CONFIG, BotState(), account_id="a", now=NOW)
     assert data["news"]["items"] == []
     assert data["news"]["window_hours"] == 24
+
+
+def test_history_keeps_orders_of_deselected_instruments():
+    broker = DashboardBroker()
+    broker.candles["SBER_TQBR"] = series(FLAT)
+    state = state_with_a_trade()
+    state.instruments["LKOH_TQBR"] = state.instruments["SBER_TQBR"]
+    data = build_dashboard_data(broker, CONFIG, state, account_id="a", now=NOW)
+    assert data["portfolio"]["trades_total"] == 2
+    assert [item["instrument_id"] for item in data["trade_history"]] == ["SBER_TQBR", "LKOH_TQBR"]
+    assert data["trade_history"][1]["instrument_name"] == "LKOH_TQBR"
 
 
 def test_empty_state_and_no_positions():

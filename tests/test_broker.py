@@ -172,6 +172,8 @@ class FakeServices:
             get_instrument_by=self.get_instrument_by,
             trading_schedules=self.trading_schedules,
             news=self.news,
+            shares=self.list_shares,
+            etfs=self.list_etfs,
         )
         self.operations = SimpleNamespace(get_portfolio=self.get_portfolio)
         self.orders = SimpleNamespace(
@@ -199,6 +201,14 @@ class FakeServices:
     def get_instrument_by(self, request):
         self._call("get_instrument_by", _fields(request))
         return SimpleNamespace(instrument=self.instrument)
+
+    def list_shares(self, request):
+        self._call("shares", _fields(request))
+        return SimpleNamespace(instruments=[self.instrument])
+
+    def list_etfs(self, request):
+        self._call("etfs", _fields(request))
+        return SimpleNamespace(instruments=[])
 
     def trading_schedules(self, request):
         self._call("trading_schedules", _fields(request))
@@ -299,6 +309,12 @@ def test_get_instrument_looks_up_by_ticker_and_class_code(services):
     assert services.calls["get_instrument_by"] == [
         {"id_type": InstrumentIdType.INSTRUMENT_ID_TYPE_TICKER, "class_code": "TQBR", "id": "SBER"}
     ]
+
+
+def test_list_instruments_combines_provider_catalog(services):
+    items = TBankAPI(services).list_instruments()
+    assert [item.instrument_id for item in items] == ["SBER_TQBR"]
+    assert set(services.calls) == {"shares", "etfs"}
 
 
 def test_recent_candles_come_from_the_last_week_window(services):

@@ -165,9 +165,7 @@ function renderInstrument() {
   $("instrument-note").textContent = note.join(" · ");
   $("legend-fast").textContent = state.data.strategy.fast_period;
   $("legend-slow").textContent = state.data.strategy.slow_period;
-  $("trades-title").textContent = instrument.id;
   drawChart(instrument);
-  renderTrades(instrument);
 }
 
 function drawChart(instrument) {
@@ -415,7 +413,7 @@ function renderPultControl() {
   const control = PULT.control;
   const toggle = $("trade-toggle");
   toggle.checked = control.trading_enabled;
-  $("trade-state").textContent = control.trading_enabled ? "разрешён" : "остановлен";
+  $("trade-state").textContent = control.trading_enabled ? "запущена" : "остановлена";
 
   const chips = $("instrument-chips");
   chips.replaceChildren();
@@ -475,9 +473,22 @@ async function initPult() {
 
   const addInstrument = $("add-instrument");
   const addInstrumentBtn = $("add-instrument-btn");
+  const catalog = $("provider-instruments");
+  catalog.replaceChildren();
+  for (const item of state.data.available_instruments || []) {
+    const option = el("option");
+    option.value = item.id;
+    option.label = `${item.name} · ${item.currency}`;
+    catalog.append(option);
+  }
   const add = async () => {
     const value = addInstrument.value.trim().toUpperCase();
     if (!value) return;
+    const known = (state.data.available_instruments || []).find((item) => item.id === value);
+    if (!known) {
+      pultNote("Выберите инструмент из списка Т-Инвестиций.", true);
+      return;
+    }
     const current = PULT.control.instruments || state.data.instruments.map((item) => item.id);
     if (current.includes(value)) {
       pultNote(`${value} уже в списке`, true);
@@ -546,22 +557,23 @@ function renderOrders() {
   fillTable("orders", orders, "Нет активных заявок");
 }
 
-function renderTrades(instrument) {
-  const trades = [...instrument.trades]
-    .reverse()
-    .map((trade) => {
-      const row = el("tr");
-      row.append(
-        el("td", null, localTime(trade.time)),
-        el("td", null, localTime(trade.candle_time)),
-        el("td", `side ${trade.side.toLowerCase()}`, trade.side),
-        el("td", "num", `${trade.executed_lots} из ${trade.lots}`),
-        el("td", "num", trade.price ? number(trade.price) : "—"),
-        el("td", null, shortStatus(trade.status))
-      );
-      return row;
-    });
-  fillTable("trades", trades, "Сделок пока нет");
+function renderTrades() {
+  const trades = state.data.trade_history || state.data.instruments.flatMap((instrument) =>
+    instrument.trades.map((trade) => ({ ...trade, instrument_id: instrument.id, instrument_name: instrument.name }))
+  );
+  const rows = trades.map((trade) => {
+    const row = el("tr");
+    row.append(
+      el("td", null, localTime(trade.time)),
+      el("td", null, trade.instrument_name || trade.instrument_id),
+      el("td", `side ${trade.side.toLowerCase()}`, trade.side),
+      el("td", "num", `${trade.executed_lots} из ${trade.lots}`),
+      el("td", "num", trade.price ? number(trade.price) : "—"),
+      el("td", null, shortStatus(trade.status))
+    );
+    return row;
+  });
+  fillTable("trades", rows, "Операций пока нет");
 }
 
 function renderNews() {
@@ -602,6 +614,7 @@ async function render() {
   renderCards();
   renderTabs();
   renderInstrument();
+  renderTrades();
   await initPult(); // от него зависит, показывать ли кнопки в позициях
   renderPositions();
   renderOrders();

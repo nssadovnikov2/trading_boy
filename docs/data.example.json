@@ -13,6 +13,14 @@
     "trading_enabled": true,
     "instruments": null
   },
+  "available_instruments": [
+    {
+      "id": "SBER_TQBR",
+      "name": "Сбербанк",
+      "figi": "BBG004730N88",
+      "currency": "RUB"
+    }
+  ],
   "portfolio": {
     "total": {
       "value": "100188.13",

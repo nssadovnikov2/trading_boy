@@ -19,7 +19,9 @@ from t_tech.invest.grpc import (
     GetTradingStatusRequest,
     InstrumentIdType,
     InstrumentRequest,
+    InstrumentStatus,
     MoneyValue,
+    InstrumentsRequest,
     OrderDirection,
     OrderType,
     PostOrderRequest,
@@ -93,6 +95,8 @@ class BrokerAPI(Protocol):
 
     def get_instrument(self, instrument_id: str) -> InstrumentInfo: ...
 
+    def list_instruments(self) -> list[InstrumentInfo]: ...
+
     def get_recent_candles(
         self, instrument_id: str, interval: timedelta, count: int, to: datetime
     ) -> list[Candle]: ...
@@ -140,18 +144,21 @@ class TBankAPI:
                 id=ticker,
             )
         )
-        item = response.instrument
-        return InstrumentInfo(
-            ticker=item.ticker,
-            class_code=item.class_code,
-            figi=item.figi,
-            name=item.name,
-            exchange=item.exchange,
-            lot=item.lot or 1,
-            min_price_increment=to_decimal(item.min_price_increment) or Decimal(0),
-            currency=item.currency,
-            api_trade_available=bool(item.api_trade_available_flag),
+        return _to_instrument(response.instrument)
+
+    def list_instruments(self) -> list[InstrumentInfo]:
+        request = {"instrument_status": InstrumentStatus.INSTRUMENT_STATUS_BASE}
+        responses = (
+            self._services.instruments.shares(InstrumentsRequest(**request)),
+            self._services.instruments.etfs(InstrumentsRequest(**request)),
         )
+        items = [
+            item
+            for response in responses
+            for item in response.instruments
+            if item.api_trade_available_flag and item.ticker and item.class_code
+        ]
+        return sorted((_to_instrument(item) for item in items), key=lambda item: item.instrument_id)
 
     def get_recent_candles(
         self, instrument_id: str, interval: timedelta, count: int, to: datetime
@@ -358,6 +365,20 @@ class TBankAPI:
     def list_accounts(self) -> list[BrokerAccount]:
         response = self._services.users.get_accounts()
         return [to_account(item) for item in response.accounts]
+
+
+def _to_instrument(item: Any) -> InstrumentInfo:
+    return InstrumentInfo(
+        ticker=item.ticker,
+        class_code=item.class_code,
+        figi=item.figi,
+        name=item.name,
+        exchange=item.exchange,
+        lot=item.lot or 1,
+        min_price_increment=to_decimal(item.min_price_increment) or Decimal(0),
+        currency=item.currency,
+        api_trade_available=bool(item.api_trade_available_flag),
+    )
 
 
 def _filtered_news(items: dict[int, NewsItem], wanted: set[str]) -> list[NewsItem]:
