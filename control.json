@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "trading_enabled": false,
+  "trading_enabled": true,
   "instruments": null
 }
