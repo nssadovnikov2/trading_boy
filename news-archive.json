@@ -2,6 +2,76 @@
   "version": 1,
   "items": [
     {
+      "id": 110470907,
+      "time": "2026-12-25T14:05:06.907783+00:00",
+      "source": "vedomosti",
+      "title": "Минэнерго сообщило о вводе новых установок на НПЗ в России",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470924,
+      "time": "2026-12-25T14:04:50.055983+00:00",
+      "source": "tass",
+      "title": "МИНЮСТ РФ ВНЕС В РЕЕСТР ИНОАГЕНТОВ МЕДИАМЕНЕДЖЕРА ИЛЬЮ КРАСИЛЬЩИКА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470923,
+      "time": "2026-12-25T14:04:37.043179+00:00",
+      "source": "tass",
+      "title": "Доля индивидуальных предпринимателей среди бизнесов в РФ достигла 63% - исследование",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470898,
+      "time": "2026-12-25T14:04:01.671027+00:00",
+      "source": "vedomosti",
+      "title": "Саудовская Аравия ударила по крупнейшей солнечной электростанции Йемена",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470921,
+      "time": "2026-12-25T14:04:00.027167+00:00",
+      "source": "tass",
+      "title": "Цифровая зрелость экономики и госуправления РФ достигнет 64% - Чернышенко",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110470920,
       "time": "2026-12-25T14:03:04.459320+00:00",
       "source": "vedomosti",
@@ -145,20 +215,6 @@
       }
     },
     {
-      "id": 110470907,
-      "time": "2026-12-25T13:57:00.891606+00:00",
-      "source": "vedomosti",
-      "title": "Минэнерго сообщило о вводе новых установок на НПЗ в России",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
       "id": 110470906,
       "time": "2026-12-25T13:56:43.264012+00:00",
       "source": "eDisclosure",
@@ -202,20 +258,6 @@
       "instruments": [
         "KUZB_TQBR"
       ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470898,
-      "time": "2026-12-25T13:50:59.962204+00:00",
-      "source": "vedomosti",
-      "title": "Саудовская Аравия ударила по крупнейшей солнечной электростанции Йемена",
-      "summary": "",
-      "instruments": [],
       "priority": false,
       "sentiment": {
         "value": 0.0,
@@ -74392,48 +74434,6 @@
       "time": "2026-12-22T07:15:35.954825+00:00",
       "source": "interfax",
       "title": "ВЗГЛЯД: Фондовый рынок РФ пока остается уязвимым для новых продаж - \"Финам\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464738,
-      "time": "2026-12-22T07:15:13.976267+00:00",
-      "source": "interfax",
-      "title": "\"Казахстанская желдорога\" рассматривает вопрос о проведении IPO в 2027г",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464737,
-      "time": "2026-12-22T07:15:07.059986+00:00",
-      "source": "tass",
-      "title": "ПРАВКА: Данных об устойчивой передаче MERS между людьми нет - Роспотребнадзор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464736,
-      "time": "2026-12-22T07:14:52.303413+00:00",
-      "source": "tass",
-      "title": "Роспотребнадзор запросил у Китая данные о случаях заражения коронавирусом MERS",
       "summary": "",
       "instruments": [],
       "priority": false,
