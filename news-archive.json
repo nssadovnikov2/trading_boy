@@ -2,6 +2,627 @@
   "version": 1,
   "items": [
     {
+      "id": 110470979,
+      "time": "2026-12-25T14:36:26.020534+00:00",
+      "source": "tass",
+      "title": "ФИГУРАНТ ДЕЛА О ПОЖАРЕ ИЗ-ЗА УТЕЧКИ ГАЗА В СЫРОВАРНЕ В АДЫГЕЕ АРЕСТОВАН ДО 24 ФЕВРАЛЯ - СУ СК РФ ПО РЕГИОНУ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470978,
+      "time": "2026-12-25T14:36:10.018100+00:00",
+      "source": "tass",
+      "title": "ПУТИН ОБСУДИЛ С СОВБЕЗОМ СОВЕРШЕНСТВОВАНИЕ ВОЕННОГО ОБРАЗОВАНИЯ И ПОДГОТОВКИ ВОЕННЫХ КАДРОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470977,
+      "time": "2026-12-25T14:36:00.935700+00:00",
+      "source": "ria",
+      "title": "ПУТИН ОБСУДИЛ С ПОСТОЯННЫМИ ЧЛЕНАМИ СОВБЕЗА РФ СОВЕРШЕНСТВОВАНИЕ СИСТЕМЫ ПОДГОТОВКИ ВОЕННЫХ КАДРОВ В РОССИИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470976,
+      "time": "2026-12-25T14:34:50.791518+00:00",
+      "source": "tass",
+      "title": "Доходы бюджета Калининградской области превысят план на 4 млрд рублей",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470975,
+      "time": "2026-12-25T14:32:50.063070+00:00",
+      "source": "tass",
+      "title": "Тепло в дома Дудинки должны вернуть к концу 26 декабря - власти",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470974,
+      "time": "2026-12-25T14:31:12.525577+00:00",
+      "source": "interfax",
+      "title": "Каршеринг BelkaCar может прибегнуть к механизму добанкротной санации, который станет доступен с января",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470973,
+      "time": "2026-12-25T14:31:11.057796+00:00",
+      "source": "tass",
+      "title": "Режим повышенной готовности ввели в Новомосковске после обрушения в здании школы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470971,
+      "time": "2026-12-25T14:30:15.157565+00:00",
+      "source": "tass",
+      "title": "ЦБ ожидает снижения масштабов выбытия производственных мощностей в экономике РФ в 2027 г.",
+      "summary": "",
+      "instruments": [
+        "RBCM_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470969,
+      "time": "2026-12-25T14:30:02.142658+00:00",
+      "source": "tass",
+      "title": "Ремонтные бригады в Дудинке переведут на непрерывный график работы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470968,
+      "time": "2026-12-25T14:30:02.141730+00:00",
+      "source": "tass",
+      "title": "ЦБ РФ понизил курс доллара на 26-28 декабря до 81,9 руб., евро - до 87,6 руб.",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470966,
+      "time": "2026-12-25T14:28:12.052588+00:00",
+      "source": "tass",
+      "title": "В ФЕВРАЛЕ ЦБ, ВЕРОЯТНО, ОЦЕНИТ, ТРЕБУЕТСЯ ЛИ УЖЕСТОЧИТЬ ДЕНЕЖНО-КРЕДИТНУЮ ПОЛИТИКУ, ЧТОБЫ ВЕРНУТЬ ИНФЛЯЦИЮ К БОЛЕЕ НИЗКИМ ЗНАЧЕНИЯМ -ЗАБОТКИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470965,
+      "time": "2026-12-25T14:28:11.953665+00:00",
+      "source": "ria",
+      "title": "Дополнительные силы прибыли в Дудинку, где произошла коммунальная авария",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.6,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "прибыли",
+            0.6
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110470964,
+      "time": "2026-12-25T14:27:06.902660+00:00",
+      "source": "ria",
+      "title": "Медиаменеджер Красильщик внесен в реестр иноагентов в России",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470962,
+      "time": "2026-12-25T14:25:59.440157+00:00",
+      "source": "interfax",
+      "title": "ИТОГИ ГОДА: Хороший, плохой, злой - бюджет примеряет разные амплуа",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470961,
+      "time": "2026-12-25T14:24:35.985110+00:00",
+      "source": "ria",
+      "title": "Теплоснабжение во всех домах Дудинки планируют запустить к концу субботы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470960,
+      "time": "2026-12-25T14:24:25.139397+00:00",
+      "source": "interfax",
+      "title": "ЗАБОТКИН: ЦБ РФ В ФЕВРАЛЕ ОЦЕНИТ НЕОБХОДИМОСТЬ БОЛЬШЕЙ ЖЕСТКОСТИ ДЕНЕЖНО-КРЕДИТНОЙ ПОЛИТИКИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470958,
+      "time": "2026-12-25T14:22:45.931721+00:00",
+      "source": "ria",
+      "title": "Ремонтные бригады переведут на непрерывный график для восстановления тепла в Дудинке",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470957,
+      "time": "2026-12-25T14:21:45.982421+00:00",
+      "source": "ria",
+      "title": "ДОПОЛНИТЕЛЬНЫЕ СИЛЫ ПРИБЫЛИ В ДУДИНКУ, ГДЕ ПРОИЗОШЛА КОММУНАЛЬНАЯ АВАРИЯ, В НОЧНУЮ СМЕНУ ЗАСТУПЯТ 320 ЧЕЛОВЕК - ПРАВИТЕЛЬСТВО КРАСНОЯРСКОГО КРАЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.6,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "прибыли",
+            0.6
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110470956,
+      "time": "2026-12-25T14:21:35.875820+00:00",
+      "source": "ria",
+      "title": "ТЕПЛОСНАБЖЕНИЕ ВО ВСЕХ 126 МНОГОКВАРТИРНЫХ ДОМАХ ДУДИНКИ ПЛАНИРУЮТ ЗАПУСТИТЬ К КОНЦУ СУББОТЫ – ПРАВИТЕЛЬСТВО КРАСНОЯРСКОГО КРАЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470710,
+      "time": "2026-12-25T14:21:02.693624+00:00",
+      "source": "vedomosti",
+      "title": "Путин на встрече с членами кабмина подвел итоги года",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470954,
+      "time": "2026-12-25T14:19:35.896949+00:00",
+      "source": "ria",
+      "title": "РЕМОНТНЫЕ БРИГАДЫ ПЕРЕВЕДУТ НА НЕПРЕРЫВНЫЙ ГРАФИК РАБОТЫ ДЛЯ ВОССТАНОВЛЕНИЯ ТЕПЛОСНАБЖЕНИЯ В ДУДИНКЕ – ПРАВИТЕЛЬСТВО КРАСНОЯРСКОГО КРАЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470952,
+      "time": "2026-12-25T14:18:50.974258+00:00",
+      "source": "ria",
+      "title": "Официальный курс юаня с субботы - 12,24 руб, доллара - 81,90 руб, евро - 87,60 руб",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470950,
+      "time": "2026-12-25T14:17:58.935504+00:00",
+      "source": "ria",
+      "title": "ОФИЦИАЛЬНЫЙ КУРС ЮАНЯ С СУББОТЫ - 12,24 РУБ, ДОЛЛАРА - 81,90 РУБ, ЕВРО - 87,60 РУБ - ЦБ РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470947,
+      "time": "2026-12-25T14:16:03.540815+00:00",
+      "source": "interfax",
+      "title": "Официальные курсы валют Центрального Банка России с 26.12.2026",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470946,
+      "time": "2026-12-25T14:16:03.337319+00:00",
+      "source": "interfax",
+      "title": "ЦБ РФ С 26 ДЕКАБРЯ СНИЗИЛ ОФИЦИАЛЬНЫЙ КУРС ДОЛЛАРА США НА 14,18 КОП., ДО 81,9040 РУБ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470945,
+      "time": "2026-12-25T14:16:03.193755+00:00",
+      "source": "interfax",
+      "title": "ЦБ РФ С 26 ДЕКАБРЯ СНИЗИЛ ОФИЦИАЛЬНЫЙ КУРС ЕВРО НА 1,22 КОП., ДО 87,5963 РУБ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470944,
+      "time": "2026-12-25T14:16:03.116993+00:00",
+      "source": "interfax",
+      "title": "ЦБ РФ С 26 ДЕКАБРЯ СНИЗИЛ ОФИЦИАЛЬНЫЙ КУРС КИТАЙСКОГО ЮАНЯ НА 2,23 КОП., ДО 12,2364 РУБ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470943,
+      "time": "2026-12-25T14:16:02.797149+00:00",
+      "source": "interfax",
+      "title": "Официальные курсы ЦБ РФ с 26 декабря - 81,9040 руб./$1, 87,5963 руб./EUR1 и 12,2364 руб./CNY1",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470942,
+      "time": "2026-12-25T14:16:02.453244+00:00",
+      "source": "interfax",
+      "title": "ОФИЦИАЛЬНЫЕ КУРСЫ ЦБ РФ С 26 ДЕКАБРЯ - 81,9040 РУБ./$1 И 87,5963 РУБ./EUR1",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470941,
+      "time": "2026-12-25T14:15:35.142826+00:00",
+      "source": "tass",
+      "title": "ЦБ ИСХОДИТ ИЗ ТОГО, ЧТО МАСШТАБЫ ВЫБЫТИЯ МОЩНОСТЕЙ ИЗ ЭКОНОМИКИ РФ БУДУТ СОКРАЩАТЬСЯ - ЗАМПРЕД ЗАБОТКИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470940,
+      "time": "2026-12-25T14:15:35.142234+00:00",
+      "source": "tass",
+      "title": "Медиаменеджер Илья Красильщик включен в реестр иноагентов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470938,
+      "time": "2026-12-25T14:13:27.557207+00:00",
+      "source": "interfax",
+      "title": "Каршеринг BelkaCar может прибегнуть к механизму добанкротной санации, который станет доступен с января",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470937,
+      "time": "2026-12-25T14:13:09.075716+00:00",
+      "source": "tass",
+      "title": "Выставка \"100 лет Фотохронике ТАСС\" откроется в Центральном Доме журналиста",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470936,
+      "time": "2026-12-25T14:10:15.502935+00:00",
+      "source": "tass",
+      "title": "ООО \"АВРОРА\", СОЗДАННОЕ ПОЛИТИКОМ-ИНОАГЕНТОМ ЕКАТЕРИНОЙ ДУНЦОВОЙ, ВКЛЮЧЕНО В РЕЕСТР ИНОАГЕНТОВ - МИНЮСТ РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470935,
+      "time": "2026-12-25T14:09:52.836572+00:00",
+      "source": "interfax",
+      "title": "ЦБ частично ограничил привлечение инвестиций платформой \"ДжетЛенд\", потребовал сменить гендиректора",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.5,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "инвестиций",
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110470930,
+      "time": "2026-12-25T14:08:58.315440+00:00",
+      "source": "vedomosti",
+      "title": "Анкара отметила подвижки в переговорах с США по F-35 и С-400",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470933,
+      "time": "2026-12-25T14:08:48.780798+00:00",
+      "source": "interfax",
+      "title": "Птицефабрика \"Павловская\" 29 декабря начнет размещение дебютного флоатера объемом до 300 млн руб",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470932,
+      "time": "2026-12-25T14:08:37.947695+00:00",
+      "source": "ria",
+      "title": "Медиаменеджер Красильщик внесен в реестр иноагентов в России",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470920,
+      "time": "2026-12-25T14:07:13.763215+00:00",
+      "source": "vedomosti",
+      "title": "МИД Финляндии вызвал посла России из-за залета летательного аппарата",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470913,
+      "time": "2026-12-25T14:06:08.368246+00:00",
+      "source": "vedomosti",
+      "title": "ФАС: в 2026 году возбуждено 77 дел о нарушениях на топливном рынке",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470928,
+      "time": "2026-12-25T14:05:53.716488+00:00",
+      "source": "interfax",
+      "title": "Акрон рассчитывает в январе получить первый товарный калий на Талицком ГОКе",
+      "summary": "",
+      "instruments": [
+        "AKRN_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470927,
+      "time": "2026-12-25T14:05:36.054223+00:00",
+      "source": "tass",
+      "title": "ЖУРНАЛИСТКА ЕКАТЕРИНА ФОМИНА ВНЕСЕНА В РЕЕСТР ИНОАГЕНТОВ - МИНЮСТ РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110470926,
+      "time": "2026-12-25T14:05:33.682545+00:00",
+      "source": "interfax",
+      "title": "ВЗГЛЯД: Вероятна консолидация индекса RGBI вблизи 109,5п на следующей неделе - ПСБ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110470907,
       "time": "2026-12-25T14:05:06.907783+00:00",
       "source": "vedomosti",
@@ -62,20 +683,6 @@
       "time": "2026-12-25T14:04:00.027167+00:00",
       "source": "tass",
       "title": "Цифровая зрелость экономики и госуправления РФ достигнет 64% - Чернышенко",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470920,
-      "time": "2026-12-25T14:03:04.459320+00:00",
-      "source": "vedomosti",
-      "title": "МИД Финляндии вызвал посла России из-за залета летательного аппарата",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -163,20 +770,6 @@
       "time": "2026-12-25T14:01:00.437970+00:00",
       "source": "tass",
       "title": "Около 75 тонн конфет приготовили для гостей Новогодней елки в Кремле",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470913,
-      "time": "2026-12-25T14:00:51.148508+00:00",
-      "source": "vedomosti",
-      "title": "ФАС: в 2026 году возбуждено 77 дел о нарушениях на топливном рынке",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -1337,20 +1930,6 @@
       "time": "2026-12-25T13:00:56.067183+00:00",
       "source": "tass",
       "title": "Взрыв газа произошел в жилом доме в Нижегородской области, пострадали 3 человека",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470710,
-      "time": "2026-12-25T13:00:13.377300+00:00",
-      "source": "vedomosti",
-      "title": "Путин на встрече с членами кабмина подвел итоги года",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -73837,603 +74416,6 @@
       "time": "2026-12-22T07:46:17.150281+00:00",
       "source": "tass",
       "title": "ПРАВКА: Оборудование для отопления объектов отправят самолетом в Дудинку",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464787,
-      "time": "2026-12-22T07:46:07.038369+00:00",
-      "source": "tass",
-      "title": "Лантратова рассчитывает на гуманитарную миссию в Алешки в новогодние праздники",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464786,
-      "time": "2026-12-22T07:44:50.799307+00:00",
-      "source": "interfax",
-      "title": "Структура ЛУКОЙЛа победила в аукционе на участок Юильский-6 в ХМАО",
-      "summary": "",
-      "instruments": [
-        "LKOH_TQBR",
-        "SNGS_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464785,
-      "time": "2026-12-22T07:44:28.029117+00:00",
-      "source": "tass",
-      "title": "Оборудования для отопления объектов отправят самолетом в Дудинку",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464784,
-      "time": "2026-12-22T07:44:09.260887+00:00",
-      "source": "tass",
-      "title": "Товарооборот РФ и КНР в 2026 году вновь достигнет исторического максимума - МИД Китая",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464781,
-      "time": "2026-12-22T07:41:59.018256+00:00",
-      "source": "tass",
-      "title": "ПРАВКА: В \"Сбере\" ожидают, что ключевая ставка опустится до однозначной не раньше конца 2028 г.",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464780,
-      "time": "2026-12-22T07:40:53.060754+00:00",
-      "source": "tass",
-      "title": "ГУМАНИТАРНУЮ КОЛОННУ МОГУТ НАПРАВИТЬ В АЛЕШКИ В НОВОГОДНИЕ И РОЖДЕСТВЕНСКИЕ ПРАЗДНИКИ - ЛАНТРАТОВА",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464779,
-      "time": "2026-12-22T07:40:31.345182+00:00",
-      "source": "interfax",
-      "title": "Оптимизация затрат позволила ПАО \"Ламбумиз\" снизить стоимость инвестпроекта на 15%, до 1,8 млрд рублей",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464777,
-      "time": "2026-12-22T07:38:54.103707+00:00",
-      "source": "tass",
-      "title": "В \"Сбере\" ожидают, что ключевая става опустится до однозначной не раньше конца 2028 г.",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464778,
-      "time": "2026-12-22T07:38:54.103302+00:00",
-      "source": "tass",
-      "title": "Два ПВР на 600 человек открыли в Дудинке, где из-за аварии было отключено отопление и свет",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464776,
-      "time": "2026-12-22T07:38:38.927215+00:00",
-      "source": "interfax",
-      "title": "Танкер подвергся удару у берегов Ирака - UKMTO",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464775,
-      "time": "2026-12-22T07:37:31.976310+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание совета директоров МКПАО «Лента» проведено 21.12.2026 г.",
-      "summary": "17 декабря 2026 года состоялось заседание совета директоров (наблюдательного совета) Международной компании публичное акционерное общество «Лента». Повестка дня включала отчет Председателя Комитета Совета директоров по операционной деятельности и капитальным затратам, а также обсуждение позиций компании при голосовании в подконтрольных юридических лицах.",
-      "instruments": [
-        "LENT_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464774,
-      "time": "2026-12-22T07:37:11.020112+00:00",
-      "source": "tass",
-      "title": "ИНТЕРВЬЮ: ЦБ и НСПК внедрили обмен риск-индикаторами к подозрительным операциям в СБП",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464773,
-      "time": "2026-12-22T07:36:56.052913+00:00",
-      "source": "tass",
-      "title": "ФАС выдала предупреждение Nordwind Airlines из-за необоснованной разницы цен на билеты",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464772,
-      "time": "2026-12-22T07:35:59.842659+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: Длинные ОФЗ с доходностью около 18% интересны для спекулятивных покупок - ПСБ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464771,
-      "time": "2026-12-22T07:35:07.248256+00:00",
-      "source": "tass",
-      "title": "Российский турпоток в Черногорию полностью не прекратился - эксперт Мурадян",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464770,
-      "time": "2026-12-22T07:35:07.247663+00:00",
-      "source": "tass",
-      "title": "Yandex Ads планирует утроить объем рекламы китайских компаний в 2027 году - издание",
-      "summary": "",
-      "instruments": [
-        "YDEX_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464769,
-      "time": "2026-12-22T07:34:08.641011+00:00",
-      "source": "interfax",
-      "title": "РусГидро ввела в эксплуатацию первый энергоблок II очереди Якутской ГРЭС-2 - Минэнерго",
-      "summary": "",
-      "instruments": [
-        "HYDR_TQBR",
-        "ENPG_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464768,
-      "time": "2026-12-22T07:33:07.063885+00:00",
-      "source": "tass",
-      "title": "В Сирии восстановили нефтепровод к порту Банияс, не работавший более 10 лет",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464767,
-      "time": "2026-12-22T07:32:09.092890+00:00",
-      "source": "tass",
-      "title": "ИНТЕРВЬЮ: ЦБ и НСПК внедрили обмен риск-индикаторами к подозрительным операциям в СБП",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464764,
-      "time": "2026-12-22T07:31:09.059937+00:00",
-      "source": "tass",
-      "title": "Несколько новых энергообъектов в России запущены в эксплуатацию в День энергетика",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464763,
-      "time": "2026-12-22T07:30:07.068365+00:00",
-      "source": "tass",
-      "title": "ФАС выдала предупреждение Nordwind Airlines из-за необоснованной разницы цен на билеты",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464762,
-      "time": "2026-12-22T07:30:00.504630+00:00",
-      "source": "interfax",
-      "title": "ЦБ РФ с 11 января планирует открыть раздел с новым форматом раскрытия структуры собственности финорганизаций",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464760,
-      "time": "2026-12-22T07:29:06.567239+00:00",
-      "source": "tass",
-      "title": "Треть владельцев российских авто планируют ездить на них 3-5 лет после покупки - опрос",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464758,
-      "time": "2026-12-22T07:27:09.079660+00:00",
-      "source": "tass",
-      "title": "БАНК РОССИИ СОВМЕСТНО С НСПК РАЗРАБОТАЛ И ВНЕДРИЛ МЕХАНИЗМ ОБМЕНА РИСК-ИНДИКАТОРАМИ В ОТНОШЕНИИ ПОДОЗРИТЕЛЬНЫХ ОПЕРАЦИЙ В СБП - ЗАМПРЕД ЦБ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464757,
-      "time": "2026-12-22T07:26:51.249481+00:00",
-      "source": "interfax",
-      "title": "Судам следует сообщать в следственные органы о нарушениях арбитражных управляющих - пленум ВС РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464755,
-      "time": "2026-12-22T07:26:03.029916+00:00",
-      "source": "ria",
-      "title": "Суд в Таиланде приговорил убийц россиян Назимовых к смертной казни",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464754,
-      "time": "2026-12-22T07:24:08.056093+00:00",
-      "source": "tass",
-      "title": "Товарооборот РФ и КНР в 2026 году вновь достигнет исторического максимума - МИД Китая",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464752,
-      "time": "2026-12-22T07:23:14.639248+00:00",
-      "source": "ria",
-      "title": "Роспотребнадзор: в России есть тест-системы для выявления вируса MERS-CoV",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464751,
-      "time": "2026-12-22T07:22:20.030883+00:00",
-      "source": "tass",
-      "title": "Режим ЧС введен в Дудинке, где более 19 тыс. человек остались без тепла из-за аварии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464750,
-      "time": "2026-12-22T07:22:07.072593+00:00",
-      "source": "tass",
-      "title": "Amazon сертифицировала обновленный ИИ-комплекс для фургонов доставки",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464749,
-      "time": "2026-12-22T07:21:33.416786+00:00",
-      "source": "interfax",
-      "title": "Чистая прибыль \"ДОМ.РФ\" по МСФО за 11 месяцев выросла на 36%, до 107,1 млрд рублей",
-      "summary": "",
-      "instruments": [
-        "DOMRF_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 2.4,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "чистая прибыль",
-            1.4
-          ],
-          [
-            "выросла",
-            1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110464748,
-      "time": "2026-12-22T07:21:07.026590+00:00",
-      "source": "tass",
-      "title": "Специфических лекарств и лицензированных вакцин против MERS нет - Роспотребнадзор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464747,
-      "time": "2026-12-22T07:19:59.005261+00:00",
-      "source": "tass",
-      "title": "ТОВАРООБОРОТ МЕЖДУ РОССИЕЙ И КИТАЕМ В 2026 ГОДУ, ПО ПРОГНОЗАМ, ВНОВЬ ДОСТИГНЕТ ИСТОРИЧЕСКОГО МАКСИМУМА - МИД КНР",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464746,
-      "time": "2026-12-22T07:19:46.328327+00:00",
-      "source": "ria",
-      "title": "Случаи заболевания MERS не зарегистрированы в РФ - Роспотребнадзор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464745,
-      "time": "2026-12-22T07:19:24.377471+00:00",
-      "source": "interfax",
-      "title": "США проводят военные учения возле Кубы",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464744,
-      "time": "2026-12-22T07:18:42.830536+00:00",
-      "source": "interfax",
-      "title": "Южная Корея повысила прогнозы роста ВВП и инфляции на 2026 и 2027 годы",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.8,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "роста",
-            0.8
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110464743,
-      "time": "2026-12-22T07:17:54.046830+00:00",
-      "source": "tass",
-      "title": "СПЕЦИФИЧЕСКИХ ЛЕКАРСТВ И ЛИЦЕНЗИРОВАННЫХ ВАКЦИН ПРОТИВ КОРОНАВИРУСА MERS В НАСТОЯЩЕЕ ВРЕМЯ НЕ СУЩЕСТВУЕТ - РОСПОТРЕБНАДЗОР",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464741,
-      "time": "2026-12-22T07:17:26.942025+00:00",
-      "source": "ria",
-      "title": "Роспотребнадзор направил Китаю запрос для оценки возможных рисков из-за случаев MERS-CoV",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110464740,
-      "time": "2026-12-22T07:16:26.322057+00:00",
-      "source": "eDisclosure",
-      "title": "Рост продаж на 43% и инвестиции: ПАО «Ламбумиз» укрепляет позиции на рынке упаковки для молочной продукции",
-      "summary": "ПАО «Ламбумиз» сообщило о росте продаж основной продукции — неасептической картонной упаковки Gable Top для молока и молочной продукции на 43% в 4 квартале 2026 года по сравнению с аналогичным периодом 2025 года. Это связано с перераспределением заказов после приостановки производства одним из ключевых конкурентов. Компания планирует сохранять высокие объемы продаж в 2027 году и оптимизировать инвестиционную программу, сократив затраты на 15% до 1,8 млрд рублей. Также ПАО «Ламбумиз» планирует запуск асептического производства в 2027 году, что позволит расширить ассортимент и улучшить рентабельность бизнеса.",
-      "instruments": [
-        "LMBZ_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 1.3,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "рост",
-            0.8
-          ],
-          [
-            "инвестиции",
-            0.5
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110464739,
-      "time": "2026-12-22T07:15:35.954825+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: Фондовый рынок РФ пока остается уязвимым для новых продаж - \"Финам\"",
       "summary": "",
       "instruments": [],
       "priority": false,

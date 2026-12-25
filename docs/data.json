@@ -1,7 +1,7 @@
 {
   "bot": "trading_boy",
   "version": "0.4.0",
-  "updated_at": "2026-12-25T14:05:27.557228+00:00",
+  "updated_at": "2026-12-25T14:36:34.175547+00:00",
   "mode": "sandbox",
   "mode_title": "ПЕСОЧНИЦА — виртуальные деньги",
   "account_id": "5af90e50-f73f-430d-b53d-0634cebbce72",
@@ -15,7 +15,7 @@
   },
   "portfolio": {
     "total": {
-      "value": "100003.803095",
+      "value": "100002.973095",
       "currency": "RUB"
     },
     "cash": [
