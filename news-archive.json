@@ -2,6 +2,538 @@
   "version": 1,
   "items": [
     {
+      "id": 110471261,
+      "time": "2026-12-26T00:58:44.357804+00:00",
+      "source": "interfax",
+      "title": "Аэропорты Волгограда, Саратова и Пензы приостановили работу - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471260,
+      "time": "2026-12-26T00:57:43.141796+00:00",
+      "source": "tass",
+      "title": "Аэропорты Волгограда, Саратова и Пензы приостановили работу",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471259,
+      "time": "2026-12-26T00:55:16.009323+00:00",
+      "source": "ria",
+      "title": "Роспотребнадзор не видит рисков появления коронавируса MERS в России - Попова",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471258,
+      "time": "2026-12-26T00:55:03.152620+00:00",
+      "source": "ria",
+      "title": "РОСПОТРЕБНАДЗОР НЕ ВИДИТ РИСКОВ ПОЯВЛЕНИЯ КОРОНАВИРУСА MERS В РОССИИ, КИТАЙ ДЕЛАЕТ ВСЕ ДЛЯ НЕДОПУЩЕНИЯ РАСПРОСТРАНЕНИЯ ИНФЕКЦИИ - ПОПОВА РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471257,
+      "time": "2026-12-26T00:34:02.122235+00:00",
+      "source": "ria",
+      "title": "Россиянин Ферапонтов будет курировать вопросы мирного атома в МАГАТЭ - Ульянов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471256,
+      "time": "2026-12-26T00:32:03.101267+00:00",
+      "source": "ria",
+      "title": "РОССИЯНИН ФЕРАПОНТОВ, НАЗНАЧЕННЫЙ НА ПОСТ ЗАМЕСТИТЕЛЯ ГЕНДИРЕКТОРА МАГАТЭ, БУДЕТ КУРИРОВАТЬ ВОПРОСЫ МИРНОГО АТОМА – УЛЬЯНОВ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471255,
+      "time": "2026-12-26T00:27:02.141135+00:00",
+      "source": "ria",
+      "title": "Долг бывшего мужа блогера Лерчек уменьшился на 130 млн руб",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471254,
+      "time": "2026-12-26T00:08:01.377244+00:00",
+      "source": "interfax",
+      "title": "В аэропорту Тамбова введены временные ограничения - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471253,
+      "time": "2026-12-26T00:07:31.560691+00:00",
+      "source": "tass",
+      "title": "Аэропорт Тамбова приостановил прием и выпуск воздушных судов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471252,
+      "time": "2026-12-25T23:49:04.060786+00:00",
+      "source": "ria",
+      "title": "В МИД рассказали о реакции Москвы на планы ФРГ передавать Киеву разведданные",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471251,
+      "time": "2026-12-25T23:47:03.015209+00:00",
+      "source": "ria",
+      "title": "РФ ПРИМЕТ НЕОБХОДИМЫЕ МЕРЫ РЕАГИРОВАНИЯ ПРИ МАЛЕЙШЕЙ УГРОЗЕ ДЛЯ БЕЗОПАСНОСТИ - МИД РФ РИА НОВОСТИ В СВЯЗИ С ПЛАНАМИ ФРГ О ПЕРЕДАЧЕ КИЕВУ РАЗВЕДДАННЫХ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471250,
+      "time": "2026-12-25T23:00:30.180992+00:00",
+      "source": "tass",
+      "title": "Число ликвидаций бизнеса в России выросло на 14,4% за 11 месяцев - исследование",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471249,
+      "time": "2026-12-25T22:39:57.029804+00:00",
+      "source": "tass",
+      "title": "Вступление в ЕС не является приоритетом для Сербии - кандидат в премьеры Шошкич",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471248,
+      "time": "2026-12-25T22:32:03.003698+00:00",
+      "source": "ria",
+      "title": "Защита россиянина на Бали подаст апелляцию в случае смертного приговора",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471247,
+      "time": "2026-12-25T22:30:43.509423+00:00",
+      "source": "interfax",
+      "title": "Транскам в Северной Осетии закрыли для всех видов транспорта",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471246,
+      "time": "2026-12-25T22:30:43.189259+00:00",
+      "source": "tass",
+      "title": "КАНДИДАТ В ПРЕМЬЕРЫ СЕРБИИ ОТ \"СТУДЕНЧЕСКОГО СПИСКА\" ШОШКИЧ ЗАЯВИЛ, ЧТО ВСТУПЛЕНИЕ В ЕС НЕ ЯВЛЯЕТСЯ ПРИОРИТЕТОМ ДЛЯ СТРАНЫ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471245,
+      "time": "2026-12-25T22:30:02.069382+00:00",
+      "source": "ria",
+      "title": "ЗАЩИТА ПОДАСТ АПЕЛЛЯЦИЮ, ЕСЛИ СУД НА БАЛИ ПРИГОВОРИТ РОССИЯНИНА К СМЕРТНОЙ КАЗНИ, СООБЩИЛ РИА НОВОСТИ АДВОКАТ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471244,
+      "time": "2026-12-25T22:08:02.037186+00:00",
+      "source": "ria",
+      "title": "Судьба иранского урана после ударов США и Израиля неизвестна - Ульянов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471243,
+      "time": "2026-12-25T22:06:12.214699+00:00",
+      "source": "interfax",
+      "title": "РФ готова построить в Киргизии АЭС малой мощности - посол",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471242,
+      "time": "2026-12-25T22:06:02.056993+00:00",
+      "source": "ria",
+      "title": "ПОЛНОЙ ИНФОРМАЦИИ О ТОМ, ЧТО СТАЛО С ИРАНСКИМИ ЗАПАСАМИ ОБОГАЩЕННОГО УРАНА ПОСЛЕ УДАРОВ США И ИЗРАИЛЯ, НЕТ – УЛЬЯНОВ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471241,
+      "time": "2026-12-25T22:05:22.497349+00:00",
+      "source": "vedomosti",
+      "title": "Два нефтяных танкера загорелись в Ормузском проливе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471240,
+      "time": "2026-12-25T22:01:43.663760+00:00",
+      "source": "interfax",
+      "title": "Число обесточенных из-за энергоаварий населенных пунктов в Дагестане достигло 42 - МЧС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471239,
+      "time": "2026-12-25T21:52:14.707678+00:00",
+      "source": "interfax",
+      "title": "Финляндия заявляет о нарушении ее воздушного пространства, предположительно, российским военным самолетом",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471238,
+      "time": "2026-12-25T21:40:01.888841+00:00",
+      "source": "interfax",
+      "title": "Астронавты в воскресенье выйдут в космос с борта МКС для продолжения ремонта ее системы терморегулирования",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471237,
+      "time": "2026-12-25T21:39:15.376155+00:00",
+      "source": "vedomosti",
+      "title": "Режим прекращения огня на католическое Рождество завершился",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471236,
+      "time": "2026-12-25T21:26:44.855774+00:00",
+      "source": "vedomosti",
+      "title": "Любимова вручила ордена коллективам Гнесинки и Дома Поленова",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471235,
+      "time": "2026-12-25T21:22:03.095176+00:00",
+      "source": "ria",
+      "title": "Адвокат назвал возможную дату приговора россиянину, которому грозит казнь на Бали",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471234,
+      "time": "2026-12-25T21:20:02.044260+00:00",
+      "source": "ria",
+      "title": "ПРИГОВОР РОССИЯНИНУ, КОТОРОМУ ГРОЗИТ КАЗНЬ НА БАЛИ, МОГУТ ОГЛАСИТЬ 9 ЯНВАРЯ, СООБЩИЛ РИА НОВОСТИ АДВОКАТ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471233,
+      "time": "2026-12-25T21:09:52.136703+00:00",
+      "source": "vedomosti",
+      "title": "В Москве задержан находившийся в розыске Грузии криминальный авторитет",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471232,
+      "time": "2026-12-25T21:01:32.202325+00:00",
+      "source": "tass",
+      "title": "Завершился объявленный президентом РФ режим прекращения огня на католическое Рождество",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471231,
+      "time": "2026-12-25T21:01:04.635947+00:00",
+      "source": "interfax",
+      "title": "Два человека стали жертвами ДТП с участием автобуса под Воронежем",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471230,
+      "time": "2026-12-25T21:00:02.261407+00:00",
+      "source": "interfax",
+      "title": "Бюллетень (выходит ежедневно)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471229,
+      "time": "2026-12-25T21:00:02.016098+00:00",
+      "source": "interfax",
+      "title": "Бюллетень (выходит ежедневно)",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471228,
+      "time": "2026-12-25T20:58:21.142119+00:00",
+      "source": "interfax",
+      "title": "ВМС Ирана сообщили о подрыве еще двух танкеров в Ормузском проливе - СМИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471227,
+      "time": "2026-12-25T20:53:42.482327+00:00",
+      "source": "vedomosti",
+      "title": "На АЭС «Руппур» медобследование прошли около 8000 работников",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471226,
+      "time": "2026-12-25T20:49:24.148589+00:00",
+      "source": "tass",
+      "title": "Неблагоприятные погодные условия могли стать одной из причин ДТП с автобусом под Воронежем",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471225,
+      "time": "2026-12-25T20:31:00.713094+00:00",
+      "source": "vedomosti",
+      "title": "Правительство РФ установило размер «дальневосточной надбавки» на 2027 год",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110471224,
+      "time": "2026-12-25T20:28:22.167652+00:00",
+      "source": "tass",
+      "title": "Два человека погибли, еще двое пострадали в массовом ДТП в Воронежской области",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110471223,
       "time": "2026-12-25T20:22:56.210699+00:00",
       "source": "tass",
@@ -73888,563 +74420,6 @@
       "time": "2026-12-22T10:33:49.900634+00:00",
       "source": "interfax",
       "title": "Добыча природного газа в Норвегии в ноябре сократилась на 3,2% г/г, нефти - на 8,9%",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465121,
-      "time": "2026-12-22T10:32:42.548548+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: ЦБ РФ может вернуться к снижению ставки во 2П27 - УК \"Первая\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465119,
-      "time": "2026-12-22T10:32:12.090128+00:00",
-      "source": "tass",
-      "title": "Зеленский сообщил, что новым послом Украины в США станет Алексей Гавриш",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465118,
-      "time": "2026-12-22T10:32:09.691183+00:00",
-      "source": "interfax",
-      "title": "Камчатский край установил финальный ориентир спреда к КС по флоатеру объемом до 2 млрд руб. на уровне 250 б.п.",
-      "summary": "",
-      "instruments": [
-        "SVCB_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465117,
-      "time": "2026-12-22T10:31:31.713197+00:00",
-      "source": "interfax",
-      "title": "Банки на аукционе недельного репо ЦБ РФ привлекли 5,1 трлн рублей",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465116,
-      "time": "2026-12-22T10:30:05.137065+00:00",
-      "source": "tass",
-      "title": "Новым послом Украины в Великобритании станет Андрей Яневский",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465115,
-      "time": "2026-12-22T10:29:41.002744+00:00",
-      "source": "interfax",
-      "title": "Госдума приняла закон об уголовной ответственности за незаконный майнинг криптовалют",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465114,
-      "time": "2026-12-22T10:28:13.063010+00:00",
-      "source": "tass",
-      "title": "Стоимость золота опускалась ниже $3 600 за тройскую унцию впервые с 1 декабря",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465112,
-      "time": "2026-12-22T10:26:55.225204+00:00",
-      "source": "interfax",
-      "title": "Газовоз попал под обстрел у берегов ОАЭ - UKMTO",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465111,
-      "time": "2026-12-22T10:26:32.099571+00:00",
-      "source": "tass",
-      "title": "Суд в Коми приговорил бывшего вице-премьера Виноградова к 12 годам колонии за взятки",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465109,
-      "time": "2026-12-22T10:26:14.072751+00:00",
-      "source": "tass",
-      "title": "Железнодорожные грузоперевозки между РФ и Узбекистаном выросли за 11 мес на 8,3%",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 1.0,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "выросли",
-            1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110465108,
-      "time": "2026-12-22T10:25:35.940372+00:00",
-      "source": "ria",
-      "title": "Биржевая цена золота опустилась ниже $3600 за тройскую унцию - впервые со 2 декабря",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465107,
-      "time": "2026-12-22T10:25:20.039571+00:00",
-      "source": "tass",
-      "title": "ПРАВКА: ВС РФ взяли под контроль Старокасьяновское Днепропетровской области - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465106,
-      "time": "2026-12-22T10:25:12.024667+00:00",
-      "source": "tass",
-      "title": "ЗЕЛЕНСКИЙ СООБЩИЛ, ЧТО ПРЕДЛОЖИЛ ОСВОБОЖДЕННЫЙ ЗАЛУЖНЫМ ПОСТ ПОСЛА В ВЕЛИКОБРИТАНИИ ДЕЙСТВУЮЩЕМУ ПОСЛУ В ДАНИИ АНДРЕЮ ЯНЕВСКОМУ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465105,
-      "time": "2026-12-22T10:23:51.061724+00:00",
-      "source": "interfax",
-      "title": "Московская область может в 2027г разместить облигации на 40 млрд руб.",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465103,
-      "time": "2026-12-22T10:22:12.025901+00:00",
-      "source": "tass",
-      "title": "Госдума приняла закон о штрафах за нарушение законодательства о майнинге",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465102,
-      "time": "2026-12-22T10:21:29.294031+00:00",
-      "source": "tass",
-      "title": "Портовым предприятиям Ростовской области отменили в 2027 г. оплату ряда налогов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465101,
-      "time": "2026-12-22T10:21:28.030529+00:00",
-      "source": "tass",
-      "title": "СТОИМОСТЬ ФЬЮЧЕРСА НА ЗОЛОТО ОПУСТИЛАСЬ НИЖЕ $3 600 ЗА ТРОЙСКУЮ УНЦИЮ ВПЕРВЫЕ С 1 ДЕКАБРЯ 2026 ГОДА - ДАННЫЕ COMEX",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465099,
-      "time": "2026-12-22T10:20:58.091125+00:00",
-      "source": "tass",
-      "title": "ГД приняла закон о лишении свободы до 5 лет за незаконный майнинг",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465097,
-      "time": "2026-12-22T10:20:20.137083+00:00",
-      "source": "tass",
-      "title": "ЛДПР предложила компенсировать предприятиям ТЭК часть расходов на наставничество",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465098,
-      "time": "2026-12-22T10:20:20.136299+00:00",
-      "source": "tass",
-      "title": "ГОСДУМА ПРИНЯЛА ЗАКОН О ЛИШЕНИИ СВОБОДЫ ДО 5 ЛЕТ ЗА НЕЗАКОННЫЙ МАЙНИНГ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465096,
-      "time": "2026-12-22T10:20:12.036686+00:00",
-      "source": "tass",
-      "title": "Госдума приняла закон о штрафах за нарушение законодательства о майнинге",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465095,
-      "time": "2026-12-22T10:19:52.894318+00:00",
-      "source": "ria",
-      "title": "БИРЖЕВАЯ ЦЕНА НА ЗОЛОТО ОПУСТИЛАСЬ НИЖЕ $3600 ЗА ТРОЙСКУЮ УНЦИЮ ВПЕРВЫЕ СО 2 ДЕКАБРЯ - ДАННЫЕ ТОРГОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465092,
-      "time": "2026-12-22T10:19:03.103261+00:00",
-      "source": "ria",
-      "title": "Глава Минвостокразвития Алексей Чекунков утвердил план северного завоза на 2027 год",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465091,
-      "time": "2026-12-22T10:18:20.946596+00:00",
-      "source": "interfax",
-      "title": "Владимир Чистюхин покидает Банк России",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465090,
-      "time": "2026-12-22T10:18:18.067467+00:00",
-      "source": "tass",
-      "title": "ГД приняла закон о продлении \"дальневосточной надбавки\" на рынке электроэнергетики",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465089,
-      "time": "2026-12-22T10:17:59.537238+00:00",
-      "source": "interfax",
-      "title": "Госдума приняла закон о введении административных штрафов за нарушения при майнинге криптовалют",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -0.9,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "нарушения",
-            -0.9
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110465087,
-      "time": "2026-12-22T10:16:11.096656+00:00",
-      "source": "tass",
-      "title": "Размер кредита на новостройку в РФ вдвое превысил размер ипотеки на \"вторичке\" - \"Домклик\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465086,
-      "time": "2026-12-22T10:14:11.069008+00:00",
-      "source": "tass",
-      "title": "Сейм Литвы ввел налог на сверхприбыль в энергетике в размере 36%",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465085,
-      "time": "2026-12-22T10:13:21.258390+00:00",
-      "source": "interfax",
-      "title": "Акционеры Гемабанка утвердили дивиденды в 2,33 руб./акция за 9 месяцев 2026г",
-      "summary": "",
-      "instruments": [
-        "GEMA_TQBR",
-        "ABIO_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.6,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "дивиденды",
-            0.6
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110465084,
-      "time": "2026-12-22T10:13:01.117628+00:00",
-      "source": "tass",
-      "title": "Гендиректор Кольской ГМК погиб в ДТП в Мурманской области",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465083,
-      "time": "2026-12-22T10:12:51.887496+00:00",
-      "source": "interfax",
-      "title": "Госдума приняла закон о конвертации накопительной части пенсии в ПДС",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465081,
-      "time": "2026-12-22T10:11:11.141690+00:00",
-      "source": "tass",
-      "title": "Первый зампред ЦБ РФ Чистюхин покинет свой пост 25 января",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465080,
-      "time": "2026-12-22T10:10:25.136840+00:00",
-      "source": "tass",
-      "title": "Потанин спрогнозировал рост вклада ИИ в мировую экономику до более 10%",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.8,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "рост",
-            0.8
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110465078,
-      "time": "2026-12-22T10:10:06.038490+00:00",
-      "source": "tass",
-      "title": "Военный суд приговорил к 13 годам заочно экс-игрока \"Что? Где? Когда?\" Аскерова",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465076,
-      "time": "2026-12-22T10:08:48.942251+00:00",
-      "source": "ria",
-      "title": "Первый зампред ЦБ РФ Чистюхин покинет должность 25 января, продолжит карьеру вне ЦБ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465075,
-      "time": "2026-12-22T10:08:40.150899+00:00",
-      "source": "interfax",
-      "title": "Госдума приняла закон о штрафах для работодателей при уклонении от оформления трудового договора за каждого работника",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465073,
-      "time": "2026-12-22T10:07:31.702586+00:00",
-      "source": "interfax",
-      "title": "Владимир Чистюхин покидает Банк России",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110465072,
-      "time": "2026-12-22T10:07:27.092429+00:00",
-      "source": "tass",
-      "title": "ВОЕННЫЙ СУД ПРИГОВОРИЛ К 13 ГОДАМ ЗАОЧНО ЭКС-ИГРОКА \"ЧТО? ГДЕ? КОГДА?\" АСКЕРОВА ПО ДЕЛУ О ФЕЙКАХ И ТЕРРОРИЗМЕ - КОРР. ТАСС",
       "summary": "",
       "instruments": [],
       "priority": false,
