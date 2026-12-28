@@ -2,9 +2,9 @@
   "version": 1,
   "instruments": {
     "SBER_TQBR": {
-      "last_candle_time": "2026-12-28T06:00:00+00:00",
-      "last_signal": "BUY",
-      "last_action": "сигналы за пропущенные свечи взаимно погашены — без сделки",
+      "last_candle_time": "2026-12-28T14:00:00+00:00",
+      "last_signal": "SELL",
+      "last_action": "SELL 1: FILL",
       "orders": [
         {
           "candle_time": "2026-12-23T13:00:00+00:00",
@@ -14,6 +14,16 @@
           "requested_lots": 1,
           "executed_lots": 1,
           "executed_price": "273.81",
+          "status": "EXECUTION_REPORT_STATUS_FILL"
+        },
+        {
+          "candle_time": "2026-12-28T14:00:00+00:00",
+          "time": "2026-12-28T15:33:29+00:00",
+          "order_id": "f272c4b8-6d07-456a-9510-b50dcc41b694",
+          "side": "SELL",
+          "requested_lots": 1,
+          "executed_lots": 1,
+          "executed_price": "273.83",
           "status": "EXECUTION_REPORT_STATUS_FILL"
         }
       ]
