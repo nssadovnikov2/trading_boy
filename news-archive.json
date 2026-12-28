@@ -3,9 +3,51 @@
   "items": [
     {
       "id": 110474559,
-      "time": "2026-12-28T15:32:59.780080+00:00",
+      "time": "2026-12-28T15:34:25.633409+00:00",
       "source": "vedomosti",
       "title": "Президент Финляндии Стубб провел телефонный разговор с Путиным",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110474597,
+      "time": "2026-12-28T15:34:20.934273+00:00",
+      "source": "ria",
+      "title": "США могут \"дойти до конца\" в ситуации с Кубой - Трамп",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110474596,
+      "time": "2026-12-28T15:34:18.072400+00:00",
+      "source": "interfax",
+      "title": "Трамп заявляет, что у него нет дедлайнов для смены власти на Кубе",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110474594,
+      "time": "2026-12-28T15:33:57.962707+00:00",
+      "source": "ria",
+      "title": "Семейную налоговую выплату в 2026 г получили 1,5 млн родителей - Голикова",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -73711,48 +73753,6 @@
       "summary": "",
       "instruments": [],
       "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110468030,
-      "time": "2026-12-23T20:29:16.682494+00:00",
-      "source": "interfax",
-      "title": "Генассамблея ООН утвердила Поллард временным генсеком организации",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110468029,
-      "time": "2026-12-23T20:29:11.036568+00:00",
-      "source": "tass",
-      "title": "В РЕЗУЛЬТАТЕ АТАКИ НА РОСТОВСКУЮ ОБЛАСТЬ ЕСТЬ ПОСТРАДАВШИЕ, СООБЩИЛ ГУБЕРНАТОР",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110468028,
-      "time": "2026-12-23T20:26:14.036995+00:00",
-      "source": "tass",
-      "title": "Мирный житель пострадал из-за детонации дрона ВСУ в Белгородской области",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
       "sentiment": {
         "value": 0.0,
         "class": "NEUTRAL",
