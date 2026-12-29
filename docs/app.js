@@ -187,8 +187,36 @@ function renderCards() {
 
 /* ---------------------------------------------------------------- табы и график */
 
+// Вкладки идут за списком пульта сразу, а не за data.json: новый тикер появляется,
+// даже если робот ещё ни разу по нему не проходил (тогда график пустой, с пометкой).
+function tabInstruments() {
+  const data = state.data;
+  const list = PULT.live && PULT.control ? PULT.control.instruments : null;
+  if (!list) return data.instruments;
+  return list.map((id) => {
+    const known = data.instruments.find((item) => item.id === id);
+    if (known) return known;
+    const info = (data.available_instruments || []).find((item) => item.id === id) || {};
+    return {
+      id,
+      name: info.name || id,
+      figi: info.figi || null,
+      currency: info.currency || "",
+      lot: null,
+      pending: true,
+      last_candle_time: null,
+      last_signal: null,
+      last_action: "",
+      candles: [],
+      sma_fast: [],
+      sma_slow: [],
+      trades: [],
+    };
+  });
+}
+
 function renderTabs() {
-  const instruments = state.data.instruments;
+  const instruments = tabInstruments();
   if (!instruments.find((item) => item.id === state.tab)) {
     state.tab = instruments[0] ? instruments[0].id : null;
   }
@@ -210,10 +238,11 @@ function renderTabs() {
 }
 
 function renderInstrument() {
-  const instrument = state.data.instruments.find((item) => item.id === state.tab);
+  const instrument = tabInstruments().find((item) => item.id === state.tab);
   if (!instrument) return;
   const note = [];
-  note.push(`лот: ${instrument.lot}`);
+  if (instrument.pending) note.push("свечи появятся после первого прохода робота");
+  else note.push(`лот: ${instrument.lot}`);
   if (instrument.currency) note.push(`валюта: ${instrument.currency.toUpperCase()}`);
   if (instrument.last_signal) note.push(`последний сигнал: ${instrument.last_signal}`);
   if (instrument.last_action) note.push(instrument.last_action);
@@ -553,6 +582,8 @@ function renderPultControl() {
           const data = await pultFetch("/api/control", { instruments: remaining });
           PULT.control = data.control;
           renderPultControl();
+          renderTabs();
+          renderInstrument();
           pultNote(data.message);
         } catch (error) {
           pultNote(error.message, true);
@@ -636,6 +667,9 @@ function bindPult() {
       const data = await pultFetch("/api/control", { instruments: [...current, instrument.id] });
       PULT.control = data.control;
       renderPultControl();
+      state.tab = instrument.id;
+      renderTabs();
+      renderInstrument();
       pultNote(data.message);
       addInstrument.value = "";
     } catch (error) {
@@ -880,6 +914,8 @@ async function render() {
   renderInstrument();
   renderTrades();
   await initPult(); // от него зависит, показывать ли кнопки в позициях
+  renderTabs(); // список вкладок берётся из пульта, он известен только после initPult
+  renderInstrument();
   renderPositions();
   renderOrders();
   renderNews();
