@@ -2,6 +2,2143 @@
   "version": 1,
   "items": [
     {
+      "id": 110476706,
+      "time": "2026-12-29T22:03:10.017983+00:00",
+      "source": "tass",
+      "title": "ВС РФ в течение года сбили более 216 тыс. украинских БПЛА в ходе СВО - подсчеты ТАСС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476705,
+      "time": "2026-12-29T22:00:11.416857+00:00",
+      "source": "tass",
+      "title": "РОССИЙСКИЕ ВОЙСКА В ХОДЕ СВО В ПЕРИОД С 1 ЯНВАРЯ ПО 29 ДЕКАБРЯ 2026 ГОДА УНИЧТОЖИЛИ СВЫШЕ 216 ТЫС. БЕСПИЛОТНИКОВ ВСУ - ПОДСЧЕТЫ ТАСС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476704,
+      "time": "2026-12-29T22:00:10.021873+00:00",
+      "source": "interfax",
+      "title": "Аэропорт Уфы возобновил работу - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476703,
+      "time": "2026-12-29T21:59:35.882558+00:00",
+      "source": "ria",
+      "title": "Ограничения сняты в аэропорту Уфы - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476702,
+      "time": "2026-12-29T21:59:31.034080+00:00",
+      "source": "tass",
+      "title": "Аэропорт Уфы возобновил прием и выпуск воздушных судов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476701,
+      "time": "2026-12-29T21:58:47.902039+00:00",
+      "source": "ria",
+      "title": "ОГРАНИЧЕНИЯ НА ПРИЕМ И ВЫПУСК ВОЗДУШНЫХ СУДОВ СНЯТЫ В АЭРОПОРТУ УФЫ - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476700,
+      "time": "2026-12-29T21:56:21.063276+00:00",
+      "source": "tass",
+      "title": "Семь аэропортов в РФ возобновили прием и выпуск воздушных судов - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476699,
+      "time": "2026-12-29T21:55:11.914692+00:00",
+      "source": "ria",
+      "title": "Временные ограничения сняты в аэропорту Казани - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476698,
+      "time": "2026-12-29T21:53:53.418691+00:00",
+      "source": "interfax",
+      "title": "Временные ограничения сняты в семи аэропортах Поволжья - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476697,
+      "time": "2026-12-29T21:53:50.628630+00:00",
+      "source": "vedomosti",
+      "title": "Путин поздравил Ким Чен Ына с Новым годом",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476696,
+      "time": "2026-12-29T21:51:55.862827+00:00",
+      "source": "ria",
+      "title": "ВРЕМЕННЫЕ ОГРАНИЧЕНИЯ НА ПРИЕМ И ВЫПУСК ВОЗДУШНЫХ СУДОВ СНЯТЫ В АЭРОПОРТУ КАЗАНИ - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476695,
+      "time": "2026-12-29T21:51:55.015892+00:00",
+      "source": "tass",
+      "title": "ВРЕМЕННЫЕ ОГРАНИЧЕНИЯ ОТМЕНЕНЫ В АЭРОПОРТАХ САМАРЫ, БУГУЛЬМЫ, КАЗАНИ, КИРОВА, НИЖНЕКАМСКА, УЛЬЯНОВСКА, ЧЕБОКСАР - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476694,
+      "time": "2026-12-29T21:49:53.857125+00:00",
+      "source": "interfax",
+      "title": "ВМС Ирана сообщили о подрыве нефтяного танкера на мине в районе Ормузского пролива",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476693,
+      "time": "2026-12-29T21:48:02.885204+00:00",
+      "source": "ria",
+      "title": "Диалог России и США по стратегической стабильности востребован - Лавров",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476692,
+      "time": "2026-12-29T21:46:03.877616+00:00",
+      "source": "ria",
+      "title": "ДИАЛОГ РФ И США ПО СТРАТЕГИЧЕСКОЙ СТАБИЛЬНОСТИ ВОСТРЕБОВАН, НО ЕГО ВОЗОБНОВЛЕНИЕ НЕ МОЖЕТ РАССМАТРИВАТЬСЯ В ОТРЫВЕ ОТ РЕАЛИЙ - ЛАВРОВ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476691,
+      "time": "2026-12-29T21:43:01.913718+00:00",
+      "source": "ria",
+      "title": "Россияне на Кубе чувствуют себя в безопасности, дипучреждения работают - посол РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476690,
+      "time": "2026-12-29T21:42:43.969160+00:00",
+      "source": "vedomosti",
+      "title": "Лавров: США не отказались от посягательств на интересы России",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476689,
+      "time": "2026-12-29T21:41:50.883720+00:00",
+      "source": "ria",
+      "title": "Россия сделает все возможное для материальной поддержки Кубы - посол РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476688,
+      "time": "2026-12-29T21:35:57.355725+00:00",
+      "source": "vedomosti",
+      "title": "Маткапитал стал главным стимулом для рождения второго ребенка в России",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476687,
+      "time": "2026-12-29T21:35:55.340970+00:00",
+      "source": "vedomosti",
+      "title": "Общественная палата отменила продажу двигателя космического корабля «Буран»",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476686,
+      "time": "2026-12-29T21:35:54.882978+00:00",
+      "source": "ria",
+      "title": "Правительство Кубы контролирует ситуацию после удара США - посол РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476685,
+      "time": "2026-12-29T21:34:35.997164+00:00",
+      "source": "vedomosti",
+      "title": "Как блокада Ормузского пролива изменила мировую экономику",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476684,
+      "time": "2026-12-29T21:34:13.143358+00:00",
+      "source": "vedomosti",
+      "title": "Объем средств в ПДС не достиг поставленной президентом цели",
+      "summary": "",
+      "instruments": [
+        "VTBR_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476683,
+      "time": "2026-12-29T21:34:10.895919+00:00",
+      "source": "ria",
+      "title": "РОССИЯ СДЕЛАЕТ ВСЕ ВОЗМОЖНОЕ, ЧТОБЫ И ДАЛЬШЕ ПОДДЕРЖИВАТЬ КУБУ МАТЕРИАЛЬНО - ПОСОЛ РФ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476682,
+      "time": "2026-12-29T21:33:56.905995+00:00",
+      "source": "ria",
+      "title": "РОССИЯНЕ НА КУБЕ ЧУВСТВУЮТ СЕБЯ В БЕЗОПАСНОСТИ, ГЕНКОНСУЛЬСТВО РАБОТАЕТ В ОБЫЧНОМ РЕЖИМЕ - ПОСОЛ РФ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476681,
+      "time": "2026-12-29T21:33:54.405803+00:00",
+      "source": "vedomosti",
+      "title": "Страховщики ожидают роста тарифов на ДМС в 2027 году до 12%",
+      "summary": "",
+      "instruments": [
+        "SVCB_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.8,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "роста",
+            0.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110476680,
+      "time": "2026-12-29T21:33:43.915670+00:00",
+      "source": "ria",
+      "title": "ПРАВИТЕЛЬСТВО КУБЫ КОНТРОЛИРУЕТ СИТУАЦИЮ В СТРАНЕ ПОСЛЕ УДАРА США - ПОСОЛ РФ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476679,
+      "time": "2026-12-29T21:33:16.341206+00:00",
+      "source": "vedomosti",
+      "title": "Владельцы Русской медной компании купили Хабаровскую базу флота",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476678,
+      "time": "2026-12-29T21:33:11.493157+00:00",
+      "source": "vedomosti",
+      "title": "Здоровье купишь: объем сделок в частной медицине вырос до 43,2 млрд рублей",
+      "summary": "",
+      "instruments": [
+        "SBERP_TQBR",
+        "SBER_TQBR",
+        "MDMG_TQBR",
+        "GEMC_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 1.0,
+        "class": "POSITIVE",
+        "matched": [
+          [
+            "вырос",
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110476677,
+      "time": "2026-12-29T21:33:11.005923+00:00",
+      "source": "tass",
+      "title": "Годовые потери ВСУ убитыми и ранеными составили свыше 450 тыс. солдат - подсчеты ТАСС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476676,
+      "time": "2026-12-29T21:32:32.001594+00:00",
+      "source": "vedomosti",
+      "title": "Аренда жилья в городах-миллионниках за год подешевела почти на 3%",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476675,
+      "time": "2026-12-29T21:31:25.077288+00:00",
+      "source": "vedomosti",
+      "title": "Группа пайщиков попросила СК проверить управляющую компанию их фонда",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476674,
+      "time": "2026-12-29T21:31:06.268984+00:00",
+      "source": "vedomosti",
+      "title": "Как поведет себя Китай после ужесточения санкций США на экспорт чипов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -1.2,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "санкций",
+            -1.2
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110476673,
+      "time": "2026-12-29T21:30:50.529551+00:00",
+      "source": "vedomosti",
+      "title": "Что ждет страны ЕС на выборах в 2027 году",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476672,
+      "time": "2026-12-29T21:30:08.034060+00:00",
+      "source": "tass",
+      "title": "ВСУ ПОТЕРЯЛИ УБИТЫМИ И РАНЕНЫМИ БОЛЕЕ 450 ТЫС. СОЛДАТ В ПЕРИОД С 1 ЯНВАРЯ ПО 29 ДЕКАБРЯ 2026 ГОДА - ПОДСЧЕТЫ ТАСС",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476671,
+      "time": "2026-12-29T21:29:58.771509+00:00",
+      "source": "vedomosti",
+      "title": "Ведьмы, космос, банан: как весело и с пользой провести новогодние каникулы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476670,
+      "time": "2026-12-29T21:28:06.485889+00:00",
+      "source": "interfax",
+      "title": "Более 60 улиц Краснодара остались без света из-за аварии",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476669,
+      "time": "2026-12-29T21:25:30.877610+00:00",
+      "source": "ria",
+      "title": "Ким Чен Ын получил от Путина поздравление по случаю Нового года - ЦТАК",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476668,
+      "time": "2026-12-29T21:24:26.331595+00:00",
+      "source": "vedomosti",
+      "title": "Reuters: Мексика предложила убежище представителям властей Кубы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476667,
+      "time": "2026-12-29T21:19:34.932421+00:00",
+      "source": "ria",
+      "title": "КИМ ЧЕН ЫН ПОЛУЧИЛ ОТ ПУТИНА ПОЗДРАВЛЕНИЕ ПО СЛУЧАЮ НОВОГО ГОДА, В ТЕКСТЕ ПИСЬМА ВЫРАЖЕНО НАМЕРЕНИЕ ПРОДОЛЖИТЬ ТЕСНУЮ СОВМЕСТНУЮ РАБОТУ - ЦТАК",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476666,
+      "time": "2026-12-29T21:19:02.937958+00:00",
+      "source": "ria",
+      "title": "Лавров: пока не видим настроя США отказаться от посягательств на интересы безопасности РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476665,
+      "time": "2026-12-29T21:17:01.878235+00:00",
+      "source": "ria",
+      "title": "РОССИЯ ПОКА НЕ ВИДИТ, ЧТОБЫ США ОТКАЗАЛИСЬ ОТ ПОСЯГАТЕЛЬСТВ НА ИНТЕРЕСЫ БЕЗОПАСНОСТИ МОСКВЫ - ЛАВРОВ РИА НОВОСТИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476664,
+      "time": "2026-12-29T21:15:08.132170+00:00",
+      "source": "tass",
+      "title": "Провокации Кишинева и Киева против Приднестровья получат жесткий ответ - Галузин",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476663,
+      "time": "2026-12-29T21:14:23.157516+00:00",
+      "source": "tass",
+      "title": "Сняты ограничения работы аэропортов Пензы и Саратова",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476662,
+      "time": "2026-12-29T21:13:22.554024+00:00",
+      "source": "interfax",
+      "title": "Временные ограничения сняты в аэропортах Пензы и Саратова - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476661,
+      "time": "2026-12-29T21:08:32.091192+00:00",
+      "source": "vedomosti",
+      "title": "Президент США опубликовал фотографию с подписью «Трамп освобождает Кубу»",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476660,
+      "time": "2026-12-29T21:07:57.185132+00:00",
+      "source": "tass",
+      "title": "ПРОВОКАЦИИ КИШИНЕВА И КИЕВА ПРОТИВ ПРИДНЕСТРОВЬЯ ПОЛУЧАТ ЖЕСТКИЙ ОТВЕТ - ЗАМГЛАВЫ МИД РФ ГАЛУЗИН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476659,
+      "time": "2026-12-29T20:55:19.567327+00:00",
+      "source": "vedomosti",
+      "title": "Росавиация признала серьезными ЧП в аэропортах Калининграда и Архангельска",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476658,
+      "time": "2026-12-29T20:52:07.000998+00:00",
+      "source": "tass",
+      "title": "Аэропорт Перми приостановил прием и выпуск самолетов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476657,
+      "time": "2026-12-29T20:51:45.562600+00:00",
+      "source": "interfax",
+      "title": "Временные ограничения введены в аэропортах Ижевска, Кирова, Оренбурга и Уфы - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476656,
+      "time": "2026-12-29T20:50:54.009245+00:00",
+      "source": "tass",
+      "title": "Цена Brent на бирже ICE опустилась ниже $89 за баррель впервые с 18 декабря",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476655,
+      "time": "2026-12-29T20:50:38.082907+00:00",
+      "source": "interfax",
+      "title": "Аэропорт Перми временно не обслуживает рейсы - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476654,
+      "time": "2026-12-29T20:50:21.938271+00:00",
+      "source": "ria",
+      "title": "Временные ограничения введены в аэропорту Уфы - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476653,
+      "time": "2026-12-29T20:49:55.150413+00:00",
+      "source": "tass",
+      "title": "ЦЕНА НЕФТИ BRENT НА ЛОНДОНСКОЙ БИРЖЕ ICE ОПУСТИЛАСЬ НИЖЕ $89 ЗА БАРРЕЛЬ ВПЕРВЫЕ С 18 ДЕКАБРЯ - ДАННЫЕ ТОРГОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476652,
+      "time": "2026-12-29T20:49:10.195847+00:00",
+      "source": "tass",
+      "title": "Ограничена работа аэропортов Ижевска, Кирова, Оренбурга и Уфы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476651,
+      "time": "2026-12-29T20:46:42.030946+00:00",
+      "source": "ria",
+      "title": "ВРЕМЕННЫЕ ОГРАНИЧЕНИЯ НА ПРИЕМ И ВЫПУСК ВОЗДУШНЫХ СУДОВ ВВЕДЕНЫ В АЭРОПОРТУ УФЫ - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476650,
+      "time": "2026-12-29T20:40:03.439134+00:00",
+      "source": "vedomosti",
+      "title": "FT: ФБР расследует кражу моделей Gemini из тестовой среды Google",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476649,
+      "time": "2026-12-29T20:36:53.210300+00:00",
+      "source": "tass",
+      "title": "Команда Лантратовой поздравит больше 13,5 тыс. пожилых в домах-интернатах РФ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476648,
+      "time": "2026-12-29T20:25:55.035091+00:00",
+      "source": "tass",
+      "title": "Куба решительно отвергла ложь представителя США и \"лакеев Вашингтона\" в СБ ООН - глава МИД",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476647,
+      "time": "2026-12-29T20:25:48.860891+00:00",
+      "source": "ria",
+      "title": "Временные ограничения введены в аэропорту Казани - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476646,
+      "time": "2026-12-29T20:25:06.035499+00:00",
+      "source": "tass",
+      "title": "Ограничена работа аэропортов Казани, Нижнекамска, Бугульмы и Чебоксар",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476645,
+      "time": "2026-12-29T20:24:59.883664+00:00",
+      "source": "vedomosti",
+      "title": "Аргентина повысила стоимость «золотого паспорта» до $500 000",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476644,
+      "time": "2026-12-29T20:24:05.060255+00:00",
+      "source": "tass",
+      "title": "Минэкологии Красноярского края поручили организовать вывоз строймусора в Дудинке",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476643,
+      "time": "2026-12-29T20:23:33.350921+00:00",
+      "source": "interfax",
+      "title": "Временные ограничения введены в аэропортах Казани, Бугульмы, Нижнекамска и Чебоксар - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476642,
+      "time": "2026-12-29T20:23:29.129285+00:00",
+      "source": "tass",
+      "title": "Заседание СБ ООН показало широкое осуждение агрессии США - глава МИД Кубы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476641,
+      "time": "2026-12-29T20:23:29.126933+00:00",
+      "source": "tass",
+      "title": "ВРЕМЕННЫЕ ОГРАНИЧЕНИЯ НА ПРИЕМ И ВЫПУСК САМОЛЕТОВ ВВЕДЕНЫ В АЭРОПОРТАХ КАЗАНИ, НИЖНЕКАМСКА, БУГУЛЬМЫИ И ЧЕБОКСАР - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476640,
+      "time": "2026-12-29T20:22:52.869742+00:00",
+      "source": "ria",
+      "title": "Заседание Совбеза ООН показало широкое осуждение агрессии США против Кубы - глава МИД",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476639,
+      "time": "2026-12-29T20:22:22.906183+00:00",
+      "source": "ria",
+      "title": "ВРЕМЕННЫЕ ОГРАНИЧЕНИЯ НА ПРИЕМ И ВЫПУСК ВОЗДУШНЫХ СУДОВ ВВЕДЕНЫ В АЭРОПОРТУ КАЗАНИ - РОСАВИАЦИЯ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476638,
+      "time": "2026-12-29T20:18:55.053801+00:00",
+      "source": "tass",
+      "title": "Число отмененных рейсов в аэропорту Храброво увеличилось до 12",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476637,
+      "time": "2026-12-29T20:15:05.058817+00:00",
+      "source": "tass",
+      "title": "Аэропорт Ульяновска приостановил прием и выпуск воздушных судов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476636,
+      "time": "2026-12-29T20:14:51.762180+00:00",
+      "source": "interfax",
+      "title": "Аэропорт Ульяновска временно не обслуживает рейсы - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476635,
+      "time": "2026-12-29T20:14:07.838142+00:00",
+      "source": "ria",
+      "title": "ЗАСЕДАНИЕ СОВБЕЗА ООН ПОКАЗАЛО ШИРОКОЕ ОСУЖДЕНИЕ АГРЕССИИ США ПРОТИВ КУБЫ - ГЛАВА МИД РЕСПУБЛИКИ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476634,
+      "time": "2026-12-29T20:13:16.034213+00:00",
+      "source": "tass",
+      "title": "КУБА РЕШИТЕЛЬНО ОТВЕРГЛА ЛОЖЬ ПРЕДСТАВИТЕЛЯ США И \"ЛАКЕЕВ ВАШИНГТОНА\" В СБ ООН - ГЛАВА МИД РЕСПУБЛИКИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476633,
+      "time": "2026-12-29T20:12:53.068756+00:00",
+      "source": "tass",
+      "title": "НЕЗАКОННАЯ И ТРУСЛИВАЯ АГРЕССИЯ США ПРОТИВ КУБЫ СТАВИТ ПОД УГРОЗУ МИР И БЕЗОПАСНОСТЬ - ГЛАВА МИД РЕСПУБЛИКИ ПОСЛЕ ЭКСТРЕННОГО ЗАСЕДАНИЯ СБ ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476369,
+      "time": "2026-12-29T20:12:31.329798+00:00",
+      "source": "vedomosti",
+      "title": "Силуанов прокомментировал слухи о переназначении Набиуллиной на пост главы ЦБ",
+      "summary": "",
+      "instruments": [
+        "VTBR_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476631,
+      "time": "2026-12-29T20:10:33.015965+00:00",
+      "source": "tass",
+      "title": "Аэропорты Пензы, Самары и Саратова приостановили прием и выпуск воздушных судов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476630,
+      "time": "2026-12-29T20:09:51.361208+00:00",
+      "source": "vedomosti",
+      "title": "Силуанов анонсировал пересмотр подхода к привлечению госзаимствований",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476629,
+      "time": "2026-12-29T20:09:06.198440+00:00",
+      "source": "tass",
+      "title": "ЗАСЕДАНИЕ СБ ООН ПО ЗАПРОСУ КУБЫ ПРИ ПОДДЕРЖКЕ РФ И КНР ПОКАЗАЛО ОСУЖДЕНИЕ АГРЕССИИ США - ГЛАВА МИД РЕСПУБЛИКИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476628,
+      "time": "2026-12-29T20:07:43.068851+00:00",
+      "source": "vedomosti",
+      "title": "Силуанов назвал цели будущей модернизации режима самозанятых",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476627,
+      "time": "2026-12-29T20:07:24.509193+00:00",
+      "source": "interfax",
+      "title": "Аэропорты Самары, Пензы и Саратова приостановили работу - Росавиация",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476626,
+      "time": "2026-12-29T20:06:10.005255+00:00",
+      "source": "vedomosti",
+      "title": "Куба обвинила США в подрыве авторитета и легитимности ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476625,
+      "time": "2026-12-29T19:51:14.061030+00:00",
+      "source": "vedomosti",
+      "title": "Минстрой поддержал передачу коммунальных сетей Дудинки «Норникелю»",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476624,
+      "time": "2026-12-29T19:41:23.336352+00:00",
+      "source": "tass",
+      "title": "Минфин не допустит отклонения исполнения бюджета от плана в 2027 году - Силуанов",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476623,
+      "time": "2026-12-29T19:36:55.842967+00:00",
+      "source": "vedomosti",
+      "title": "SpaceX сообщила о разработке спутниковой системы связи с Луной",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476622,
+      "time": "2026-12-29T19:30:43.175711+00:00",
+      "source": "tass",
+      "title": "Пассажирский автобус и молоковоз столкнулись под Липецком, есть пострадавшие",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476621,
+      "time": "2026-12-29T19:27:52.163959+00:00",
+      "source": "tass",
+      "title": "В Геническом округе сохраняется высокая активность украинских БПЛА - Сальдо",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476620,
+      "time": "2026-12-29T19:18:46.500893+00:00",
+      "source": "vedomosti",
+      "title": "Правительство продлило разрешение «Герофарму» на выпуск аналогов оземпика",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476619,
+      "time": "2026-12-29T19:12:00.937289+00:00",
+      "source": "ria",
+      "title": "Коммунальные проблемы в Дудинке близки к разрешению - Котюков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": -0.8,
+        "class": "NEGATIVE",
+        "matched": [
+          [
+            "проблемы",
+            -0.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": 110476600,
+      "time": "2026-12-29T19:11:08.955603+00:00",
+      "source": "vedomosti",
+      "title": "Меркачева: Путин одобрил установку доски в память о правозащитнице Алексеевой",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476617,
+      "time": "2026-12-29T19:08:22.902261+00:00",
+      "source": "ria",
+      "title": "Лихачев: ВСУ за трое суток нанесли минимум 17 ударов по объектам теплоснабжения Энергодара",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476616,
+      "time": "2026-12-29T19:08:04.171792+00:00",
+      "source": "interfax",
+      "title": "Правительство РФ повысило пошлины на ввоз кофе из недружественных стран до 25% с 13%",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476615,
+      "time": "2026-12-29T19:07:14.050022+00:00",
+      "source": "tass",
+      "title": "Удар США по Кубе дополнил ряд незаконных военных акций в регионе - постпред Бразилии в ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476614,
+      "time": "2026-12-29T19:04:13.865618+00:00",
+      "source": "ria",
+      "title": "Управляющая компания в Дудинке формирует бригады для устранения локальных аварий - Котюков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476613,
+      "time": "2026-12-29T19:03:49.947842+00:00",
+      "source": "ria",
+      "title": "Совет директоров \"Евраза\" определил цену выкупа акций при делистинге в 50 руб за бумагу",
+      "summary": "",
+      "instruments": [
+        "EVRZ_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476612,
+      "time": "2026-12-29T19:03:18.405811+00:00",
+      "source": "interfax",
+      "title": "Корабли ТОФ вернулись во Владивосток из дальнего похода",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476611,
+      "time": "2026-12-29T19:00:52.060290+00:00",
+      "source": "tass",
+      "title": "Управляющая компания формирует в Дудинке бригады для устранения локальных аварий",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476610,
+      "time": "2026-12-29T19:00:23.145375+00:00",
+      "source": "tass",
+      "title": "ВСУ за три дня нанесли не менее 17 ударов БПЛА по объектам теплоснабжения Энергодара",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476607,
+      "time": "2026-12-29T19:00:21.176087+00:00",
+      "source": "tass",
+      "title": "СОТРУДНИЦА ЗАПОРОЖСКОЙ АЭС ПОГИБЛА ОТ УДАРА БЕСПИЛОТНИКА ВСУ ПО ПАССАЖИРСКОМУ АВТОБУСУ 26 ДЕКАБРЯ - ЛИХАЧЕВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476608,
+      "time": "2026-12-29T19:00:21.175756+00:00",
+      "source": "tass",
+      "title": "ЗА ТРОЕ СУТОК ВСУ НАНЕСЛИ НЕ МЕНЕЕ 17 УДАРОВ БПЛА ПО ОБЪЕКТАМ ТЕПЛОСНАБЖЕНИЯ ЭНЕРГОДАРА - ЛИХАЧЕВ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476609,
+      "time": "2026-12-29T19:00:21.174567+00:00",
+      "source": "tass",
+      "title": "Сотрудница Запорожской АЭС погибла от удара беспилотника ВСУ по автобусу 26 декабря",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476606,
+      "time": "2026-12-29T19:00:12.936821+00:00",
+      "source": "ria",
+      "title": "ВСУ во вторник дважды атаковали сотрудников ЗАЭС - Лихачев",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476605,
+      "time": "2026-12-29T19:00:06.987298+00:00",
+      "source": "ria",
+      "title": "Лихачев: ВСУ за трое суток нанесли минимум 17 ударов по объектам теплоснабжения Энергодара",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476604,
+      "time": "2026-12-29T19:00:06.484058+00:00",
+      "source": "ria",
+      "title": "Кладовщик ЗАЭС погибла при ударе ВСУ по автобусу Мелитополь-Москва - Лихачев",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476603,
+      "time": "2026-12-29T18:57:53.257334+00:00",
+      "source": "interfax",
+      "title": "Правительство РФ повысило пошлины на ввоз кофе из недружественных стран до 25% с 13%",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476602,
+      "time": "2026-12-29T18:55:08.034418+00:00",
+      "source": "tass",
+      "title": "Жители Дудинки должны быть обеспечены коммунальными ресурсами в Новый год",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476601,
+      "time": "2026-12-29T18:54:15.818060+00:00",
+      "source": "ria",
+      "title": "Жители Дудинки к Новому году должны быть обеспечены коммунальными ресурсами - Котюков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476599,
+      "time": "2026-12-29T18:52:25.883280+00:00",
+      "source": "ria",
+      "title": "Ситуация с холодным водоснабжением в Дудинке сложная, но система работает – Котюков",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476598,
+      "time": "2026-12-29T18:52:21.029528+00:00",
+      "source": "tass",
+      "title": "Кабмин РФ продлил разрешение для компании \"Герофарм\" на выпуск аналога \"Оземпика\"",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476597,
+      "time": "2026-12-29T18:51:17.837952+00:00",
+      "source": "ria",
+      "title": "УПРАВЛЯЮЩАЯ ОРГАНИЗАЦИЯ В ДУДИНКЕ ФОРМИРУЕТ БРИГАДЫ, КОТОРЫЕ БУДУТ ЗАНИМАТЬСЯ УСТРАНЕНИЕМ ЛОКАЛЬНЫХ АВАРИЙ - КОТЮКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476596,
+      "time": "2026-12-29T18:49:46.914085+00:00",
+      "source": "ria",
+      "title": "ЖИТЕЛИ ДУДИНКИ К НОВОМУ ГОДУ ДОЛЖНЫ БЫТЬ ОБЕСПЕЧЕНЫ КОММУНАЛЬНЫМИ РЕСУРСАМИ - КОТЮКОВ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476595,
+      "time": "2026-12-29T18:49:17.020100+00:00",
+      "source": "tass",
+      "title": "Системы холодного водоснабжения проверят за ночь в Дудинке - красноярский губернатор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476594,
+      "time": "2026-12-29T18:47:51.052026+00:00",
+      "source": "tass",
+      "title": "УПРАВЛЯЮЩАЯ КОМПАНИЯ ФОРМИРУЕТ В ДУДИНКЕ БРИГАДЫ, КОТОРЫЕ ЗАЙМУТСЯ УСТРАНЕНИЕМ ЛОКАЛЬНЫХ АВАРИЙ - ГУБЕРНАТОР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476593,
+      "time": "2026-12-29T18:45:21.697647+00:00",
+      "source": "tass",
+      "title": "ЖИТЕЛИ ДУДИНКИ ДОЛЖНЫ БЫТЬ ОБЕСПЕЧЕНЫ КОММУНАЛЬНЫМИ РЕСУРСАМИ В НОВЫЙ ГОД - ГУБЕРНАТОР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476592,
+      "time": "2026-12-29T18:45:02.078932+00:00",
+      "source": "tass",
+      "title": "Система холодного водоснабжения в Дудинке в целом работоспособна - губернатор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476591,
+      "time": "2026-12-29T18:41:09.125323+00:00",
+      "source": "tass",
+      "title": "Кабмин РФ продлил разрешение для компании \"Герофарм\" на выпуск аналога \"Оземпика\"",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476590,
+      "time": "2026-12-29T18:41:00.144979+00:00",
+      "source": "tass",
+      "title": "СИСТЕМЫ ХОЛОДНОГО ВОДОСНАБЖЕНИЯ ПРОВЕРЯТ ЗА НОЧЬ В ДУДИНКЕ - КРАСНОЯРСКИЙ ГУБЕРНАТОР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476589,
+      "time": "2026-12-29T18:40:13.963675+00:00",
+      "source": "ria",
+      "title": "Кабмин РФ продлил \"Герофарму\" право выпускать аналог \"Оземпика\" до конца 2028 г",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476588,
+      "time": "2026-12-29T18:38:20.195139+00:00",
+      "source": "tass",
+      "title": "СИТУАЦИЯ С ХОЛОДНЫМ ВОДОСНАБЖЕНИЕМ В ДУДИНКЕ СЛОЖНАЯ, НО САМА СИСТЕМА НАХОДИТСЯ В РАБОТОСПОСОБНОМ СОСТОЯНИИ - ГУБЕРНАТОР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476587,
+      "time": "2026-12-29T18:31:48.916501+00:00",
+      "source": "ria",
+      "title": "КАБМИН РОССИИ ПРОДЛИЛ \"ГЕРОФАРМУ\" ПРАВО ВЫПУСКАТЬ АНАЛОГ \"ОЗЕМПИКА\" БЕЗ СОГЛАСИЯ ВЛАДЕЛЬЦА ПАТЕНТОВ ДО КОНЦА 2028 ГОДА - РАСПОРЯЖЕНИЕ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476586,
+      "time": "2026-12-29T18:30:15.312966+00:00",
+      "source": "interfax",
+      "title": "РФ продлила \"Герофарму\" право выпускать лекарство от диабета без разрешения патентообладателя до конца 2028г",
+      "summary": "",
+      "instruments": [
+        "PRMD_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476585,
+      "time": "2026-12-29T18:28:55.934595+00:00",
+      "source": "interfax",
+      "title": "Британия и Франция в ООН призвали к мирному решению разногласий между США и Кубой",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476584,
+      "time": "2026-12-29T18:28:02.023650+00:00",
+      "source": "tass",
+      "title": "Бразилия призвала в СБ ООН прекратить агрессию против Кубы и снять блокаду",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476583,
+      "time": "2026-12-29T18:27:51.041117+00:00",
+      "source": "tass",
+      "title": "В числе пострадавших при атаке ВСУ в Запорожской области есть ребенок",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476581,
+      "time": "2026-12-29T18:27:22.788283+00:00",
+      "source": "vedomosti",
+      "title": "Аэропорт Архангельска возобновил работу после ЧП с самолетом",
+      "summary": "",
+      "instruments": [
+        "SMLT_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476561,
+      "time": "2026-12-29T18:20:37.898201+00:00",
+      "source": "vedomosti",
+      "title": "Постпред Кубы при ООН: Гавана не создавала оружие для нападения на США",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476552,
+      "time": "2026-12-29T18:19:17.134945+00:00",
+      "source": "vedomosti",
+      "title": "Силы ПВО за день сбили 10 украинских беспилотников над регионами России",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476578,
+      "time": "2026-12-29T18:18:51.065144+00:00",
+      "source": "tass",
+      "title": "Иран заявил об отсутствии каких-либо оправданий для агрессии США против Кубы",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476577,
+      "time": "2026-12-29T18:18:21.037349+00:00",
+      "source": "tass",
+      "title": "Жителям двух подъездов в Ростове-на-Дону разрешили забрать вещи после атаки ВСУ 23 декабря",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476576,
+      "time": "2026-12-29T18:17:50.066717+00:00",
+      "source": "tass",
+      "title": "Бразилия в СБ ООН назвала обоснование атаки США на Кубу фикцией",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476575,
+      "time": "2026-12-29T18:15:20.043308+00:00",
+      "source": "tass",
+      "title": "Двое погибли, 12 ранены при атаке ВСУ на автобус и частные дома в Запорожской области",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476574,
+      "time": "2026-12-29T18:12:00.892522+00:00",
+      "source": "ria",
+      "title": "Двое погибли и 12 ранены при атаке дронов ВСУ в Запорожской области - губернатор",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476573,
+      "time": "2026-12-29T18:11:50.033895+00:00",
+      "source": "tass",
+      "title": "БРАЗИЛИЯ ПРИЗВАЛА В СБ ООН НЕМЕДЛЕННО ПРЕКРАТИТЬ АГРЕССИЮ ПРОТИВ КУБЫ И СНЯТЬ НЕЗАКОННУЮ БЛОКАДУ - ПОСТПРЕД ПРИ ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476572,
+      "time": "2026-12-29T18:09:50.015503+00:00",
+      "source": "tass",
+      "title": "УДАР США ПО КУБЕ ДОПОЛНИЛ РЯД НЕЗАКОННЫХ ВОЕННЫХ ДЕЙСТВИЙ ВАШИНГТОНА В ОТНОШЕНИИ СТРАН АМЕРИКИ - ПОСТПРЕД БРАЗИЛИИ ПРИ ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476571,
+      "time": "2026-12-29T18:09:09.022009+00:00",
+      "source": "tass",
+      "title": "ОБОСНОВАНИЕ АТАКИ США НА КУБУ - ФИКЦИЯ, СБ ООН УЖЕ СЛЫШАЛ ЛОЖЬ ОБ ОРУЖИИ МАССОВОГО ПОРАЖЕНИЯ - ПОСТПРЕД БРАЗИЛИИ ПРИ ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476570,
+      "time": "2026-12-29T18:06:21.057348+00:00",
+      "source": "tass",
+      "title": "Иран указал на опасную тенденцию к безнаказанному применению военной силы США",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476569,
+      "time": "2026-12-29T18:06:05.049249+00:00",
+      "source": "tass",
+      "title": "15 человек воспользовались маневренным фондом в Ростове-на-Дону после атаки ВСУ 23 декабря",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476568,
+      "time": "2026-12-29T18:04:11.029701+00:00",
+      "source": "tass",
+      "title": "Бездействие СБ ООН в отношении США ослабило коллективную безопасность - зампостпреда Ирана",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476567,
+      "time": "2026-12-29T18:03:03.019934+00:00",
+      "source": "tass",
+      "title": "Фонд развития промышленности Запорожской области профинансировал 11 проектов за год",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476566,
+      "time": "2026-12-29T18:02:18.010908+00:00",
+      "source": "tass",
+      "title": "Соответствующий сценарий агрессии от США может быть уготован не только Кубе - Захарова",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476565,
+      "time": "2026-12-29T18:02:01.106850+00:00",
+      "source": "ria",
+      "title": "ДВА ЧЕЛОВЕКА ПОГИБЛИ, 12 РАНЕНЫ ПРИ АТАКЕ БПЛА ВСУ ПО АВТОБУСУ И ЧАСТНЫМ ДОМАМ В ЗАПОРОЖСКОЙ ОБЛАСТИ - ГУБЕРНАТОР",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476564,
+      "time": "2026-12-29T18:01:17.035242+00:00",
+      "source": "tass",
+      "title": "2 ЧЕЛОВЕКА ПОГИБЛИ, 12 РАНЕНЫ В РЕЗУЛЬТАТЕ АТАКИ ВСУ НА АВТОБУС В ЗАПОРОЖСКОЙ ОБЛАСТИ - ГУБЕРНАТОР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476563,
+      "time": "2026-12-29T18:00:20.189850+00:00",
+      "source": "tass",
+      "title": "СООТВЕТСТВУЮЩИЙ СЦЕНАРИЙ АГРЕССИИ ОТ США МОЖЕТ БЫТЬ УГОТОВАН НЕ ТОЛЬКО КУБЕ, ЗАЯВИЛА ТАСС ЗАХАРОВА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476562,
+      "time": "2026-12-29T18:00:07.008689+00:00",
+      "source": "tass",
+      "title": "15 ЧЕЛОВЕК ВОСПОЛЬЗОВАЛИСЬ МАНЕВРЕННЫМ ФОНДОМ В РОСТОВЕ-НА-ДОНУ ПОСЛЕ АТАКИ ВСУ 23 ДЕКАБРЯ - МЭР",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476560,
+      "time": "2026-12-29T17:53:57.060630+00:00",
+      "source": "tass",
+      "title": "БЕЗДЕЙСТВИЕ СОВБЕЗА ООН В ОТНОШЕНИИ США ОСЛАБИЛО СИСТЕМУ КОЛЛЕКТИВНОЙ БЕЗОПАСНОСТИ - ПОСТПРЕД ИРАНА",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476559,
+      "time": "2026-12-29T17:51:20.068034+00:00",
+      "source": "tass",
+      "title": "УДАРЫ США ПО ДРУГИМ СТРАНАМ ДЕМОНСТРИРУЮТ ОПАСНУЮ ТЕНДЕНЦИЮ К ВСЕ БОЛЕЕ ШИРОКОМУ ПРИМЕНЕНИЮ СИЛЫ БЕЗ КАКИХ-ЛИБО ПОСЛЕДСТВИЙ - ПОСТПРЕД ИРАНА ПРИ ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476558,
+      "time": "2026-12-29T17:50:04.154159+00:00",
+      "source": "tass",
+      "title": "Число задержанных рейсов в Храброво выросло до 39 из-за ЧП с самолетом",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476557,
+      "time": "2026-12-29T17:49:06.330614+00:00",
+      "source": "tass",
+      "title": "ДЛЯ АГРЕССИИ ПРОТИВ КУБЫ НЕТ НИКАКИХ ОПРАВДАНИЙ, КАК И НЕ БЫЛО ОПРАВДАНИЙ ДЛЯ АГРЕССИИ США ПРОТИВ ИРАНА - ПОСТПРЕД РЕСПУБЛИКИ ПРИ ООН",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476556,
+      "time": "2026-12-29T17:46:13.057530+00:00",
+      "source": "ria",
+      "title": "Дроны ВСУ атакуют Генический округ Херсонской области, поврежден ж/д мост – Сальдо",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476554,
+      "time": "2026-12-29T17:42:01.829073+00:00",
+      "source": "interfax",
+      "title": "Вэнс проведет переговоры с советником по нацбезопасности Израиля по теме Ирана - СМИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476553,
+      "time": "2026-12-29T17:41:48.800796+00:00",
+      "source": "tass",
+      "title": "\"Победа\" готовит рейсы в Калининград и из него после открытия аэропорта Храброво",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110476551,
       "time": "2026-12-29T17:34:27.933237+00:00",
       "source": "ria",
@@ -2311,22 +4448,6 @@
       "summary": "",
       "instruments": [
         "INCB_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110476369,
-      "time": "2026-12-29T15:29:09.179444+00:00",
-      "source": "vedomosti",
-      "title": "Силуанов прокомментировал слухи о переназначении Набиуллиной на пост главы ЦБ",
-      "summary": "",
-      "instruments": [
-        "VTBR_TQBR"
       ],
       "priority": false,
       "sentiment": {
@@ -71528,2197 +73649,6 @@
             0.8
           ]
         ]
-      }
-    },
-    {
-      "id": 110470116,
-      "time": "2026-12-25T08:09:40.088157+00:00",
-      "source": "tass",
-      "title": "Международный конгресс госуправления пройдет в Москве 17-19 марта",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470115,
-      "time": "2026-12-25T08:08:59.102314+00:00",
-      "source": "ria",
-      "title": "Рыбаки РФ выловили в 2026 г рекордные 711 тыс тонн сельди - Росрыболовство",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470114,
-      "time": "2026-12-25T08:08:57.137425+00:00",
-      "source": "ria",
-      "title": "Власти принимают все необходимые меры для ликвидации последствий аварии в Дудинке",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470113,
-      "time": "2026-12-25T08:08:47.763580+00:00",
-      "source": "interfax",
-      "title": "РФ не видит признаков отхода администрации Трампа от усилий по урегулированию украинского конфликта, положительно оценивает посредническую роль США - Рябков",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470112,
-      "time": "2026-12-25T08:08:44.061217+00:00",
-      "source": "tass",
-      "title": "Льготную ставку НДС в 10% могут распространить в 2027 г. на услуги роботакси в РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470055,
-      "time": "2026-12-25T08:07:29.866364+00:00",
-      "source": "vedomosti",
-      "title": "Forbes: объем выплаченных за 2027 год дивидендов может составить 4,1 трлн рублей",
-      "summary": "",
-      "instruments": [
-        "SIBN_TQBR",
-        "SBERP_TQBR",
-        "NVTK_TQBR",
-        "SBER_TQBR",
-        "GAZP_TQBR",
-        "LKOH_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.6,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "дивидендов",
-            0.6
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110470109,
-      "time": "2026-12-25T08:06:57.339012+00:00",
-      "source": "interfax",
-      "title": "Рябков: в МИД РФ обеспокоены проникновением в позицию США по Украине элементов подхода европейцев",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470108,
-      "time": "2026-12-25T08:06:09.952746+00:00",
-      "source": "ria",
-      "title": "Котюков вместе с жителями Дудинки оценил, как идет работа по возвращению тепла в квартиры",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470107,
-      "time": "2026-12-25T08:05:47.520801+00:00",
-      "source": "ria",
-      "title": "СТОИМОСТЬ БИТКОИНА ПРЕВЫСИЛА $50 ТЫС ВПЕРВЫЕ С 10 ДЕКАБРЯ - ДАННЫЕ ТОРГОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470105,
-      "time": "2026-12-25T08:04:24.674072+00:00",
-      "source": "vedomosti",
-      "title": "Минцифры рассмотрит возможность обнуления НДС на облачные ИИ-сервисы",
-      "summary": "",
-      "instruments": [
-        "MTSS_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469691,
-      "time": "2026-12-25T08:03:51.399312+00:00",
-      "source": "vedomosti",
-      "title": "В Рио-де-Жанейро с конца марта 2027 года введут туристический налог",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470103,
-      "time": "2026-12-25T08:03:01.137320+00:00",
-      "source": "ria",
-      "title": "РОССИЯ В 2026 ГОДУ ВЫЛОВИЛА РЕКОРДНЫЕ 711 ТЫС ТОНН СЕЛЬДИ - РОСРЫБОЛОВСТВО",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470102,
-      "time": "2026-12-25T08:02:44.101728+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание Совета директоров ПАО \"Мосэнерго\" запланировано на 29 декабря 2026 года",
-      "summary": "15 декабря 2026 года Публичное акционерное общество \"Энергетики и электрификации \"Мосэнерго\" объявило о проведении заседания Совета директоров. Повестка дня включает определение закупочной политики, утверждение бюджета доходов и расходов на 2027 год, рассмотрение системы управления рисками, проверку соответствия членов совета критериям независимости и согласование организационной структуры. Заседание состоится 29 декабря 2026 года.",
-      "instruments": [
-        "MSNG_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470101,
-      "time": "2026-12-25T08:02:40.096098+00:00",
-      "source": "tass",
-      "title": "Нулевой НДС на удаленный доступ к ИИ рассматривается в РФ - Шадаев",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470100,
-      "time": "2026-12-25T08:02:08.242416+00:00",
-      "source": "interfax",
-      "title": "Рябков сообщил, что на переговорах по Украине поднимаются деликатные аспекты - территории и безопасность",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470099,
-      "time": "2026-12-25T08:01:02.538858+00:00",
-      "source": "interfax",
-      "title": "Денежная база в России выросла с 11 по 18 декабря на 199,8 млрд рублей",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 1.0,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "выросла",
-            1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110470098,
-      "time": "2026-12-25T08:00:49.092603+00:00",
-      "source": "tass",
-      "title": "СТОИМОСТЬ БИТКОЙНА ПРЕВЫСИЛА $50 ТЫС. ВПЕРВЫЕ С 10 ДЕКАБРЯ 2026 ГОДА - ДАННЫЕ ПЛОЩАДКИ BINANCE",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470096,
-      "time": "2026-12-25T08:00:25.230916+00:00",
-      "source": "tass",
-      "title": "Кабмин РФ направит еще более 500 млн руб. на благоустройство в ряде регионов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470095,
-      "time": "2026-12-25T08:00:09.259011+00:00",
-      "source": "ria",
-      "title": "ВСЕ НЕОБХОДИМОЕ ПРЕДПРИНИМАЕТСЯ ДЛЯ ЛИКВИДАЦИИ ПОСЛЕДСТВИЙ КОММУНАЛЬНОЙ АВАРИИ В ДУДИНКЕ - КОТЮКОВ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469701,
-      "time": "2026-12-25T07:59:54.993129+00:00",
-      "source": "vedomosti",
-      "title": "Телеканал 2х2 с 2027 года перестанет показывать «Губку Боба» и «Кунг-фу Панду»",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469739,
-      "time": "2026-12-25T07:58:11.126303+00:00",
-      "source": "vedomosti",
-      "title": "В Ормузском проливе за два дня на минах подорвались 12 судов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470091,
-      "time": "2026-12-25T07:55:25.237320+00:00",
-      "source": "tass",
-      "title": "ЦБ РФ купил юани на 7,4 млрд руб. с расчетами 24 декабря",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470088,
-      "time": "2026-12-25T07:50:41.782566+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: S&P сохраняет потенциал роста до 8000п - \"ВТБ Мои инвестиции\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 1.3,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "роста",
-            0.8
-          ],
-          [
-            "инвестиции",
-            0.5
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110470087,
-      "time": "2026-12-25T07:49:33.138819+00:00",
-      "source": "tass",
-      "title": "Росреестр в 2027 году проведет кадастровую оценку более 110 млн объектов капстроительства",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469747,
-      "time": "2026-12-25T07:49:29.039958+00:00",
-      "source": "vedomosti",
-      "title": "Объем наличных в России за год может вырасти на рекордные 4 трлн рублей",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470085,
-      "time": "2026-12-25T07:47:02.149254+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание совета директоров ПАО \"Россети Сибирь\" проведено 30 декабря 2026 года",
-      "summary": "30 декабря 2026 года состоялось заседание совета директоров ПАО «Россети Сибирь». На повестке дня были рассмотрены вопросы: одобрение соглашения о расторжении договора с использованием субсидии федерального бюджета, анализ отчета Генерального директора о подготовке к отопительному сезону 2026–2027 годов и расходовании средств на заочное голосование акционеров. Заседание проведено заместителем генерального директора по корпоративному управлению А.И. Левинским по доверенности.",
-      "instruments": [
-        "MRKS_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469735,
-      "time": "2026-12-25T07:46:36.603674+00:00",
-      "source": "vedomosti",
-      "title": "Беглов: Путин доверяет Петербургу все больше столичных функций",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470082,
-      "time": "2026-12-25T07:43:29.037610+00:00",
-      "source": "tass",
-      "title": "Samsung разблокировал доступ к 5G на смартфонах в РФ - Шадаев",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469845,
-      "time": "2026-12-25T07:42:47.122556+00:00",
-      "source": "vedomosti",
-      "title": "Опрос: половине россиян нужно до 5 млн рублей на мечту",
-      "summary": "",
-      "instruments": [
-        "RBCM_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470007,
-      "time": "2026-12-25T07:40:13.945692+00:00",
-      "source": "vedomosti",
-      "title": "Минцифры введет оценку спроса на субсидируемые книги с 2027 года",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470078,
-      "time": "2026-12-25T07:37:46.060049+00:00",
-      "source": "tass",
-      "title": "Шесть регионов РФ получат деньги на дороги опережающими темпами",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470077,
-      "time": "2026-12-25T07:37:11.566832+00:00",
-      "source": "interfax",
-      "title": "Динамика показателей ликвидности банковского сектора РФ, млрд руб.",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470075,
-      "time": "2026-12-25T07:37:06.621670+00:00",
-      "source": "interfax",
-      "title": "ЦБ РФ купил юани на 7,4 млрд руб. с расчетами 24 декабря",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470074,
-      "time": "2026-12-25T07:36:12.551824+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание Совета директоров ПАО \"Наука-Связь\" проведено 24 декабря 2026 года",
-      "summary": "24 декабря 2026 года Публичное акционерное общество \"Наука-Связь\" провело заседание Совета директоров. На повестке дня было рассмотрено решение о выборе варианта голосования для участия в Общем собрании участников по активам, которыми Общество владеет. Заседание проведено по решению председателя Совета директоров.",
-      "instruments": [
-        "NSVZ_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470071,
-      "time": "2026-12-25T07:34:52.075931+00:00",
-      "source": "tass",
-      "title": "В РФ в 2026 году разработали 32 стандарта для ВСМ - Росжелдор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470070,
-      "time": "2026-12-25T07:33:56.114347+00:00",
-      "source": "ria",
-      "title": "Минцифры РФ рассматривает возможность обнуления НДС на удаленный доступ к ИИ-сервисам",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470069,
-      "time": "2026-12-25T07:33:54.868790+00:00",
-      "source": "ria",
-      "title": "Документация изъята в администрации Дудинки после коммунальной аварии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470068,
-      "time": "2026-12-25T07:33:41.833135+00:00",
-      "source": "interfax",
-      "title": "Бывший глава BP Окинклосс возглавит совет директоров Mercuria - СМИ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470067,
-      "time": "2026-12-25T07:32:26.053615+00:00",
-      "source": "tass",
-      "title": "ВЛАСТИ РАССМАТРИВАЮТ ВВЕДЕНИЕ В 2027 ГОДУ НУЛЕВОГО НДС НА УДАЛЕННЫЙ ДОСТУП К ИИ-ПЛАТФОРМАМ И ОБЛАЧНЫМ ИИ-СЕРВИСАМ В РФ - ДОКЛАД ШАДАЕВА",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470066,
-      "time": "2026-12-25T07:30:39.756597+00:00",
-      "source": "tass",
-      "title": "ВЛАСТИ РАССМАТРИВАЮТ СНИЖЕНИЕ В 2027 Г. СТАВКИ НДС НА УСЛУГИ БЕСПИЛОТНОГО ТАКСИ ДО 10% - ДОКЛАД ГЛАВЫ МИНЦИФРЫ ШАДАЕВА",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470065,
-      "time": "2026-12-25T07:30:24.158664+00:00",
-      "source": "tass",
-      "title": "Ростех поставил в 2026 году почти 89 млн доз вакцин в российские регионы",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470063,
-      "time": "2026-12-25T07:29:23.399101+00:00",
-      "source": "interfax",
-      "title": "Woodside продаст эмиратской XRG 10,67% в газовом проекте Browse в Австралии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470062,
-      "time": "2026-12-25T07:29:18.921219+00:00",
-      "source": "ria",
-      "title": "СК устанавливает обстоятельства подготовки Дудинки и объектов теплоснабжения города",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470061,
-      "time": "2026-12-25T07:28:56.660308+00:00",
-      "source": "ria",
-      "title": "Льготную ставку НДС в 10% распространят на услуги беспилотного такси в 2027 г - Минцифры",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470059,
-      "time": "2026-12-25T07:27:17.132635+00:00",
-      "source": "interfax",
-      "title": "ЦБ частично ограничил привлечение инвестиций платформой \"ДжетЛенд\", потребовал сменить гендиректора",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.5,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "инвестиций",
-            0.5
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110470058,
-      "time": "2026-12-25T07:27:02.552890+00:00",
-      "source": "vedomosti",
-      "title": "Серийное производство базовых станций 5G начнут в 2027 году",
-      "summary": "",
-      "instruments": [
-        "MTSS_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470057,
-      "time": "2026-12-25T07:25:50.636025+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: CITIC Securities останется одним из главных бенефициаров развития рынка капитала в Китае - \"Финам\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469975,
-      "time": "2026-12-25T07:24:02.245170+00:00",
-      "source": "vedomosti",
-      "title": "На Крымском мосту возобновили движение автомобилей по временной схеме",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470054,
-      "time": "2026-12-25T07:22:27.933132+00:00",
-      "source": "ria",
-      "title": "МИНЦИФРЫ РФ РАССМАТРИВАЕТ ВОЗМОЖНОСТЬ ОБНУЛЕНИЯ НДС НА УДАЛЕННЫЙ ДОСТУП К ИИ-ПЛАТФОРМАМ И ОБЛАЧНЫМ ИИ-СЕРВИСАМ В 2027 Г - ПРЕЗЕНТАЦИЯ МИНИСТРА",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469907,
-      "time": "2026-12-25T07:21:17.096624+00:00",
-      "source": "vedomosti",
-      "title": "Сумма взысканий по зарплатным спорам выросла вдвое в первом полугодии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 1.0,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "выросла",
-            1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110470051,
-      "time": "2026-12-25T07:21:13.938493+00:00",
-      "source": "ria",
-      "title": "Дело, возбужденное после аварии в Дудинке, передано в производство особо важных дел",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470050,
-      "time": "2026-12-25T07:20:24.038262+00:00",
-      "source": "tass",
-      "title": "Мурашко поручил регионам контролировать наличие лекарств от гриппа на праздниках",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470049,
-      "time": "2026-12-25T07:20:23.860046+00:00",
-      "source": "ria",
-      "title": "МИНЦИФРЫ РФ ПРОДОЛЖИТ ПОДДЕРЖИВАТЬ УСЛУГИ БЕСПИЛОТНОГО ТАКСИ, В 2027 Г НА ТАКИЕ УСЛУГИ РАСПРОСТРАНЯТ ЛЬГОТНУЮ СТАВКУ НДС В 10% - ПРЕЗЕНТАЦИЯ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470048,
-      "time": "2026-12-25T07:20:02.545075+00:00",
-      "source": "interfax",
-      "title": "Рябков: Заморозка конфликта на Украине - не вариант и не опция",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470047,
-      "time": "2026-12-25T07:20:01.475199+00:00",
-      "source": "interfax",
-      "title": "Сроки нового раунда переговоров по Украине пока не определены - замглавы МИД РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470046,
-      "time": "2026-12-25T07:20:00.235895+00:00",
-      "source": "interfax",
-      "title": "РЯБКОВ: ПОНИМАНИЯ ПО СРОКАМ НОВОГО РАУНДА ПЕРЕГОВОРОВ ПО УКРАИНЕ НЕТ, НЕ ВИЖУ ОСНОВАНИЙ МЕНЯТЬ ТРЕХСТОРОННИЙ ФОРМАТ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470045,
-      "time": "2026-12-25T07:19:46.662560+00:00",
-      "source": "ria",
-      "title": "СК проведет проверку финансово-хозяйственной деятельности администрации Дудинки",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110462519,
-      "time": "2026-12-25T07:19:34.550814+00:00",
-      "source": "vedomosti",
-      "title": "Аксенов: ВСУ вновь атаковали Крымский мост, выпустив более 200 дронов и ракет",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470043,
-      "time": "2026-12-25T07:19:32.047985+00:00",
-      "source": "tass",
-      "title": "\"Билайн\" поднимет плату за пакеты с домашним интернетом и ТВ с 18 января",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470042,
-      "time": "2026-12-25T07:19:31.046985+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание совета директоров ПАО «Озон Фармацевтика» запланировано на 29 декабря 2026 года",
-      "summary": "Публичное акционерное общество «Озон Фармацевтика» проведет заседание совета директоров (наблюдательного совета) 29 декабря 2026 года по повестке дня, включающей одобрение сделок подконтрольных организаций общества. Заседание было принято решением председателя совета директоров 24 декабря 2026 года.",
-      "instruments": [
-        "OZPH_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470041,
-      "time": "2026-12-25T07:19:26.551544+00:00",
-      "source": "vedomosti",
-      "title": "В Самаре при пожаре в жилом доме погибли трое детей",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470039,
-      "time": "2026-12-25T07:18:43.037292+00:00",
-      "source": "ria",
-      "title": "Следователи допрашивают ответственных за объекты коммунальной инфраструктуры в Дудинке",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470038,
-      "time": "2026-12-25T07:18:30.228191+00:00",
-      "source": "tass",
-      "title": "Ежедневная аудитория \"Макса\" достигла 90 млн человек",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470037,
-      "time": "2026-12-25T07:17:57.946553+00:00",
-      "source": "interfax",
-      "title": "\"Эксперт РА\" на фоне переговоров о реструктуризации долга установило статус \"под наблюдением\" по рейтингу ТМК",
-      "summary": "",
-      "instruments": [
-        "TRMK_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470036,
-      "time": "2026-12-25T07:16:55.107668+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание Совета директоров ПАО «Россети Северо-Запад» планируется на 30 декабря 2026 года",
-      "summary": "Публичное акционерное общество «Россети Северо-Запад» объявило о проведении заседания Совета директоров 30 декабря 2026 года. На повестке дня: утверждение актуализированной программы развития интеллектуального учета электроэнергии на 2026–2030 годы, выбор страховщика, утверждение кредитного плана на первый квартал 2027 года и согласование кандидатур на ключевые должности. Информация раскрыта в соответствии с требованиями законодательства.",
-      "instruments": [
-        "MRKZ_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470035,
-      "time": "2026-12-25T07:16:24.058821+00:00",
-      "source": "tass",
-      "title": "Следователи устанавливают обстоятельства подготовки Дудинки к отопительному сезону - СК",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470034,
-      "time": "2026-12-25T07:16:13.950050+00:00",
-      "source": "ria",
-      "title": "Запад пытался помешать назначить россиянина в руководство МАГАТЭ - Ульянов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469938,
-      "time": "2026-12-25T07:15:50.041425+00:00",
-      "source": "vedomosti",
-      "title": "Тепло вернули в 87 домов в Дудинке",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470031,
-      "time": "2026-12-25T07:15:25.242902+00:00",
-      "source": "tass",
-      "title": "Мурашко поручил регионам на праздниках следить за выдачей льготных лекарств",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470030,
-      "time": "2026-12-25T07:15:23.946144+00:00",
-      "source": "ria",
-      "title": "ЗАПАД ПЫТАЛСЯ ПОМЕШАТЬ НАЗНАЧЕНИЮ РОССИЙСКОГО СПЕЦИАЛИСТА АЛЕКСЕЯ ФЕРАПОНТОВА НА ДОЛЖНОСТЬ ЗАМЕСТИТЕЛЯ ГЕНДИРЕКТОРА МАГАТЭ - УЛЬЯНОВ РИА НОВОСТИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470029,
-      "time": "2026-12-25T07:15:14.942506+00:00",
-      "source": "ria",
-      "title": "Автомобильное движение по Крымскому мосту запущено по временной схеме - Хуснуллин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470028,
-      "time": "2026-12-25T07:14:54.038605+00:00",
-      "source": "ria",
-      "title": "Мурашко поручил регионам контролировать наличие в аптеках лекарств от гриппа в праздники",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470027,
-      "time": "2026-12-25T07:14:36.038911+00:00",
-      "source": "tass",
-      "title": "Россияне массово используют ИИ, чтобы подготовиться к Новому году - \"Сбер\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470026,
-      "time": "2026-12-25T07:14:28.066153+00:00",
-      "source": "tass",
-      "title": "СК проведет проверку финансово-хозяйственной деятельности администрации в Дудинке",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470024,
-      "time": "2026-12-25T07:13:32.063602+00:00",
-      "source": "tass",
-      "title": "Следователями изъята документация об организации теплоснабжения в Дудинке",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470023,
-      "time": "2026-12-25T07:13:23.246809+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание совета директоров Публичного акционерного общества \"Липецкая энергосбытовая компания\" планируется на 29 декабря 2026 года",
-      "summary": "Публичное акционерное общество \"Липецкая энергосбытовая компания\" проведет заседание совета директоров 29 декабря 2026 года. На повестке дня: избрание Генерального директора, определение состава и сроков работы Правления, утверждение бизнес-плана на 2027–2030 годы и бюджета на 2027 год. Также рассматриваются вопросы трудовых договоров и совмещения должностей.",
-      "instruments": [
-        "LPSB_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470022,
-      "time": "2026-12-25T07:12:37.039739+00:00",
-      "source": "tass",
-      "title": "Мурашко поручил обеспечить на праздниках дежурство медиков при опасных условиях на трассах",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470021,
-      "time": "2026-12-25T07:11:10.941988+00:00",
-      "source": "ria",
-      "title": "Дело, возбужденное после аварии в Дудинке, передано в производство особо важных дел",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470020,
-      "time": "2026-12-25T07:10:56.141906+00:00",
-      "source": "ria",
-      "title": "Мурашко поручил регионам организовать бесперебойную работу аптек в праздники",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470019,
-      "time": "2026-12-25T07:10:31.138299+00:00",
-      "source": "tass",
-      "title": "СК ПРОВЕЛ ОБЫСКИ В АДМИНИСТРАЦИИ ДУДИНКИ, ИЗЪЯТА ДОКУМЕНТАЦИЯ, КАСАЮЩАЯСЯ ОРГАНИЗАЦИИ И ОБЕСПЕЧЕНИЯ ТЕПЛОСНАБЖЕНИЯ ГОРОДА - ВЕДОМСТВО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -1.4,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "обыски",
-            -1.4
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110470018,
-      "time": "2026-12-25T07:10:09.961635+00:00",
-      "source": "ria",
-      "title": "СЛЕДОВАТЕЛИ ДОПРАШИВАЮТ ДОЛЖНОСТНЫХ ЛИЦ, СПЕЦИАЛИСТОВ И СОТРУДНИКОВ ОРГАНИЗАЦИЙ, ОТВЕЧАЮЩИХ ЗА ОБЪЕКТЫ КОММУНАЛЬНОЙ ИНФРАСТРУКТУРЫ В ДУДИНКЕ - СУ СК",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470016,
-      "time": "2026-12-25T07:09:41.071813+00:00",
-      "source": "interfax",
-      "title": "Данные около 860 тыс. человек могли оказаться в свободном доступе из-за возможной кибератаки на сайт Таможенной службы Южной Кореи - СМИ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470014,
-      "time": "2026-12-25T07:08:53.846200+00:00",
-      "source": "ria",
-      "title": "ДОКУМЕНТАЦИЯ ИЗЪЯТА В ХОДЕ ОБЫСКОВ В РАЙОННОЙ АДМИНИСТРАЦИИ И НА ПРЕДПРИЯТИИ, ОСУЩЕСТВЛЯЮЩЕМ ТЕПЛОСНАБЖЕНИЕ ДУДИНКИ - СУСК",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470013,
-      "time": "2026-12-25T07:08:29.051417+00:00",
-      "source": "ria",
-      "title": "СК устанавливает обстоятельства подготовки Дудинки и объектов теплоснабжения города",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470012,
-      "time": "2026-12-25T07:08:24.042559+00:00",
-      "source": "tass",
-      "title": "Мурашко поручил регионам обеспечить бесперебойную работу медслужб на праздники",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470011,
-      "time": "2026-12-25T07:07:27.050435+00:00",
-      "source": "tass",
-      "title": "Дело об аварии в Дудинке передано следователям по особо важным делам",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470010,
-      "time": "2026-12-25T07:06:50.480200+00:00",
-      "source": "ria",
-      "title": "Серийное производство отечественных базовых станций для сети 5G начнут в 2027 г - Минцифры",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470009,
-      "time": "2026-12-25T07:06:50.478727+00:00",
-      "source": "ria",
-      "title": "Санду пытается скрыть свои провалы, утверждая, что Россия \"бросила\" Приднестровье - МИД",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470008,
-      "time": "2026-12-25T07:04:57.800066+00:00",
-      "source": "ria",
-      "title": "Мурашко поручил регионам обеспечить бесперебойную работу медслужб в праздники",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470006,
-      "time": "2026-12-25T07:04:33.045003+00:00",
-      "source": "tass",
-      "title": "СК ПРОВЕДЕТ ПРОВЕРКУ ФИНАНСОВО-ХОЗЯЙСТВЕННОЙ ДЕЯТЕЛЬНОСТИ АДМИНИСТРАЦИИ В ДУДИНКЕ - ВЕДОМСТВО",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470005,
-      "time": "2026-12-25T07:04:17.640758+00:00",
-      "source": "ria",
-      "title": "МУРАШКО ПОРУЧИЛ РЕГИОНАМ ОРГАНИЗОВАТЬ БЕСПЕРЕБОЙНУЮ РАБОТУ АПТЕК В ПРАЗДНИКИ, ПРОКОНТРОЛИРОВАТЬ СВОЕВРЕМЕННУЮ ВЫПИСКУ ЛЬГОТНЫХ ЛЕКАРСТВ - МИНЗДРАВ РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470004,
-      "time": "2026-12-25T07:04:09.512587+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: Доходность длинных ОФЗ, вероятно, закрепится чуть выше 17% - ПСБ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470003,
-      "time": "2026-12-25T07:03:50.058991+00:00",
-      "source": "tass",
-      "title": "Набсовет банка \"Санкт-Петербург\" утвердил стратегию его развития на 2027-2029 годы",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470002,
-      "time": "2026-12-25T07:03:22.157443+00:00",
-      "source": "ria",
-      "title": "ДЕЛО, ВОЗБУЖДЕННОЕ ПОСЛЕ КОММУНАЛЬНОЙ АВАРИИ В ДУДИНКЕ В КРАСНОЯРСКЕ КРАЕ, ПЕРЕДАНО В ПРОИЗВОДСТВО ОСОБО ВАЖНЫХ ДЕЛ – ГСУ СК РИА НОВОСТИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469875,
-      "time": "2026-12-25T07:03:20.999882+00:00",
-      "source": "vedomosti",
-      "title": "Япония нарастит поддержку военных баз США на 50%",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110470000,
-      "time": "2026-12-25T07:02:43.950240+00:00",
-      "source": "ria",
-      "title": "СК УСТАНАВЛИВАЕТ ОБСТОЯТЕЛЬСТВА ПОДГОТОВКИ ГОРОДА И ОБЪЕКТОВ ТЕПЛОСНАБЖЕНИЯ ДУДИНКИ К ТЕКУЩЕМУ ОТОПИТЕЛЬНОМУ СЕЗОНУ – ГСУ СК РИА НОВОСТИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469999,
-      "time": "2026-12-25T07:02:42.076988+00:00",
-      "source": "tass",
-      "title": "ИЗЪЯТА ДОКУМЕНТАЦИЯ ОБ ОРГАНИЗАЦИИ ТЕПЛОСНАБЖЕНИЯ В ДУДИНКЕ, ГДЕ ВВЕДЕН РЕЖИМ ЧС - СК РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469998,
-      "time": "2026-12-25T07:02:31.080887+00:00",
-      "source": "tass",
-      "title": "ДЕЛО ОБ АВАРИИ В ДУДИНКЕ ПЕРЕДАНО СЛЕДОВАТЕЛЯМ ПО ОСОБО ВАЖНЫМ ДЕЛАМ - СК РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469997,
-      "time": "2026-12-25T07:02:17.540419+00:00",
-      "source": "ria",
-      "title": "Оказание неотложной помощи в больнице Дудинки выполняется в полном объеме - власти",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469996,
-      "time": "2026-12-25T07:01:23.315352+00:00",
-      "source": "tass",
-      "title": "МУРАШКО ПОРУЧИЛ РЕГИОНАМ ОБЕСПЕЧИТЬ НА ПРАЗДНИКАХ КРУГЛОСУТОЧНОЕ ДЕЖУРСТВО МЕДИКОВ ПРИ НЕБЛАГОПРИЯТНЫХ УСЛОВИЯХ НА ФЕДЕРАЛЬНЫХ ТРАССАХ - МИНЗДРАВ РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469995,
-      "time": "2026-12-25T07:00:47.075256+00:00",
-      "source": "tass",
-      "title": "Посольство РФ предпримет все шаги, чтобы сохранить жизнь обвиняемым на Бали россиянам",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469994,
-      "time": "2026-12-25T07:00:38.118017+00:00",
-      "source": "tass",
-      "title": "МУРАШКО ПОРУЧИЛ РУКОВОДИТЕЛЯМ РЕГИОНАЛЬНОГО ЗДРАВООХРАНЕНИЯ КОНТРОЛИРОВАТЬ НА ПРАЗДНИКАХ НАЛИЧИЕ ЛЕКАРСТВ ОТ ГРИППА - МИНЗДРАВ РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469993,
-      "time": "2026-12-25T07:00:23.055475+00:00",
-      "source": "tass",
-      "title": "МУРАШКО ПОРУЧИЛ РЕГИОНАМ НА ПРАЗДНИКАХ КОНТРОЛИРОВАТЬ СВОЕВРЕМЕННУЮ ВЫПИСКУ И ОБСЛУЖИВАНИЕ ЛЬГОТНЫХ РЕЦЕПТОВ - МИНЗДРАВ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469992,
-      "time": "2026-12-25T07:00:03.120861+00:00",
-      "source": "ria",
-      "title": "МУРАШКО ПОРУЧИЛ РЕГИОНАМ ОБЕСПЕЧИТЬ БЕСПЕРЕБОЙНУЮ РАБОТУ МЕДИЦИНСКИХ СЛУЖБ В ПЕРИОД НОВОГОДНИХ ПРАЗДНИКОВ - МИНЗДРАВ РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469991,
-      "time": "2026-12-25T07:00:01.039212+00:00",
-      "source": "interfax",
-      "title": "Venture Global заключила два 20-летних контракта на поставку СПГ в Таиланд и Японию",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469952,
-      "time": "2026-12-25T06:59:12.131235+00:00",
-      "source": "vedomosti",
-      "title": "В Киргизии предприятия перейдут на ночной режим из-за энергокризиса",
-      "summary": "",
-      "instruments": [
-        "GAZP_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469989,
-      "time": "2026-12-25T06:58:24.308702+00:00",
-      "source": "ria",
-      "title": "СЕРИЙНОЕ ПРОИЗВОДСТВО РОССИЙСКИХ БАЗОВЫХ СТАНЦИЙ ДЛЯ СЕТЕЙ 5G ПЛАНИРУЕТСЯ ЗАПУСТИТЬ В 2027 ГОДУ - ПРЕЗЕНТАЦИЯ ГЛАВЫ МИНЦИФРЫ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469987,
-      "time": "2026-12-25T06:55:09.808617+00:00",
-      "source": "interfax",
-      "title": "SoftBank отложила запланированный листинг SB Energy в США - СМИ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469986,
-      "time": "2026-12-25T06:54:14.552445+00:00",
-      "source": "ria",
-      "title": "Автомобилям на подъездах к Крымскому мосту нужно пройти досмотр - Минтранс РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469984,
-      "time": "2026-12-25T06:53:37.339078+00:00",
-      "source": "ria",
-      "title": "Трое детей, погибшие при пожаре в Самаре, остались без присмотра взрослых – СУСК",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469983,
-      "time": "2026-12-25T06:53:33.044812+00:00",
-      "source": "tass",
-      "title": "ДИПЛОМАТЫ ПРЕДПРИМУТ ВСЕ НЕОБХОДИМЫЕ ШАГИ ДЛЯ ТОГО, ЧТОБЫ СОХРАНИТЬ ЖИЗНЬ ОБВИНЯЕМЫМ НА БАЛИ РОССИЯНАМ, ЗАЯВИЛИ ТАСС В ПОСОЛЬСТВЕ РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469982,
-      "time": "2026-12-25T06:53:02.976464+00:00",
-      "source": "ria",
-      "title": "В Молдавии нарастает давление на собственных граждан - МИД РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469981,
-      "time": "2026-12-25T06:52:39.032781+00:00",
-      "source": "tass",
-      "title": "ДИПЛОМАТЫ РФ В ИНДОНЕЗИИ НАХОДЯТСЯ В КОНТАКТЕ С МЕСТНЫМИ ПРАВООХРАНИТЕЛЯМИ ПО ДЕЛУ РОССИЯН, ОБВИНЯЕМЫХ В СОЗДАНИИ НАРКОЛАБОРАТОРИИ - ПОСОЛЬСТВО ТАСС",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469980,
-      "time": "2026-12-25T06:52:30.048967+00:00",
-      "source": "tass",
-      "title": "ПОСОЛЬСТВО РФ ОКАЗЫВАЕТ ВСЕСТОРОННЕЕ КОНСУЛЬСКОЕ СОДЕЙСТВИЕ ОБВИНЯЕМЫМ НА БАЛИ РОССИЯНАМ, ЗАЯВИЛИ ТАСС В ДИППРЕДСТАВИТЕЛЬСТВЕ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469979,
-      "time": "2026-12-25T06:52:29.383730+00:00",
-      "source": "interfax",
-      "title": "БКС планирует развиваться без привлечения стороннего капитала - компания",
-      "summary": "",
-      "instruments": [
-        "VTBR_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469978,
-      "time": "2026-12-25T06:52:08.363299+00:00",
-      "source": "interfax",
-      "title": "Финансовые цели банка \"Санкт-Петербург\" на 2027-2029 гг - ROE не менее 15% и CIR не выше 36% по МСФО",
-      "summary": "",
-      "instruments": [
-        "BSPB_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469977,
-      "time": "2026-12-25T06:51:30.097867+00:00",
-      "source": "tass",
-      "title": "Стоимость строительства аэропорта под Омском оценивается в 73,3 млрд рублей - губернатор",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469976,
-      "time": "2026-12-25T06:50:50.038863+00:00",
-      "source": "tass",
-      "title": "Акции \"Евротранса\" на Мосбирже ускорили снижение после дискретного аукциона",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469974,
-      "time": "2026-12-25T06:47:30.277234+00:00",
-      "source": "vedomosti",
-      "title": "Путин назначил Сергея Похилько послом в Замбии",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469973,
-      "time": "2026-12-25T06:47:29.631659+00:00",
-      "source": "tass",
-      "title": "В Минтрансе напомнили о правилах проезда по Крымскому мосту после открытия движения",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469972,
-      "time": "2026-12-25T06:46:30.106186+00:00",
-      "source": "ria",
-      "title": "ТРОЕ ДЕТЕЙ, ПОГИБШИЕ В САМАРЕ ПРИ ПОЖАРЕ, БЫЛИ ОСТАВЛЕНЫ БЕЗ ПРИСМОТРА ВЗРОСЛЫХ, ВОЗБУЖДЕНО ДЕЛО О ПРИЧИНЕНИИ СМЕРТИ ПО НЕОСТОРОЖНОСТИ - СУСК",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469971,
-      "time": "2026-12-25T06:46:23.026864+00:00",
-      "source": "tass",
-      "title": "Страны - импортеры переплатили за топливо в 2026 году $680 млрд из-за конфликтов - FT",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469970,
-      "time": "2026-12-25T06:46:02.026733+00:00",
-      "source": "ria",
-      "title": "ОБЯЗАТЕЛЬНЫЕ ПРАВИЛА ПО-ПРЕЖНЕМУ ДЕЙСТВУЮТ ДЛЯ АВТОМОБИЛЕЙ НА ПОДЪЕЗДАХ К МОСТУ В КРЫМ: НАДО ПРОЙТИ ДОСМОТР ТРАНСПОРТА И БАГАЖА – МИНТРАНС РОССИИ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469969,
-      "time": "2026-12-25T06:45:15.541526+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: Индекс Мосбиржи продолжит торги в зоне 2150-2200п в пятницу - ПСБ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469968,
-      "time": "2026-12-25T06:44:38.097991+00:00",
-      "source": "tass",
-      "title": "БКС опроверг информацию о продаже бизнеса группе ВТБ",
-      "summary": "",
-      "instruments": [
-        "VTBR_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469967,
-      "time": "2026-12-25T06:44:17.676310+00:00",
-      "source": "ria",
-      "title": "Трое детей погибли при пожаре в многоэтажном доме в Самаре - ГУМЧС",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469964,
-      "time": "2026-12-25T06:42:21.213607+00:00",
-      "source": "eDisclosure",
-      "title": "Заседание Совета директоров ПАО «ТГК-1»: рассмотрение отчетов, инвестиционной программы и назначение нового заместителя генерального директора",
-      "summary": "Совет директоров Публичного акционерного общества «Территориальная генерирующая компания №1» (ПАО «ТГК-1») проведет заседание 25 декабря 2026 года. Повестка дня включает рассмотрение закупочной политики, отчетов по выполнению бизнес-плана за 9 месяцев 2026 года, кредитной политики, мероприятий по оптимизации расходов, изменений в реестре непрофильных активов, благотворительной помощи, инвестиционной программы на 2027 год, бюджета доходов и расходов, а также согласование назначения заместителя генерального директора.",
-      "instruments": [
-        "TGKA_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469963,
-      "time": "2026-12-25T06:40:25.050378+00:00",
-      "source": "tass",
-      "title": "ИНТЕРВЬЮ: На Дальнем Востоке хотят начать выпуск золотых слитков для населения",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469962,
-      "time": "2026-12-25T06:39:43.053571+00:00",
-      "source": "tass",
-      "title": "ТРОЕ ДЕТЕЙ ПОГИБЛИ ПРИ ПОЖАРЕ В ЖИЛОМ ДОМЕ В САМАРЕ - ГУ МЧС",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469961,
-      "time": "2026-12-25T06:38:51.875591+00:00",
-      "source": "ria",
-      "title": "ТРОЕ ДЕТЕЙ ПОГИБЛИ ПРИ ПОЖАРЕ В МНОГОЭТАЖНОМ ДОМЕ В САМАРЕ - ГУМЧС",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469960,
-      "time": "2026-12-25T06:38:26.064631+00:00",
-      "source": "tass",
-      "title": "Захарова назвала заявления Санду об РФ и Приднестровье попытками скрыть свои провалы",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469959,
-      "time": "2026-12-25T06:37:38.051032+00:00",
-      "source": "tass",
-      "title": "Автомобильное движение по Крымскому мосту запущено по временной схеме - Хуснуллин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469958,
-      "time": "2026-12-25T06:37:28.930222+00:00",
-      "source": "ria",
-      "title": "Автомобильное движение по Крымскому мосту запущено по временной схеме - Хуснуллин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469957,
-      "time": "2026-12-25T06:35:26.042235+00:00",
-      "source": "tass",
-      "title": "Средний срок потребкредита в ноябре достиг минимума за последние 1,5 года",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469956,
-      "time": "2026-12-25T06:35:18.849467+00:00",
-      "source": "interfax",
-      "title": "Запущено автомобильное движение по Крымскому мосту - Хуснуллин",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469955,
-      "time": "2026-12-25T06:35:04.139746+00:00",
-      "source": "interfax",
-      "title": "Цены корпоблигаций в пятницу могут подрасти в рамках коррекции после падения на итогах заседания ЦБ - Интерфакс-ЦЭА",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": -1.0,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "падения",
-            -1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110469953,
-      "time": "2026-12-25T06:32:31.880864+00:00",
-      "source": "ria",
-      "title": "Санду пытается скрыть свои провалы, утверждая, что Россия \"бросила\" Приднестровье - МИД",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469951,
-      "time": "2026-12-25T06:31:30.823475+00:00",
-      "source": "ria",
-      "title": "В Молдавии нарастает давление на собственных граждан - МИД РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469950,
-      "time": "2026-12-25T06:31:23.358101+00:00",
-      "source": "tass",
-      "title": "АВТОМОБИЛЬНОЕ ДВИЖЕНИЕ ПО КРЫМСКОМУ МОСТУ ЗАПУЩЕНО ПО ВРЕМЕННОЙ СХЕМЕ - ХУСНУЛЛИН",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469949,
-      "time": "2026-12-25T06:31:14.609737+00:00",
-      "source": "ria",
-      "title": "УТРОМ В ПЯТНИЦУ ЗАПУЩЕНО АВТОМОБИЛЬНОЕ ДВИЖЕНИЕ ПО КРЫМСКОМУ МОСТУ ПО ВРЕМЕННОЙ СХЕМЕ - ХУСНУЛЛИН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469948,
-      "time": "2026-12-25T06:30:48.868844+00:00",
-      "source": "ria",
-      "title": "Растущий интерес к гражданству РФ в Приднестровье показывает лживость слов Санду - МИД РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469947,
-      "time": "2026-12-25T06:30:32.591036+00:00",
-      "source": "interfax",
-      "title": "Рынок акций РФ открылся в основную сессию ростом индексов МосБиржи и РТС на 0,3%, лидирует ВТБ",
-      "summary": "",
-      "instruments": [
-        "AFKS_TQBR",
-        "AFLT_TQBR",
-        "ALRS_TQBR",
-        "CHMF_TQBR",
-        "GAZP_TQBR",
-        "GMKN_TQBR",
-        "IRAO_TQBR",
-        "LKOH_TQBR",
-        "MAGN_TQBR",
-        "MOEX_TQBR",
-        "MTSS_TQBR",
-        "NLMK_TQBR",
-        "NVTK_TQBR",
-        "PHOR_TQBR",
-        "PLZL_TQBR",
-        "ROSN_TQBR",
-        "RUAL_TQBR",
-        "SBER_TQBR",
-        "SNGS_TQBR",
-        "TATN_TQBR",
-        "VTBR_TQBR",
-        "VKCO_TQBR",
-        "YDEX_TQBR",
-        "T_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469946,
-      "time": "2026-12-25T06:30:24.023350+00:00",
-      "source": "tass",
-      "title": "В Омской области финансирование мероприятий нацпроектов в 2027 году увеличат в 1,5 раза",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469945,
-      "time": "2026-12-25T06:29:59.919491+00:00",
-      "source": "ria",
-      "title": "Россия не бросала Приднестровье - МИД РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469944,
-      "time": "2026-12-25T06:29:51.021924+00:00",
-      "source": "interfax",
-      "title": "Финансовые цели банка \"Санкт-Петербург\" на 2027-2029 гг - ROE не менее 15% и CIR не выше 36% по МСФО",
-      "summary": "",
-      "instruments": [
-        "BSPB_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469943,
-      "time": "2026-12-25T06:27:38.062728+00:00",
-      "source": "tass",
-      "title": "Запад конструирует неонацизм не только на Украине, но и во всем бывшем СССР - Медведчук",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469941,
-      "time": "2026-12-25T06:26:54.891999+00:00",
-      "source": "interfax",
-      "title": "ФИНАНСОВЫЕ ЦЕЛИ БАНКА \"САНКТ-ПЕТЕРБУРГ\" НА 2027-2029 ГГ - ROE НА УРОВНЕ НЕ МЕНЕЕ 15% И CIR НЕ ВЫШЕ 36% ПО МСФО - СООБЩЕНИЕ БАНКА",
-      "summary": "",
-      "instruments": [
-        "BSPB_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469937,
-      "time": "2026-12-25T06:25:20.316843+00:00",
-      "source": "ria",
-      "title": "САНДУ ПЫТАЕТСЯ СКРЫТЬ СОБСТВЕННЫЕ ПРОВАЛЫ, УТВЕРЖДАЯ, ЧТО РОССИЯ ЯКОБЫ БРОСИЛА ПРИДНЕСТРОВЬЕ - МИД РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469936,
-      "time": "2026-12-25T06:23:28.267950+00:00",
-      "source": "interfax",
-      "title": "ВЗГЛЯД: Основные риски рынка акций РФ переносятся на 2027г - \"Финам\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
       }
     }
   ]
