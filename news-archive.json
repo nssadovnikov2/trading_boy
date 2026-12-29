@@ -2,10 +2,66 @@
   "version": 1,
   "items": [
     {
+      "id": 110476551,
+      "time": "2026-12-29T17:34:27.933237+00:00",
+      "source": "ria",
+      "title": "Куба не разрабатывала и не будет разрабатывать наступательное вооружение - постпред",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110476546,
-      "time": "2026-12-29T17:29:04.121293+00:00",
+      "time": "2026-12-29T17:34:18.164276+00:00",
       "source": "vedomosti",
       "title": "Первый энергоблок АЭС «Руппур» вышел на финальный этап ввода в эксплуатацию",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476534,
+      "time": "2026-12-29T17:33:20.724086+00:00",
+      "source": "vedomosti",
+      "title": "Граждан Молдавии от 18 до 55 лет смогут призывать на военную подготовку",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476548,
+      "time": "2026-12-29T17:31:50.047390+00:00",
+      "source": "tass",
+      "title": "В Шереметьеве скорректировали расписание рейсов в Калининград из-за закрытия Храброво",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110476504,
+      "time": "2026-12-29T17:31:23.210626+00:00",
+      "source": "vedomosti",
+      "title": "Суд дал три года колонии мужчине, который сел на трон в Эрмитаже",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -172,20 +228,6 @@
       "time": "2026-12-29T17:12:54.879174+00:00",
       "source": "ria",
       "title": "ПВО сбила днем во вторник 10 украинских беспилотников - МО РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110476534,
-      "time": "2026-12-29T17:12:27.515658+00:00",
-      "source": "vedomosti",
-      "title": "Граждан Молдавии от 18 до 55 лет смогут призывать на военную подготовку",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -579,20 +621,6 @@
       "instruments": [
         "EVRZ_TQBR"
       ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110476504,
-      "time": "2026-12-29T16:54:59.477916+00:00",
-      "source": "vedomosti",
-      "title": "Суд дал три года колонии мужчине, который сел на трон в Эрмитаже",
-      "summary": "",
-      "instruments": [],
       "priority": false,
       "sentiment": {
         "value": 0.0,
@@ -73684,39 +73712,6 @@
       "time": "2026-12-25T06:23:28.267950+00:00",
       "source": "interfax",
       "title": "ВЗГЛЯД: Основные риски рынка акций РФ переносятся на 2027г - \"Финам\"",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110469935,
-      "time": "2026-12-25T06:23:24.026852+00:00",
-      "source": "tass",
-      "title": "Рынок акций РФ растет в начале торгов",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.7,
-        "class": "POSITIVE",
-        "matched": [
-          [
-            "растет",
-            0.7
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110469934,
-      "time": "2026-12-25T06:23:23.077210+00:00",
-      "source": "tass",
-      "title": "Кабмин выделит 1 млрд руб. для компенсации расходов авиакомпаний на льготные перевозки",
       "summary": "",
       "instruments": [],
       "priority": false,

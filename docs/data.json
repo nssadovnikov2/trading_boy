@@ -1,7 +1,7 @@
 {
   "bot": "trading_boy",
   "version": "0.4.0",
-  "updated_at": "2026-12-29T17:30:42.748438+00:00",
+  "updated_at": "2026-12-29T17:34:39.110822+00:00",
   "mode": "sandbox",
   "mode_title": "ПЕСОЧНИЦА — виртуальные деньги",
   "account_id": "5af90e50-f73f-430d-b53d-0634cebbce72",
@@ -14,7 +14,8 @@
     "instruments": [
       "SBER_TQBR",
       "101_SPBHKEX",
-      "OZON_TQBR"
+      "OZON_TQBR",
+      "YNDX@US_SPBEQRU"
     ]
   },
   "portfolio": {
@@ -4234,6 +4235,21 @@
         "3461.12",
         "3460.4"
       ],
+      "trades": []
+    },
+    {
+      "id": "YNDX@US_SPBEQRU",
+      "name": "Nebius Group N.V.",
+      "figi": "TCS609805522",
+      "lot": 1,
+      "currency": "usd",
+      "interval": "1 hour",
+      "last_candle_time": null,
+      "last_signal": null,
+      "last_action": "",
+      "candles": [],
+      "sma_fast": [],
+      "sma_slow": [],
       "trades": []
     }
   ],
