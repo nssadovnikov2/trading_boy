@@ -127,6 +127,11 @@ def make_handler(control_path: Path, runner: Runner) -> type[SimpleHTTPRequestHa
         def log_message(self, format: str, *args: Any) -> None:
             logger.debug("%s %s", self.address_string(), format % args)
 
+        def end_headers(self) -> None:
+            # Дашборд меняется при каждой правке: браузер не должен показывать старые файлы.
+            self.send_header("Cache-Control", "no-store")
+            super().end_headers()
+
         def _send_json(self, status: int, payload: dict[str, Any]) -> None:
             body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
             self.send_response(status)
