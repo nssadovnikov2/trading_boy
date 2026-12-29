@@ -3,6 +3,7 @@
   "trading_enabled": true,
   "instruments": [
     "SBER_TQBR",
-    "101_SPBHKEX"
+    "101_SPBHKEX",
+    "OZON_TQBR"
   ]
 }
