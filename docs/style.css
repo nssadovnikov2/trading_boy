@@ -100,7 +100,8 @@ main { max-width: 1080px; margin: 0 auto; }
 .tab.active { color: var(--text); border-color: var(--blue); background: rgba(88, 166, 255, 0.12); }
 
 #chart-wrap { position: relative; }
-#chart { width: 100%; height: 420px; display: block; }
+#chart { width: 100%; height: 420px; display: block; touch-action: pan-y; border-radius: 6px; }
+#chart:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 
 .legend { display: flex; gap: 18px; flex-wrap: wrap; padding: 6px 2px 2px; font-size: 12px; }
 .legend-item { display: inline-flex; align-items: center; gap: 6px; }
@@ -124,8 +125,8 @@ main { max-width: 1080px; margin: 0 auto; }
 .tooltip .row { display: flex; justify-content: space-between; gap: 16px; }
 .tooltip .row span:first-child { color: var(--muted); }
 
-.tables { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-@media (max-width: 800px) { .tables { grid-template-columns: 1fr; } }
+.tables { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+@media (max-width: 800px) { .tables { grid-template-columns: minmax(0, 1fr); } }
 
 .table-block {
   background: var(--panel);
@@ -133,6 +134,7 @@ main { max-width: 1080px; margin: 0 auto; }
   border-radius: 10px;
   padding: 12px 16px 14px;
   margin-bottom: 16px;
+  overflow-x: auto;
 }
 .table-block h2 { font-size: 14px; font-weight: 600; margin: 0 0 8px; }
 
@@ -150,6 +152,7 @@ tr:last-child td { border-bottom: none; }
 td.num, th.num { text-align: right; }
 .empty td { color: var(--muted); text-align: center; padding: 18px 0; }
 
+.cell-sub { color: var(--muted); font-size: 12px; }
 .side { font-weight: 600; }
 .side.buy, .side.BUY { color: var(--green); }
 .side.sell, .side.SELL { color: var(--red); }
@@ -181,7 +184,14 @@ td.num, th.num { text-align: right; }
 }
 
 .switch { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
-.switch input { display: none; }
+.switch input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.switch input:focus-visible + .slider { outline: 2px solid var(--blue); outline-offset: 2px; }
 .switch .slider {
   width: 44px;
   height: 24px;
@@ -244,16 +254,65 @@ td.num, th.num { text-align: right; }
 }
 .chip button:hover { color: var(--red); }
 
+.combo { position: relative; }
 #add-instrument {
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 8px;
   color: var(--text);
   padding: 5px 10px;
-  width: 130px;
+  width: 200px;
   font: inherit;
 }
 #add-instrument::placeholder { color: var(--muted); }
+#add-instrument:focus { outline: none; border-color: var(--blue); }
+
+.combo-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 10;
+  width: 360px;
+  max-width: calc(100vw - 48px);
+  max-height: 320px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+.combo-option {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.combo-option b { font-weight: 600; flex: none; min-width: 110px; }
+.combo-option .name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted);
+}
+.combo-option.active { background: rgba(88, 166, 255, 0.12); }
+.combo-option.active b { color: var(--blue); }
+.tag {
+  flex: none;
+  font-size: 11px;
+  color: var(--green);
+  border: 1px solid var(--green);
+  border-radius: 8px;
+  padding: 0 6px;
+}
+.combo-empty { padding: 8px 10px; color: var(--muted); font-size: 13px; }
 
 .pult-note {
   margin-top: 8px;
@@ -265,6 +324,13 @@ td.num, th.num { text-align: right; }
 .pult-note.error { color: var(--red); }
 
 .small { font-size: 12px; margin: 0 0 8px; }
-.news-title { cursor: help; }
 
 footer { max-width: 1080px; margin: 8px auto 0; color: var(--muted); font-size: 12px; }
+
+@media (max-width: 600px) {
+  body { padding: 0 10px 24px; font-size: 13px; }
+  .card .value { font-size: 18px; }
+  #chart { height: 260px; }
+  .tooltip { font-size: 11px; }
+  .pult-row { gap: 10px; }
+}

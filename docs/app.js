@@ -12,7 +12,7 @@ const STALE_MS = 2 * 60 * 60 * 1000; // после сколького данны
 
 const ACTIONS_URL = "https://github.com/nssadovnikov2/trading_boy/actions/workflows/trade.yml";
 
-const state = { data: null, demo: false, tab: null, layout: null };
+const state = { data: null, demo: false, tab: null, layout: null, cursor: null };
 
 const $ = (id) => document.getElementById(id);
 const fmt = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 2 });
@@ -55,28 +55,62 @@ function chartLabel(iso, withDate) {
   return `${day} ${time}`;
 }
 
+const STATUS_TEXT = {
+  NEW: "новая",
+  PARTIALLYFILL: "частично",
+  FILL: "исполнена",
+  CANCELLED: "отменена",
+  REJECTED: "отклонена",
+  UNSPECIFIED: "нет данных",
+};
+const SIDE_TEXT = { BUY: "Покупка", SELL: "Продажа" };
+const TONE_TEXT = { POSITIVE: "позитив", NEGATIVE: "негатив", NEUTRAL: "—" };
+
 function shortStatus(status) {
-  return String(status || "").replace("EXECUTION_REPORT_STATUS_", "");
+  const key = String(status || "").replace("EXECUTION_REPORT_STATUS_", "");
+  return STATUS_TEXT[key] || key || "—";
 }
 
-function figiName(figi, data) {
-  const known = data.instruments.find((item) => item.figi === figi);
-  return known ? known.id : figi;
+function sideText(side) {
+  return SIDE_TEXT[side] || side;
+}
+
+// Бумага по FIGI: название и тикер, если дашборд её знает; иначе сам FIGI.
+function instrumentOf(figi, data) {
+  const known = [...data.instruments, ...(data.available_instruments || [])].find((item) => item.figi === figi);
+  if (!known) return { name: null, ticker: figi, currency: "" };
+  return { name: known.name, ticker: known.id, currency: (known.currency || "").toUpperCase() };
+}
+
+// Валюта бумаги по тикеру (сделки записаны по тикеру, а не по FIGI).
+function currencyOfTicker(ticker) {
+  const known = [...state.data.instruments, ...(state.data.available_instruments || [])].find((item) => item.id === ticker);
+  return known ? (known.currency || "").toUpperCase() : "";
+}
+
+// Ячейка инструмента: название, под ним тикер. Без названия — тикер приглушённо.
+function instrumentCell(name, ticker) {
+  const cell = el("td");
+  if (name && name !== ticker) cell.append(el("div", null, name), el("div", "cell-sub", ticker));
+  else cell.append(el("span", "muted", ticker));
+  return cell;
 }
 
 /* ---------------------------------------------------------------- данные */
 
 async function loadData() {
-  let response = await fetch("data.json", { cache: "no-store" });
+  let response = await fetch("data.json", { cache: "no-store" }).catch(() => null);
   let demo = false;
-  if (!response.ok) {
-    response = await fetch("data.example.json", { cache: "no-store" });
-    demo = response.ok;
+  if (!response || !response.ok) {
+    response = await fetch("data.example.json", { cache: "no-store" }).catch(() => null);
+    demo = Boolean(response && response.ok);
   }
-  if (!response.ok) {
-    document.body.prepend(el("div", "stale", "Не удалось загрузить данные дашборда."));
+  if (!response || !response.ok) {
+    $("load-error").classList.remove("hidden");
+    if (!state.data) $("loading").textContent = "Данные пока не загрузились.";
     return;
   }
+  $("load-error").classList.add("hidden");
   state.data = await response.json();
   state.demo = demo;
   await render();
@@ -98,18 +132,38 @@ function renderHeader() {
   renderStale();
 }
 
+function ageText(minutes) {
+  if (minutes < 1) return "только что";
+  if (minutes < 60) return `${minutes} мин назад`;
+  return `${Math.floor(minutes / 60)} ч назад`;
+}
+
+// Шапка показывает, когда робот последний раз записал данные. Если они старше
+// STALE_MS, время краснеет и появляется баннер с объяснением.
 function updateAgo() {
   if (!state.data) return;
   const minutes = Math.max(0, Math.round((Date.now() - new Date(state.data.updated_at).getTime()) / 60000));
-  $("updated").textContent = minutes < 1 ? "только что" : `обновлено ${minutes} мин назад`;
+  const updated = $("updated");
+  updated.textContent = `данные на ${localTime(state.data.updated_at)} · ${ageText(minutes)}`;
+  updated.title = "Когда робот последний раз обновил данные. Страница перечитывает их сама каждые 5 минут.";
+  updated.classList.toggle("down", isStale());
+}
+
+function isStale() {
+  return Boolean(state.data) && !state.demo && Date.now() - new Date(state.data.updated_at).getTime() > STALE_MS;
 }
 
 function renderStale() {
   if (!state.data) return;
-  const age = Date.now() - new Date(state.data.updated_at).getTime();
-  const stale = !state.demo && age > STALE_MS;
+  const stale = isStale();
+  if (stale) {
+    $("stale-text").textContent =
+      `Робот не обновлял данные больше двух часов (последний раз — ${localTime(state.data.updated_at)}). ` +
+      "Возможно, истёк токен или облако не запускалось.";
+  }
   $("stale").classList.toggle("hidden", !stale);
   $("stale").querySelector("a").href = ACTIONS_URL;
+  updateAgo();
 }
 
 /* ---------------------------------------------------------------- карточки */
@@ -160,11 +214,14 @@ function renderInstrument() {
   if (!instrument) return;
   const note = [];
   note.push(`лот: ${instrument.lot}`);
+  if (instrument.currency) note.push(`валюта: ${instrument.currency.toUpperCase()}`);
   if (instrument.last_signal) note.push(`последний сигнал: ${instrument.last_signal}`);
   if (instrument.last_action) note.push(instrument.last_action);
   $("instrument-note").textContent = note.join(" · ");
   $("legend-fast").textContent = state.data.strategy.fast_period;
   $("legend-slow").textContent = state.data.strategy.slow_period;
+  state.cursor = null;
+  hideTooltip();
   drawChart(instrument);
 }
 
@@ -284,7 +341,7 @@ function drawChart(instrument) {
     ctx.fill();
   });
 
-  state.layout = { padLeft, plotW, candles, instrument };
+  state.layout = { padLeft, padTop, plotW, plotH, candles, instrument };
 }
 
 function drawLine(ctx, values, x, y, color) {
@@ -305,18 +362,33 @@ function drawLine(ctx, values, x, y, color) {
 
 /* ---------------------------------------------------------------- наведение на график */
 
-function onHover(event) {
+function hideTooltip() {
+  state.cursor = null;
+  $("tooltip").classList.add("hidden");
+}
+
+// Индекс свечи под горизонтальной координатой указателя (мышь или палец).
+function candleIndexAt(clientX) {
+  const layout = state.layout;
+  const box = $("chart").getBoundingClientRect();
+  const relativeX = clientX - box.left;
+  const n = layout.candles.length;
+  return Math.min(n - 1, Math.max(0, Math.floor(((relativeX - layout.padLeft) / layout.plotW) * n)));
+}
+
+// Показывает подсказку по свече: index — номер свечи, (clientX, clientY) — точка привязки.
+function showTooltip(index, clientX, clientY) {
   const layout = state.layout;
   const tooltip = $("tooltip");
   if (!layout) {
-    tooltip.classList.add("hidden");
+    hideTooltip();
     return;
   }
-  const box = $("chart").getBoundingClientRect();
-  const relativeX = event.clientX - box.left;
   const n = layout.candles.length;
-  const index = Math.min(n - 1, Math.max(0, Math.floor(((relativeX - layout.padLeft) / layout.plotW) * n)));
+  index = Math.min(n - 1, Math.max(0, index));
+  state.cursor = index;
   const candle = layout.candles[index];
+  $("chart").setAttribute("aria-label", `Свеча ${localTime(candle.t)}: открытие ${number(candle.o)}, закрытие ${number(candle.c)}`);
   const trade = layout.instrument.trades.find((item) => item.candle_time === candle.t);
 
   const rows = [
@@ -342,10 +414,22 @@ function onHover(event) {
   tooltip.classList.remove("hidden");
 
   const wrap = $("chart-wrap").getBoundingClientRect();
-  const left = Math.min(event.clientX - wrap.left + 14, wrap.width - tooltip.offsetWidth - 8);
-  const top = Math.min(event.clientY - wrap.top + 14, wrap.height - tooltip.offsetHeight - 8);
+  const left = Math.min(clientX - wrap.left + 14, wrap.width - tooltip.offsetWidth - 8);
+  const top = Math.min(clientY - wrap.top + 14, wrap.height - tooltip.offsetHeight - 8);
   tooltip.style.left = `${Math.max(0, left)}px`;
   tooltip.style.top = `${Math.max(0, top)}px`;
+}
+
+// Клавиатура: стрелки двигают подсказку по свечам, Esc скрывает.
+function showCandleFromKeyboard(index) {
+  const layout = state.layout;
+  if (!layout) return;
+  const n = layout.candles.length;
+  const clamped = Math.min(n - 1, Math.max(0, index));
+  const box = $("chart").getBoundingClientRect();
+  const clientX = box.left + layout.padLeft + ((clamped + 0.5) * layout.plotW) / n;
+  const clientY = box.top + layout.padTop;
+  showTooltip(clamped, clientX, clientY);
 }
 
 /* ---------------------------------------------------------------- таблицы */
@@ -368,7 +452,10 @@ function fillTable(id, rows, emptyText) {
 const PULT = {
   live: false,          // отвечает ли /api/control
   control: null,        // {trading_enabled, instruments}
+  bound: false,         // обработчики вешаются один раз, а не при каждом обновлении данных
 };
+
+const COMBO_LIMIT = 50; // сколько подсказок показывать в выпадающем списке
 
 function pultNote(text, isError = false) {
   const note = $("pult-note");
@@ -399,14 +486,42 @@ async function pultFetch(url, payload) {
   return data;
 }
 
-async function pultCommand(payload, confirmText) {
-  if (confirmText && !window.confirm(confirmText)) return;
+const PULT_HOLD_MS = 60 * 1000; // команда выполняется в Actions около минуты — кнопку держим занятой
+
+// Пока идёт запрос пульта, все его кнопки заблокированы: двойной клик не шлёт второй раз.
+async function runPult(task) {
+  const controls = [...document.querySelectorAll("#pult button, #pult input, #positions button")];
+  controls.forEach((control) => { control.disabled = true; });
   try {
-    const data = await pultFetch("/api/command", payload);
-    pultNote(data.message);
-  } catch (error) {
-    pultNote(error.message, true);
+    return await task();
+  } finally {
+    controls.forEach((control) => { control.disabled = false; });
   }
+}
+
+function holdButton(button, label) {
+  const original = button.textContent;
+  button.disabled = true;
+  button.textContent = label;
+  setTimeout(() => {
+    button.disabled = false;
+    button.textContent = original;
+  }, PULT_HOLD_MS);
+}
+
+async function pultCommand(payload, confirmText, button) {
+  if (confirmText && !window.confirm(confirmText)) return;
+  const sent = await runPult(async () => {
+    try {
+      const data = await pultFetch("/api/command", payload);
+      pultNote(data.message);
+      return true;
+    } catch (error) {
+      pultNote(error.message, true);
+      return false;
+    }
+  });
+  if (sent && button) holdButton(button, "Отправлено…");
 }
 
 function renderPultControl() {
@@ -424,15 +539,25 @@ function renderPultControl() {
     const remove = el("button", null, "×");
     remove.title = `Убрать ${id} из списка для торговли`;
     remove.addEventListener("click", async () => {
-      const remaining = list.filter((other) => other !== id);
-      try {
-        const data = await pultFetch("/api/control", { instruments: remaining.length ? remaining : [] });
-        PULT.control = data.control;
-        renderPultControl();
-        pultNote(data.message);
-      } catch (error) {
-        pultNote(error.message, true);
+      if (list.length === 1) {
+        pultNote("Нельзя убрать последний инструмент: пустой список означает «как в конфиге».", true);
+        return;
       }
+      const holding = state.data.portfolio.positions.some((item) => instrumentOf(item.instrument_id, state.data).ticker === id)
+        ? `\n\nПозиция ${id} открыта: робот её не закроет. Закройте её кнопкой «Закрыть» в таблице позиций.`
+        : "";
+      if (!window.confirm(`Убрать ${id} из списка для торговли?\n\nРобот перестанет торговать этим инструментом.${holding}`)) return;
+      const remaining = list.filter((other) => other !== id);
+      await runPult(async () => {
+        try {
+          const data = await pultFetch("/api/control", { instruments: remaining });
+          PULT.control = data.control;
+          renderPultControl();
+          pultNote(data.message);
+        } catch (error) {
+          pultNote(error.message, true);
+        }
+      });
     });
     chip.append(label, remove);
     chips.append(chip);
@@ -448,54 +573,67 @@ async function initPult() {
   } catch {
     PULT.live = false;
   }
+  // Публичная копия (GitHub Pages) управлять не может: блок про локальный запуск там ни к чему.
+  const local = ["localhost", "127.0.0.1"].includes(location.hostname);
   $("pult").classList.toggle("hidden", !PULT.live);
-  $("pult-off").classList.toggle("hidden", PULT.live);
+  $("pult-off").classList.toggle("hidden", PULT.live || !local);
   if (!PULT.live) return;
 
   renderPultControl();
+  if (!PULT.bound) {
+    PULT.bound = true;
+    bindPult();
+  }
+}
 
+function activeInstruments() {
+  return PULT.control.instruments || state.data.instruments.map((item) => item.id);
+}
+
+function bindPult() {
   $("trade-toggle").addEventListener("change", async (event) => {
     const enabled = event.target.checked;
-    try {
-      const data = await pultFetch("/api/control", { trading_enabled: enabled });
-      PULT.control = data.control;
+    // Остановка безопасна, поэтому подтверждаем только включение на реальном счёте.
+    if (enabled && state.data.mode === "real" &&
+        !window.confirm("Включить автономную торговлю на РЕАЛЬНОМ счёте?\n\nРобот начнёт открывать сделки на следующей закрытой свече.")) {
       renderPultControl();
-      pultNote(data.message);
-    } catch (error) {
-      pultNote(error.message, true);
-      renderPultControl(); // вернуть реальное состояние
+      return;
     }
+    await runPult(async () => {
+      try {
+        const data = await pultFetch("/api/control", { trading_enabled: enabled });
+        PULT.control = data.control;
+        renderPultControl();
+        pultNote(data.message);
+      } catch (error) {
+        pultNote(error.message, true);
+        renderPultControl(); // вернуть реальное состояние
+      }
+    });
   });
 
-  $("cancel-all").addEventListener("click", () =>
-    pultCommand({ command: "cancel-all" }, "Снять все активные заявки счёта?")
-  );
+  const cancelAll = $("cancel-all");
+  cancelAll.addEventListener("click", () => {
+    const count = state.data.portfolio.active_orders.length;
+    const text = count
+      ? `Снять все активные заявки на счёте (сейчас: ${count})?\n\nПозиции не изменятся.`
+      : "В последних данных активных заявок нет. Всё равно отправить команду снятия?";
+    pultCommand({ command: "cancel-all" }, text, cancelAll);
+  });
 
   const addInstrument = $("add-instrument");
-  const addInstrumentBtn = $("add-instrument-btn");
-  const catalog = $("provider-instruments");
-  catalog.replaceChildren();
-  for (const item of state.data.available_instruments || []) {
-    const option = el("option");
-    option.value = item.id;
-    option.label = `${item.name} · ${item.currency}`;
-    catalog.append(option);
-  }
   const add = async () => {
-    const value = addInstrument.value.trim().toUpperCase();
-    if (!value) return;
-    const known = (state.data.available_instruments || []).find((item) => item.id === value);
-    if (!known) {
-      pultNote("Выберите инструмент из списка Т-Инвестиций.", true);
-      return;
-    }
-    const current = PULT.control.instruments || state.data.instruments.map((item) => item.id);
-    if (current.includes(value)) {
-      pultNote(`${value} уже в списке`, true);
+    const query = addInstrument.value.trim();
+    if (!query) return;
+    const instrument = resolveInstrument(query);
+    if (!instrument) return;
+    const current = activeInstruments();
+    if (current.includes(instrument.id)) {
+      pultNote(`${instrument.id} уже в списке`, true);
       return;
     }
     try {
-      const data = await pultFetch("/api/control", { instruments: [...current, value] });
+      const data = await pultFetch("/api/control", { instruments: [...current, instrument.id] });
       PULT.control = data.control;
       renderPultControl();
       pultNote(data.message);
@@ -504,30 +642,159 @@ async function initPult() {
       pultNote(error.message, true);
     }
   };
-  addInstrumentBtn.addEventListener("click", add);
-  addInstrument.addEventListener("keydown", (event) => {
-    if (event.key === "Enter") add();
+  $("add-instrument-btn").addEventListener("click", add);
+  bindInstrumentPicker(add);
+}
+
+/* ---------------------------------------------------------------- выбор инструмента */
+
+function catalog() {
+  return (state.data && state.data.available_instruments) || [];
+}
+
+// Поиск по тикеру и названию. Сначала совпадения по началу тикера, затем по началу названия.
+function matchInstruments(query, limit = COMBO_LIMIT) {
+  const q = query.trim().toLowerCase();
+  if (!q) return catalog().slice(0, limit);
+  return catalog()
+    .map((item) => {
+      const id = item.id.toLowerCase();
+      const name = item.name.toLowerCase();
+      let rank = -1;
+      if (id.startsWith(q)) rank = 0;
+      else if (name.startsWith(q)) rank = 1;
+      else if (id.includes(q) || name.includes(q)) rank = 2;
+      return { item, rank };
+    })
+    .filter((entry) => entry.rank >= 0)
+    .sort((a, b) => a.rank - b.rank)
+    .slice(0, limit)
+    .map((entry) => entry.item);
+}
+
+// Превращает текст поля в один инструмент: точный ticker_class, однозначный тикер
+// или единственная подсказка. Иначе — понятное сообщение, что уточнить.
+function resolveInstrument(query) {
+  if (!catalog().length) {
+    pultNote("Список инструментов ещё не загружен — появится после следующего обновления данных роботом.", true);
+    return null;
+  }
+  const q = query.trim().toUpperCase();
+  const unique = (list) => (list.length === 1 ? list[0] : null);
+  const found =
+    unique(catalog().filter((item) => item.id === q)) ||
+    unique(catalog().filter((item) => item.id.split("_")[0] === q)) ||
+    unique(matchInstruments(query, Infinity));
+  if (found) return found;
+  const candidates = matchInstruments(query, Infinity);
+  pultNote(
+    candidates.length
+      ? "Уточните инструмент: выберите его из подсказок."
+      : "Такого инструмента нет в списке Т-Инвестиций.",
+    true
+  );
+  return null;
+}
+
+function bindInstrumentPicker(onAdd) {
+  const input = $("add-instrument");
+  const list = $("add-options");
+  let matches = [];
+  let active = -1;
+
+  const isOpen = () => !list.classList.contains("hidden");
+
+  function close() {
+    list.classList.add("hidden");
+    input.setAttribute("aria-expanded", "false");
+    active = -1;
+  }
+
+  function highlight(index) {
+    active = index;
+    [...list.querySelectorAll(".combo-option")].forEach((node, i) => {
+      node.classList.toggle("active", i === index);
+      if (i === index) node.scrollIntoView({ block: "nearest" });
+    });
+  }
+
+  function choose(index) {
+    const item = matches[index];
+    if (!item) return;
+    input.value = item.id;
+    close();
+  }
+
+  function render() {
+    const query = input.value;
+    matches = matchInstruments(query);
+    const held = new Set(activeInstruments());
+    list.replaceChildren();
+    if (!catalog().length) {
+      list.append(el("li", "combo-empty", "Список инструментов ещё не загружен роботом"));
+    } else if (!matches.length) {
+      list.append(el("li", "combo-empty", "Ничего не найдено"));
+    }
+    matches.forEach((item, index) => {
+      const option = el("li", "combo-option");
+      option.setAttribute("role", "option");
+      option.append(el("b", null, item.id), el("span", "name", `${item.name} · ${item.currency}`));
+      if (held.has(item.id)) option.append(el("span", "tag", "в списке"));
+      option.addEventListener("mousedown", (event) => {
+        event.preventDefault(); // не даём полю потерять фокус раньше клика
+        choose(index);
+      });
+      list.append(option);
+    });
+    list.classList.remove("hidden");
+    input.setAttribute("aria-expanded", "true");
+    highlight(matches.length ? 0 : -1);
+  }
+
+  input.addEventListener("focus", render);
+  input.addEventListener("input", render);
+  input.addEventListener("blur", close);
+  input.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      if (!isOpen()) return render();
+      if (!matches.length) return;
+      const step = event.key === "ArrowDown" ? 1 : -1;
+      highlight((active + step + matches.length) % matches.length);
+    } else if (event.key === "Escape") {
+      close();
+    } else if (event.key === "Enter") {
+      event.preventDefault();
+      if (isOpen() && active >= 0) {
+        choose(active);
+      } else {
+        close();
+        onAdd();
+      }
+    }
   });
 }
 
 function renderPositions() {
   const data = state.data;
   const positions = data.portfolio.positions.map((position) => {
+    const info = instrumentOf(position.instrument_id, data);
     const row = el("tr");
     row.append(
-      el("td", null, figiName(position.instrument_id, data)),
+      instrumentCell(info.name, info.ticker),
       el("td", "num", String(position.lots)),
-      el("td", "num", position.average_price ? number(position.average_price) : "—")
+      el("td", "num", position.average_price ? moneyText(position.average_price, info.currency) : "—")
     );
     const actions = el("td");
     if (PULT.live) {
       const close = el("button", "btn small-btn danger", "Закрыть");
-      close.title = `Продать всю позицию ${position.instrument_id} по рынку`;
+      close.title = `Продать всю позицию ${info.name || info.ticker} по рынку`;
       close.addEventListener("click", (event) => {
         const figi = event.target.closest("tr").dataset.figi;
         pultCommand(
           { command: "close-position", figi },
-          `Закрыть позицию ${position.instrument_id}: продать ${position.lots} лот. по рынку?`
+          `Закрыть позицию ${info.name || info.ticker}?\n\nБудет продано ${position.lots} лот. по рынку — цена исполнения может отличаться от последней свечи.`,
+          close
         );
       });
       actions.append(close);
@@ -544,11 +811,12 @@ function renderPositions() {
 function renderOrders() {
   const data = state.data;
   const orders = data.portfolio.active_orders.map((order) => {
+    const info = instrumentOf(order.instrument_id, data);
     const row = el("tr");
+    row.title = `Номер заявки: ${order.order_id}`;
     row.append(
-      el("td", null, String(order.order_id).slice(0, 8)),
-      el("td", null, figiName(order.instrument_id, data)),
-      el("td", `side ${order.side.toLowerCase()}`, order.side),
+      instrumentCell(info.name, info.ticker),
+      el("td", `side ${order.side.toLowerCase()}`, sideText(order.side)),
       el("td", "num", `${order.executed_lots} из ${order.requested_lots}`),
       el("td", null, shortStatus(order.status))
     );
@@ -565,10 +833,10 @@ function renderTrades() {
     const row = el("tr");
     row.append(
       el("td", null, localTime(trade.time)),
-      el("td", null, trade.instrument_name || trade.instrument_id),
-      el("td", `side ${trade.side.toLowerCase()}`, trade.side),
+      instrumentCell(trade.instrument_name, trade.instrument_id),
+      el("td", `side ${trade.side.toLowerCase()}`, sideText(trade.side)),
       el("td", "num", `${trade.executed_lots} из ${trade.lots}`),
-      el("td", "num", trade.price ? number(trade.price) : "—"),
+      el("td", "num", trade.price ? moneyText(trade.price, currencyOfTicker(trade.instrument_id)) : "—"),
       el("td", null, shortStatus(trade.status))
     );
     return row;
@@ -582,26 +850,21 @@ function renderNews() {
   $("news-note").textContent = block.items.length ? `${block.items.length}` : "нет по инструментам";
   const rows = block.items.map((item) => {
     const tone = item.sentiment ? item.sentiment.class : "NEUTRAL";
-    const matched = item.sentiment && item.sentiment.matched.length
-      ? " — " + item.sentiment.matched.map(([phrase]) => phrase).join(", ")
-      : "";
-    const hint = item.sentiment
-      ? `оценка ${item.sentiment.value >= 0 ? "+" : ""}${item.sentiment.value.toFixed(1)}${matched}`
-      : "не оценено";
     const row = el("tr");
-    const title = el("td", "news-title", item.title || "(без заголовка)");
-    title.title = hint;
+    const title = el("td", null);
+    title.append(el("div", null, item.title || "(без заголовка)"));
+    if (item.sentiment) {
+      const score = `${item.sentiment.value >= 0 ? "+" : ""}${item.sentiment.value.toFixed(1)}`;
+      const matched = item.sentiment.matched.map(([phrase]) => phrase);
+      title.append(el("div", "cell-sub", matched.length ? `оценка ${score}: ${matched.join(", ")}` : `оценка ${score}`));
+    }
+    if (item.priority) title.querySelector("div").append(" ", el("span", "tag", "важная"));
     row.append(
       el("td", null, localTime(item.time)),
-      el("td", `tone ${tone}`, tone === "NEUTRAL" ? "—" : tone),
+      el("td", `tone ${tone}`, TONE_TEXT[tone] || "—"),
       title,
       el("td", null, item.source || "—")
     );
-    if (item.priority) {
-      const mark = el("span", "muted", " ★");
-      mark.title = "важная новость по версии брокера";
-      title.append(mark);
-    }
     return row;
   });
   fillTable("news", rows, "Новостей по инструментам за окно нет");
@@ -610,6 +873,7 @@ function renderNews() {
 /* ---------------------------------------------------------------- каркас */
 
 async function render() {
+  $("loading").classList.add("hidden");
   renderHeader();
   renderCards();
   renderTabs();
@@ -621,8 +885,33 @@ async function render() {
   renderNews();
 }
 
-$("chart").addEventListener("mousemove", onHover);
-$("chart").addEventListener("mouseleave", () => $("tooltip").classList.add("hidden"));
+// Pointer events работают и мышью, и пальцем. Для касания подсказка гаснет, когда палец отпущен.
+const chart = $("chart");
+const onPointer = (event) => {
+  if (state.layout) showTooltip(candleIndexAt(event.clientX), event.clientX, event.clientY);
+};
+chart.addEventListener("pointerdown", onPointer);
+chart.addEventListener("pointermove", onPointer);
+chart.addEventListener("pointerleave", hideTooltip);
+chart.addEventListener("pointercancel", hideTooltip);
+chart.addEventListener("pointerup", (event) => {
+  if (event.pointerType !== "mouse") hideTooltip();
+});
+chart.addEventListener("keydown", (event) => {
+  const layout = state.layout;
+  if (event.key === "Escape") {
+    hideTooltip();
+    return;
+  }
+  if (!layout) return;
+  const n = layout.candles.length;
+  const current = state.cursor ?? n - 1;
+  const moves = { ArrowLeft: current - 1, ArrowRight: current + 1, Home: 0, End: n - 1 };
+  if (!(event.key in moves)) return;
+  event.preventDefault();
+  showCandleFromKeyboard(moves[event.key]);
+});
+chart.addEventListener("blur", hideTooltip);
 window.addEventListener("resize", () => state.data && renderInstrument());
 setInterval(updateAgo, AGO_TICK_MS);
 setInterval(loadData, REFRESH_MS);
