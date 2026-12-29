@@ -1,5 +1,8 @@
 {
   "version": 1,
   "trading_enabled": true,
-  "instruments": null
+  "instruments": [
+    "SBER_TQBR",
+    "101_SPBHKEX"
+  ]
 }
