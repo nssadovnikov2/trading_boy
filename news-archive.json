@@ -2,10 +2,387 @@
   "version": 1,
   "items": [
     {
+      "id": 110479536,
+      "time": "2027-01-01T19:59:47.715440+00:00",
+      "source": "vedomosti",
+      "title": "Финляндия присоединилась к системе наблюдения НАТО за небом",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479535,
+      "time": "2027-01-01T19:46:04.274156+00:00",
+      "source": "vedomosti",
+      "title": "Министр спорта ФРГ заявил, что 11 сборных откажутся играть с РФ на ЧМ по хоккею",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479534,
+      "time": "2027-01-01T19:20:47.220397+00:00",
+      "source": "vedomosti",
+      "title": "В Индии из-за лавины погибло 72 человека, спасатели пробивают 4 метра снега",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479532,
+      "time": "2027-01-01T19:15:33.042352+00:00",
+      "source": "vedomosti",
+      "title": "Первый водородный поезд тестово запустят в 2027 году на Сахалине",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479531,
+      "time": "2027-01-01T18:57:59.781439+00:00",
+      "source": "interfax",
+      "title": "Трамп вновь обсудит ситуацию в Иране с советниками по нацбезопасности - СМИ",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479526,
+      "time": "2027-01-01T18:56:38.281115+00:00",
+      "source": "vedomosti",
+      "title": "Британия временно отозвала сотрудников посольства из Ирана",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479524,
+      "time": "2027-01-01T18:55:44.747009+00:00",
+      "source": "vedomosti",
+      "title": "Путин уточнил сроки страховых выплат добровольцам и их семьям",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479520,
+      "time": "2027-01-01T18:53:29.724710+00:00",
+      "source": "vedomosti",
+      "title": "Tesla показала роботов Optimus, играющих в футбол без оператора",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479527,
+      "time": "2027-01-01T18:46:06.908378+00:00",
+      "source": "interfax",
+      "title": "Лондон отозвал дипломатов из Ирана из соображений безопасности",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479525,
+      "time": "2027-01-01T18:31:29.048415+00:00",
+      "source": "tass",
+      "title": "Великобритания эвакуировала дипломатов из Ирана",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479523,
+      "time": "2027-01-01T18:30:52.991539+00:00",
+      "source": "ria",
+      "title": "МИД Британии временно отозвал сотрудников посольства в Иране, сославшись на безопасность",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479522,
+      "time": "2027-01-01T18:23:08.136261+00:00",
+      "source": "ria",
+      "title": "МИД БРИТАНИИ СООБЩИЛ, ЧТО ВРЕМЕННО ОТОЗВАЛ ИЗ ИРАНА СОТРУДНИКОВ ПОСОЛЬСТВА, СОСЛАЛСЯ НА СИТУАЦИЮ С БЕЗОПАСНОСТЬЮ",
+      "summary": "",
+      "instruments": [],
+      "priority": true,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479521,
+      "time": "2027-01-01T18:21:45.227153+00:00",
+      "source": "tass",
+      "title": "ВЕЛИКОБРИТАНИЯ ЭВАКУИРОВАЛА СОТРУДНИКОВ ПОСОЛЬСТВА В ИРАНЕ ИЗ-ЗА \"СИТУАЦИИ В ОБЛАСТИ БЕЗОПАСНОСТИ\" - МИД",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479514,
+      "time": "2027-01-01T17:50:50.335985+00:00",
+      "source": "vedomosti",
+      "title": "МИД Ирана назвал абсолютной ложью поставки дронов на Кубу",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479518,
+      "time": "2027-01-01T17:50:12.073340+00:00",
+      "source": "tass",
+      "title": "Путин разрешил сделки с акциями двух дочерних компаний \"Россетей\"",
+      "summary": "",
+      "instruments": [
+        "MRKC_TQBR",
+        "MRKP_TQBR",
+        "FEES_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479515,
+      "time": "2027-01-01T17:47:18.750150+00:00",
+      "source": "vedomosti",
+      "title": "Москву накроет гололедица и метель в ночь на 2 января",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479512,
+      "time": "2027-01-01T17:44:35.016760+00:00",
+      "source": "vedomosti",
+      "title": "Путин разрешил сделки с акциями двух «дочек» «Россетей»",
+      "summary": "",
+      "instruments": [
+        "MRKC_TQBR",
+        "MRKP_TQBR",
+        "FEES_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479513,
+      "time": "2027-01-01T17:18:00.697182+00:00",
+      "source": "interfax",
+      "title": "Индексы российского рынка корпоративных облигаций",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479508,
+      "time": "2027-01-01T16:52:53.019593+00:00",
+      "source": "vedomosti",
+      "title": "Шторм «Эрик» обрушился на Францию: ветер на Эйфелевой башне достиг 122 км/ч",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479510,
+      "time": "2027-01-01T16:50:05.038055+00:00",
+      "source": "interfax",
+      "title": "Два человека пострадали при атаке БПЛА на Белгородскую область - оперштаб",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479509,
+      "time": "2027-01-01T16:40:03.164620+00:00",
+      "source": "tass",
+      "title": "Объем дополнительных посадок леса должен достичь 12% к 2030 году",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479501,
+      "time": "2027-01-01T16:21:05.821923+00:00",
+      "source": "vedomosti",
+      "title": "Участник новогодней лотереи из Иркутской области выиграл миллиард",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479506,
+      "time": "2027-01-01T16:21:04.405465+00:00",
+      "source": "interfax",
+      "title": "Финляндия присоединилась к интегрированной системе противовоздушной и противоракетной обороны НАТО",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
       "id": 110479500,
-      "time": "2027-01-01T15:33:51.201902+00:00",
+      "time": "2027-01-01T16:19:10.264423+00:00",
       "source": "vedomosti",
       "title": "Путин объявил благодарность сотрудникам Старобельского колледжа",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479504,
+      "time": "2027-01-01T16:17:25.741012+00:00",
+      "source": "interfax",
+      "title": "Президент РФ разрешил сделки с принадлежащими New Russian Generation Limited акциями Россети Центр и Россети Центр и Приволжье",
+      "summary": "",
+      "instruments": [
+        "MAGE_TQBR",
+        "MRKC_TQBR",
+        "MRKP_TQBR",
+        "TGKB_TQBR"
+      ],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479503,
+      "time": "2027-01-01T16:07:44.149900+00:00",
+      "source": "tass",
+      "title": "В Болгарии в первый день нового года природный газ подорожал на 3,4%",
+      "summary": "",
+      "instruments": [],
+      "priority": false,
+      "sentiment": {
+        "value": 0.0,
+        "class": "NEUTRAL",
+        "matched": []
+      }
+    },
+    {
+      "id": 110479502,
+      "time": "2027-01-01T16:03:35.457425+00:00",
+      "source": "interfax",
+      "title": "В Белом доме полагают, что в развитии дронов Куба полагается на КНР и, возможно, на РФ - СМИ",
       "summary": "",
       "instruments": [],
       "priority": false,
@@ -73472,381 +73849,6 @@
       "time": "2026-12-28T10:23:17.216144+00:00",
       "source": "tass",
       "title": "Агрессия США не может быть принята как обыденность - посольство Кубы в РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473700,
-      "time": "2026-12-28T10:23:01.039817+00:00",
-      "source": "tass",
-      "title": "Куба не представляет угрозы какой-либо стране, включая США - постпред при ООН",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473699,
-      "time": "2026-12-28T10:22:40.319365+00:00",
-      "source": "ria",
-      "title": "ГУБЕРНАТОР ГАВАНЫ ПРИЗВАЛА ЖИТЕЛЕЙ ДЕРЖАТЬСЯ ПОДАЛЬШЕ ОТ РАЙОНА, ПО КОТОРОМУ США НАНЕСЛИ УДАРЫ, НО ОТМЕТИЛА, ЧТО ОПАСНОСТИ НЕТ - AP",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473698,
-      "time": "2026-12-28T10:22:25.434340+00:00",
-      "source": "tass",
-      "title": "Кубинский народ заслуживает мира и уважения - постпред Кубы при ООН",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473697,
-      "time": "2026-12-28T10:22:25.433690+00:00",
-      "source": "tass",
-      "title": "Удары США по Кубе являются \"недопустимым посягательством\" на суверенитет страны - постпред",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473696,
-      "time": "2026-12-28T10:22:10.853626+00:00",
-      "source": "ria",
-      "title": "Италия призывает США прекратить атаки на Кубу - глава МИД",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473695,
-      "time": "2026-12-28T10:22:02.056442+00:00",
-      "source": "tass",
-      "title": "В шести многоквартирных домах в Дудинке за ночь восстановили теплоснабжение",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473694,
-      "time": "2026-12-28T10:21:23.174875+00:00",
-      "source": "eDisclosure",
-      "title": "Совет директоров ПАО «Челябинский металлургический комбинат» одобрил сделки с заинтересованностью без раскрытия деталей",
-      "summary": "25 декабря 2026 года Совет директоров Публичного акционерного общества «Челябинский металлургический комбинат» (ПАО «ЧМК») принял решения на заседании с участием девяти членов. Все четыре вопроса о согласии на совершение сделок с заинтересованностью были одобрены единогласно (8 голосов «за» при отсутствии голосов «против» и «воздержавшихся»). Согласно протоколу № 1253 от 28.12.2026, информация о ценах и сторонах сделок не раскрывалась в соответствии с законодательством.",
-      "instruments": [
-        "CHMK_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473693,
-      "time": "2026-12-28T10:21:12.320579+00:00",
-      "source": "tass",
-      "title": "Куба не представляет угрозы США или любой другой стране - посольство в РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473577,
-      "time": "2026-12-28T10:21:11.329901+00:00",
-      "source": "vedomosti",
-      "title": "Эксперт оценил политические сценарии Трампа на Кубе и в Венесуэле",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110472429,
-      "time": "2026-12-28T10:21:11.157793+00:00",
-      "source": "vedomosti",
-      "title": "Предположительно правительственный самолет Словакии прибыл в Москву",
-      "summary": "",
-      "instruments": [
-        "SMLT_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473690,
-      "time": "2026-12-28T10:20:58.696166+00:00",
-      "source": "ria",
-      "title": "Удар США по Кубе является актом агрессии и нарушает международное право - МИД республики",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473689,
-      "time": "2026-12-28T10:20:54.076875+00:00",
-      "source": "tass",
-      "title": "Куба не ищет войны, но и не боится ее - посольство в РФ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473688,
-      "time": "2026-12-28T10:20:53.496704+00:00",
-      "source": "tass",
-      "title": "Рим просит США прекратить удары по Кубе - глава МИД",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473687,
-      "time": "2026-12-28T10:20:49.030768+00:00",
-      "source": "tass",
-      "title": "РИМ ПРОСИТ ВАШИНГТОН ПРЕКРАТИТЬ УДАРЫ ПО КУБЕ - ГЛАВА МИД ИТАЛИИ",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473686,
-      "time": "2026-12-28T10:20:01.438590+00:00",
-      "source": "interfax",
-      "title": "Большинство регионов Урала допускают размещение облигаций в 2027г, объем займов может достичь 205 млрд руб",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473685,
-      "time": "2026-12-28T10:19:57.099378+00:00",
-      "source": "ria",
-      "title": "КУБА НЕ ПРЕДСТАВЛЯЕТ НИКАКОЙ УГРОЗЫ ДЛЯ США ИЛИ ЛЮБОЙ ДРУГОЙ СТРАНЫ - МИД КУБЫ",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473683,
-      "time": "2026-12-28T10:19:57.095703+00:00",
-      "source": "ria",
-      "title": "УДАР США ПО КУБЕ - АТАКА НА ОСНОВОПОЛАГАЮЩИЕ ПРИНЦИПЫ МЕЖДУНАРОДНОГО МИРА И БЕЗОПАСНОСТИ, ЗАЯВИЛ КУБИНСКИЙ МИД",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473684,
-      "time": "2026-12-28T10:19:57.094796+00:00",
-      "source": "ria",
-      "title": "МИД КУБЫ: УДАР США - НЕОПРАВДАННЫЙ АКТ АГРЕССИИ И ВОПИЮЩЕЕ НАРУШЕНИЕ МЕЖДУНАРОДНОГО ПРАВА И УСТАВА ООН",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473682,
-      "time": "2026-12-28T10:19:40.797759+00:00",
-      "source": "interfax",
-      "title": "Росстат перенес публикацию доклада и данных по промышленности в октябре с 30 декабря на январь - статслужба",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473681,
-      "time": "2026-12-28T10:19:02.739290+00:00",
-      "source": "interfax",
-      "title": "Казначейство 28 декабря разместит на депозитном аукционе на 14 дней до 400 млрд руб.",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473571,
-      "time": "2026-12-28T10:18:50.022894+00:00",
-      "source": "vedomosti",
-      "title": "Цена акций «Лукойла» на Мосбирже упала на 2%",
-      "summary": "",
-      "instruments": [
-        "LKOH_TQBR"
-      ],
-      "priority": false,
-      "sentiment": {
-        "value": -1.0,
-        "class": "NEGATIVE",
-        "matched": [
-          [
-            "упала",
-            -1.0
-          ]
-        ]
-      }
-    },
-    {
-      "id": 110473679,
-      "time": "2026-12-28T10:17:37.030738+00:00",
-      "source": "tass",
-      "title": "Захарова заявила о переломном моменте для мировой прессы после ударов США по Кубе",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473678,
-      "time": "2026-12-28T10:17:18.807976+00:00",
-      "source": "ria",
-      "title": "ИТАЛИЯ ПРИЗЫВАЕТ США ПРЕКРАТИТЬ АТАКИ НА КУБУ - ГЛАВА МИД",
-      "summary": "",
-      "instruments": [],
-      "priority": true,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473538,
-      "time": "2026-12-28T10:17:08.289706+00:00",
-      "source": "vedomosti",
-      "title": "Путин встретился с Фицо в Кремле",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473676,
-      "time": "2026-12-28T10:16:52.070544+00:00",
-      "source": "tass",
-      "title": "КУБА НЕ ПРЕДСТАВЛЯЕТ УГРОЗЫ КАКОЙ-ЛИБО СТРАНЕ, ВКЛЮЧАЯ США - ПОСТПРЕД ПРИ ООН",
-      "summary": "",
-      "instruments": [],
-      "priority": false,
-      "sentiment": {
-        "value": 0.0,
-        "class": "NEUTRAL",
-        "matched": []
-      }
-    },
-    {
-      "id": 110473675,
-      "time": "2026-12-28T10:16:40.040622+00:00",
-      "source": "tass",
-      "title": "УДАРЫ США ПО КУБЕ ЯВЛЯЮТСЯ АКТОМ АГРЕССИИ И \"НЕДОПУСТИМЫМ ПОСЯГАТЕЛЬСТВОМ\" НА СУВЕРЕНИТЕТ СТРАНЫ - ПОСТПРЕД КУБЫ ПРИ ООН",
       "summary": "",
       "instruments": [],
       "priority": false,
